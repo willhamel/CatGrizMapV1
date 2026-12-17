@@ -1,0 +1,873 @@
+id,name,position,hometown,state,year,sourceUrl,school,lat,lon,allConference,high school
+msu-2023-aaron-richards,Aaron Richards,OG,Butte,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.0132,-112.5365,,Central Catholic
+msu-2023-adam-jones,Adam Jones,RB,Missoula,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.8701,-113.9953,,Sentinel
+msu-2023-aidan-garrigan,Aidan Garrigan,WR,Magnolia,TX,2023,https://msubobcats.com/sports/football/roster/2023,MSU,30.2096,-95.7508,,Magnolia
+msu-2023-aidan-parks,Aidan Parks,S,Chico,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,39.7285,-121.8375,,Pleasant Valley
+msu-2023-andrew-powdrell,Andrew Powdrell,DB,The Woodlands,TX,2023,https://msubobcats.com/sports/football/roster/2023,MSU,30.1734,-95.5047,,College Park
+msu-2023-bear-old,Bear Old,OL,Tiger,GA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,34.8470,-83.4329,,Rabun County
+msu-2023-ben-seymour,Ben Seymour,DE,Valencia,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,34.4132,-118.5598,,Valencia
+msu-2023-blake-hehl,Blake Hehl,DT,Huntington Beach,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,33.6783,-118.0000,,Orange Lutheran
+msu-2023-blake-schmidt,Blake Schmidt,DT,San Diego,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,32.7157,-117.1638,,Monte Vista
+msu-2023-blake-stillwell,Blake Stillwell,S,Winter Garden,FL,2023,https://msubobcats.com/sports/football/roster/2023,MSU,28.5657,-81.5857,,West Orange HS
+msu-2023-brendan-hall,Brendan Hall,P/K,Springtown,TX,2023,https://msubobcats.com/sports/football/roster/2023,MSU,32.9660,-97.6836,1st team,Springtown
+msu-2023-brock-steel,Brock Steel,DB,Sheridan,WY,2023,https://msubobcats.com/sports/football/roster/2023,MSU,44.7972,-106.9562,,Sheridan
+msu-2023-brody-grebe,Brody Grebe,DE,Melstone,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.5991,-107.8695,1st team,Melstone/Roundup
+msu-2023-bryce-grebe,Bryce Grebe,LB,Melstone,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.5991,-107.8695,,Melstone
+msu-2023-burke-mastel,Burke Mastel,OL,Red Lodge,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.1859,-109.2471,,Red Lodge
+msu-2023-caden-dowler,Caden Dowler,S/N,Billings,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.7875,-108.4961,,West
+msu-2023-casey-kautzman,Casey Kautzman,K/P,Butte,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.0132,-112.5365,,Butte
+msu-2023-cedric-jefferson,Cedric Jefferson,OL,Temecula,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,33.4946,-117.1474,,Chaparral
+msu-2023-chance-wilson,Chance Wilson,QB,Owasso,OK,2023,https://msubobcats.com/sports/football/roster/2023,MSU,36.2660,-95.8549,,Rejoice Christian
+msu-2023-christian-anaya,Christian Anaya,WR,Chandler,AZ,2023,https://msubobcats.com/sports/football/roster/2023,MSU,33.2880,-111.8415,,Hamilton
+msu-2023-clevan-thomas-jr,Clevan Thomas Jr.,WR,Miami,FL,2023,https://msubobcats.com/sports/football/roster/2023,MSU,25.7742,-80.1936,,Charles W. Flanagan
+msu-2023-cole-bullock,Cole Bullock,LB,Chatsworth,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,34.2572,-118.6017,,Sierra Canyon
+msu-2023-cole-sain,Cole Sain,OG/C,Darby,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.0227,-114.1781,,St. John Bosco
+msu-2023-cole-taylor,Cole Taylor,LB,Great Falls,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.5049,-111.2919,,CM Russell
+msu-2023-colson-coon,Colson Coon,RB,Sheridan,WY,2023,https://msubobcats.com/sports/football/roster/2023,MSU,44.7972,-106.9562,,Sheridan
+msu-2023-colter-petre,Colter Petre,DB,Helena,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.5927,-112.0363,,Helena
+msu-2023-conner-moore,Conner Moore,OT,Millbury,OH,2023,https://msubobcats.com/sports/football/roster/2023,MSU,41.5660,-83.4249,,Lake
+msu-2023-danny-uluilakepa,Danny Uluilakepa,LB,Puyallup,WA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.1849,-122.2921,,Puyallup
+msu-2023-david-alston,David Alston,DE,St. Paul,MN,2023,https://msubobcats.com/sports/football/roster/2023,MSU,44.9497,-93.0931,,Woodbury
+msu-2023-derryk-snell,Derryk Snell,TE/FB,Anchorage,AK,2023,https://msubobcats.com/sports/football/roster/2023,MSU,61.2163,-149.8949,1st team,Chugiak
+msu-2023-devin-davis,Devin Davis,CB,Vallejo,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,38.1041,-122.2566,,American Canyon
+msu-2023-dominic-solano,Dominic Solano,DE,Glendale,AZ,2023,https://msubobcats.com/sports/football/roster/2023,MSU,33.5387,-112.1860,,Cactus
+msu-2023-dru-polidore,Dru Polidore,S,Katy,TX,2023,https://msubobcats.com/sports/football/roster/2023,MSU,29.7858,-95.8244,,Obra D. Tompkins
+msu-2023-eli-aby,Eli Aby,LB,Laurel,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6691,-108.7715,,Laurel
+msu-2023-elijah-elliott,Elijah Elliott,RB,Portland,OR,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.5202,-122.6742,,Central Catholic
+msu-2023-elijah-reynolds,Elijah Reynolds,TE,Red Lodge,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.1859,-109.2471,,Red Lodge
+msu-2023-everett-carr,Everett Carr,OL,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Bozeman
+msu-2023-garrett-coon,Garrett Coon,RB,Sheridan,WY,2023,https://msubobcats.com/sports/football/roster/2023,MSU,44.7972,-106.9562,,Sheridan
+msu-2023-garrett-walchli,Garrett Walchli,WR,Hermiston,OR,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.8404,-119.2895,,Hermiston
+msu-2023-holden-sampson,Holden Sampson,OG,Helena,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.5927,-112.0363,,Helena
+msu-2023-hunter-parsons,Hunter Parsons,DE,Sparks,NV,2023,https://msubobcats.com/sports/football/roster/2023,MSU,39.5349,-119.7543,,Spanish Springs
+msu-2023-hunter-provience,Hunter Provience,TE,San Diego,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,32.7157,-117.1638,,Christian
+msu-2023-hunter-sharbono,Hunter Sharbono,DT,Fairview,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.8564,-104.0449,,Fairview
+msu-2023-jace-fitzgerald,Jace Fitzgerald,LB,Dillon,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.2141,-112.6346,,Beaverhead County
+msu-2023-jackson-harmon,Jackson Harmon,CB,Anchorage,AK,2023,https://msubobcats.com/sports/football/roster/2023,MSU,61.2163,-149.8949,,South
+msu-2023-jacob-kettels,Jacob Kettels,OT,Lynden,WA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,48.9466,-122.4569,,Lynden
+msu-2023-jacob-trimble,Jacob Trimble,WR,North Richland Hills,TX,2023,https://msubobcats.com/sports/football/roster/2023,MSU,32.8343,-97.2289,,Fort Worth Christian
+msu-2023-jaden-perkins,Jaden Perkins,OL,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Bozeman
+msu-2023-jake-vigen,Jake Vigen,DE,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Gallatin
+msu-2023-jared-white,Jared White,RB,Frisco,TX,2023,https://msubobcats.com/sports/football/roster/2023,MSU,33.1506,-96.8238,,Wakeland
+msu-2023-jaren-perkins,Jaren Perkins,DT,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Bozeman
+msu-2023-javonte-king,Javonte King,WR,Blackfoot,ID,2023,https://msubobcats.com/sports/football/roster/2023,MSU,43.1900,-112.3484,,Blackfoot
+msu-2023-jj-dolan,JJ Dolan,DB,Missoula,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.8701,-113.9953,,Sentinel
+msu-2023-jon-johnson,Jon Johnson,CB,Gardena,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,33.8816,-118.2936,,St. John Bosco
+msu-2023-jonathan-luhmann,Jonathan Luhmann,OL,Florence,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.6421,-114.1012,,Florence-Carlton
+msu-2023-jordan-reed,Jordan Reed,QB,El Centro,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,32.7920,-115.5631,,Central Union)
+msu-2023-jt-reed,JT Reed,OG,San Jose,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,37.3362,-121.8906,,Valley Christian
+msu-2023-julius-davis,Julius Davis,RB,Menomonee Falls,WI,2023,https://msubobcats.com/sports/football/roster/2023,MSU,43.1791,-88.1171,2nd team,Monomonie Falls
+msu-2023-justus-perkins,Justus Perkins,C,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,honorable mention,Bozeman
+msu-2023-kade-cutler,Kade Cutler,DB,Philipsburg,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.3322,-113.2945,,Flint Creek
+msu-2023-kendric-bailey,Kendric Bailey,S,Carmichael,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,38.6271,-121.3222,,Jesuit
+msu-2023-kenneth-eiden-iv,Kenneth Eiden IV,DE,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Bozeman
+msu-2023-lane-sumner,Lane Sumner,RB,Huntley,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.8994,-108.3015,,Huntley Project
+msu-2023-level-price-jr,Level Price Jr.,S/N,Los Angeles,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,34.0537,-118.2428,,St. John Bosco
+msu-2023-logan-fredericksen,Logan Fredericksen,DE,Rigby,ID,2023,https://msubobcats.com/sports/football/roster/2023,MSU,43.6722,-111.9149,,Rigby
+msu-2023-lonyatta-alexander-jr,Lonyatta Alexander Jr.,WR,Auburn,WA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.3075,-122.2302,,Kennedy
+msu-2023-luke-abshire,Luke Abshire,QB,Spokane,WA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.6572,-117.4235,,Central Valley
+msu-2023-luke-smith,Luke Smith,TE,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Bozeman
+msu-2023-marcus-wehr,Marcus Wehr,OT,Billings,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.7875,-108.4961,1st team,Central
+msu-2023-marqui-johnson,Marqui Johnson,WR,Philadelphia,PA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,39.9527,-75.1635,,Saguaro
+msu-2023-max-murphy,Max Murphy,FB,Billings,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.7875,-108.4961,,West
+msu-2023-mccade-oreilly,McCade O'Reilly,LB,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Bozeman
+msu-2023-michael-armstrong,Michael Armstrong,S,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Gallatin
+msu-2023-miles-jackson,Miles Jackson,CB,Portland,OR,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.5202,-122.6742,,Central Catholic
+msu-2023-neil-daily,Neil Daily,LB,Billings,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.7875,-108.4961,,West
+msu-2023-nicholas-korom,Nicholas Korom,DL,Bismarck,ND,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.8083,-100.7837,,Century
+msu-2023-nolan-askelson,Nolan Askelson,LB,Billings,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.7875,-108.4961,1st team,Senior
+msu-2023-omar-aigbedion,Omar Aigbedion,OG,Katy,TX,2023,https://msubobcats.com/sports/football/roster/2023,MSU,29.7858,-95.8244,2nd team,Katy
+msu-2023-patrick-duchien,Patrick Duchien,QB,Florence,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.6421,-114.1012,,Florence-Carlton
+msu-2023-paul-brott,Paul Brott,DT,Billings,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.7875,-108.4961,,West
+msu-2023-rush-reimer,Rush Reimer,OT/OG,Camas,WA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.5863,-122.4033,1st team,Camas
+msu-2023-ryan-krahe,Ryan Krahe,LB,Great Falls,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.5049,-111.2919,,Great Falls
+msu-2023-ryan-lonergan,Ryan Lonergan,TE,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Bozeman
+msu-2023-ryder-trujillo,Ryder Trujillo,DL,Orange,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,33.7873,-117.8503,,Los Alamitos
+msu-2023-rylan-ortt,Rylan Ortt,S/N,Missoula,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.8701,-113.9953,honorable mention,Sentinel
+msu-2023-rylan-schlepp,Rylan Schlepp,TE,Bozeman,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.6794,-111.0440,,Gallatin
+msu-2023-scottre-humphrey,Scottre Humphrey,RB,Seattle,WA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.6038,-122.3301,,Rainier Beach
+msu-2023-sean-chambers,Sean Chambers,QB,Kerman,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,36.7236,-120.0599,1st team,Kerman
+msu-2023-sebastian-valdez,Sebastian Valdez,DT,Spring Valley,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,32.7308,-116.9714,2nd team,Monte Vista
+msu-2023-simeon-woodard,Simeon Woodard,CB,San Antonio,TX,2023,https://msubobcats.com/sports/football/roster/2023,MSU,29.4246,-98.4951,,Veterans Memorial
+msu-2023-taco-dowler,Taco Dowler,WR,Billings,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.7875,-108.4961,,West
+msu-2023-takhari-carr,Takhari Carr,DB,Compton,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,33.8949,-118.2266,,Dominguez
+msu-2023-taki-uluilakepa,Taki Uluilakepa,DB,Provo,UT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,40.2337,-111.6587,,Timpview
+msu-2023-talon-marsh,Talon Marsh,DL,Helena,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.5927,-112.0363,,Capital
+msu-2023-tayden-gray,Tayden Gray,DB,Arlington,TX,2023,https://msubobcats.com/sports/football/roster/2023,MSU,32.7356,-97.1071,,Trinity Leadership Academy
+msu-2023-tayvian-williams,Tayvian Williams,WR,Maple Valley,WA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.3664,-122.0437,,Tahoma
+msu-2023-titan-fleischmann,Titan Fleischmann,OT,Pocatello,ID,2023,https://msubobcats.com/sports/football/roster/2023,MSU,42.8620,-112.4506,,Century
+msu-2023-tom-carter,Tom Carter,WR,Helena,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.5927,-112.0363,,Capital
+msu-2023-tommy-mellott,Tommy Mellott,QB,Butte,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.0132,-112.5365,2nd team,Butte
+msu-2023-tommy-nilson,Tommy Nilson,OL,Missoula,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.8701,-113.9953,,Hellgate
+msu-2023-tommy-sullivan,Tommy Sullivan,LS,Everett,WA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.9793,-122.2127,,Archbishop Murphy
+msu-2023-treyton-pickering,Treyton Pickering,TE,Sunburst,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,48.8826,-111.9105,1st team,Sunburst
+msu-2023-ty-mccullouch,Ty McCullouch,WR,Moreno Valley,CA,2023,https://msubobcats.com/sports/football/roster/2023,MSU,33.9375,-117.2306,,Rancho Verde
+msu-2023-tyson-pottenger,Tyson Pottenger,S,Coeur d'Alene,ID,2023,https://msubobcats.com/sports/football/roster/2023,MSU,47.6743,-116.7812,,Coeur d'Alene
+msu-2023-zac-crews,Zac Crews,DE,Missoula,MT,2023,https://msubobcats.com/sports/football/roster/2023,MSU,46.8701,-113.9953,,Sentinel
+msu-2023-zac-nyland,Zac Nyland,OL,Meridian,ID,2023,https://msubobcats.com/sports/football/roster/2023,MSU,43.6086,-116.3923,,Owyhee
+msu-2023-zac-waible,Zac Waible,LB,Lake Oswego,OR,2023,https://msubobcats.com/sports/football/roster/2023,MSU,45.4207,-122.6706,,Lakeridge
+msu-2023-zachary-dodson-greene,Zachary Dodson-Greene,WR,Salem,OR,2023,https://msubobcats.com/sports/football/roster/2023,MSU,44.9392,-123.0331,,West Salem
+msu-2023-zack-black,Zack Black,DT,Meridian,ID,2023,https://msubobcats.com/sports/football/roster/2023,MSU,43.6086,-116.3923,,Rocky Mountain
+um-2023-aaron-fontes,Aaron Fontes,WR,Oxnard,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,34.1976,-119.1804,,Oxnard HS
+um-2023-aj-forbes,AJ Forbes,OL,Bellevue,NE,2023,https://gogriz.com/sports/football/roster/2023,UM,41.1365,-95.8937,2nd team,West HS
+um-2023-alex-gubner,Alex Gubner,DT,West Hills,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,34.2032,-118.6455,1st team,Chaminade Prep
+um-2023-asher-croy,Asher Croy,LB,Bozeman,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.6794,-111.0440,,Bozeman
+um-2023-austin-buehler,Austin Buehler,OL,Helena,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.5927,-112.0363,,Capital
+um-2023-beau-dantic,Beau Dantic,RB,Laurel,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.6691,-108.7715,,Laurel
+um-2023-brady-lang,Brady Lang,WR,Bozeman,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.6794,-111.0440,,Bozeman
+um-2023-brandon-casey,Brandon Casey,OL,Sandpoint,ID,2023,https://gogriz.com/sports/football/roster/2023,UM,48.2761,-116.5488,1st team,Sandpoint HS
+um-2023-braunson-henriksen,Braunson Henriksen,OL,Polson,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,47.6905,-114.1638,,Polson
+um-2023-braxton-hill,Braxton Hill,LB,Anaconda,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.1295,-112.9531,1st team,Anaconda HS
+um-2023-brayton-boyer,Brayton Boyer,K,Madison,NJ,2023,https://gogriz.com/sports/football/roster/2023,UM,40.7598,-74.4171,,Madison HS
+um-2023-brendan-murphy,Brendan Murphy,DL,Seattle,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.6038,-122.3301,,O'Dea
+um-2023-cameron-gurnsey,Cameron Gurnsey,WR,Butte,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.0132,-112.5365,,Butte
+um-2023-cannon-panfiloff,Cannon Panfiloff,OL,Roy,UT,2023,https://gogriz.com/sports/football/roster/2023,UM,41.1715,-112.0274,,Roy
+um-2023-carson-rostad,Carson Rostad,LB,Hamilton,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.2472,-114.1555,,Hamilton HS
+um-2023-chase-mcgurran,Chase McGurran,S,Helena,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.5927,-112.0363,,Helena
+um-2023-chris-walker,Chris Walker,OT,Lincoln,NE,2023,https://gogriz.com/sports/football/roster/2023,UM,40.8089,-96.7078,honorable mention,East HS
+um-2023-clay-oven,Clay Oven,DE,Billings,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.7875,-108.4961,,Central
+um-2023-clifton-mcdowell,Clifton McDowell,QB,Spring,TX,2023,https://gogriz.com/sports/football/roster/2023,UM,30.0796,-95.4188,,Spring HS
+um-2023-cole-grossman,Cole Grossman,TE,Vancouver,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,45.6307,-122.6745,,Skyview HS
+um-2023-colin-dreis,Colin Dreis,OL,Tucson,AZ,2023,https://gogriz.com/sports/football/roster/2023,UM,32.2229,-110.9748,,Salpointe Catholic HS
+um-2023-colter-janacaro,Colter Janacaro,RB,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Big Sky
+um-2023-cooper-barnum,Cooper Barnum,LB,Vancouver,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,45.6307,-122.6745,,Skyview HS
+um-2023-cooper-walton,Cooper Walton,LB,Johnstown,CO,2023,https://gogriz.com/sports/football/roster/2023,UM,40.3350,-104.9093,,Roosevelt HS
+um-2023-corbin-walker,Corbin Walker,CB,Renton,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.4799,-122.2034,1st team,Hazen Senior HS
+um-2023-cy-stevenson,Cy Stevenson,LB,Libby,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,48.3884,-115.5559,,Libby HS
+um-2023-david-koppang,David Koppang,S,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Loyola Sacred Heart
+um-2023-declan-mccabe,Declan McCabe,OL,Waco,TX,2023,https://gogriz.com/sports/football/roster/2023,UM,31.5545,-97.1326,,Midway HS
+um-2023-dillon-botner,Dillon Botner,OL,Whitefish,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,48.4108,-114.3346,,Whitefish HS
+um-2023-drew-deck,Drew Deck,WR,Kalispell,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,48.2022,-114.3153,,Glacier
+um-2023-drew-klumph,Drew Klumph,WR,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Sentinel
+um-2023-dylan-cohen,Dylan Cohen,OL,Seattle,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.6038,-122.3301,,O'Dea
+um-2023-dylan-smith,Dylan Smith,DL,Whitehall,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.8708,-112.0975,,Whitehall HS
+um-2023-eli-gillman,Eli Gillman,RB,Dassel,MN,2023,https://gogriz.com/sports/football/roster/2023,UM,45.0816,-94.3069,2nd team,Dassel-Cokato HS
+um-2023-elijah-brady,Elijah Brady,CB,Seattle,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.6038,-122.3301,,West Seattle HS
+um-2023-erich-osteen,Erich Osteen,LB,Simi Valley,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,34.2677,-118.7538,,Chaminade Prep
+um-2023-erik-barker,Erik Barker,TE,Keizer,OR,2023,https://gogriz.com/sports/football/roster/2023,UM,44.9969,-123.0266,,McNary HS
+um-2023-ethan-barney,Ethan Barney,OL,Sumner,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.2062,-122.2312,,Sumner
+um-2023-evan-shafer,Evan Shafer,TE,Connersville,IN,2023,https://gogriz.com/sports/football/roster/2023,UM,39.6412,-85.1411,,Connersville HS
+um-2023-gabe-longin,Gabe Longin,S,Great Falls,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,47.5049,-111.2919,,Great Falls
+um-2023-gage-sliter,Gage Sliter,QB,Kalispell,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,48.2022,-114.3153,,Glacier
+um-2023-garrett-graves,Garrett Graves,S,Eureka,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,48.8800,-115.0535,1st team,Lincoln County HS
+um-2023-garrett-hustedt,Garrett Hustedt,DE,Omaha,NE,2023,https://gogriz.com/sports/football/roster/2023,UM,41.2587,-95.9384,,Mount Michael Benedictine
+um-2023-geno-leonard,Geno Leonard,LB,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Sentinel
+um-2023-grant-glasgow,Grant Glasgow,K,Lawrence,KS,2023,https://gogriz.com/sports/football/roster/2023,UM,38.9719,-95.2359,,Lawrence HS
+um-2023-grayson-pibal,Grayson Pibal,LS,Clackamas,OR,2023,https://gogriz.com/sports/football/roster/2023,UM,45.4147,-122.5533,,Clackamas HS
+um-2023-hayden-harris,Hayden Harris,DE,Mill Creek,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.8577,-122.2211,,Eastside Catholic
+um-2023-hayden-opitz,Hayden Opitz,LB,Helena,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.5927,-112.0363,,Capital
+um-2023-henry-nuce,Henry Nuce,DL,Kalispell,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,48.2022,-114.3153,,Glacier
+um-2023-hunter-mayginnes,Hunter Mayginnes,OL,Chandler,AZ,2023,https://gogriz.com/sports/football/roster/2023,UM,33.2880,-111.8415,,Hamilton
+um-2023-ian-finch,Ian Finch,WR,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Hellgate
+um-2023-isiah-childs,Isiah Childs,RB,Manhattan,KS,2023,https://gogriz.com/sports/football/roster/2023,UM,39.1836,-96.5717,,Wamego HS
+um-2023-iverson-young,Iverson Young,RB,Waxahachie,TX,2023,https://gogriz.com/sports/football/roster/2023,UM,32.3945,-96.8439,,Waxahachie HS
+um-2023-jace-klucewich,Jace Klucewich,CB,Frenchtown,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,47.0138,-114.2319,,Sentinel
+um-2023-jake-olson,Jake Olson,TE,Butte,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.0132,-112.5365,,Butte
+um-2023-jareb-ramos,Jareb Ramos,DL,Centennial,CO,2023,https://gogriz.com/sports/football/roster/2023,UM,39.5792,-104.8769,,Arapahoe HS
+um-2023-jaxon-lee,Jaxon Lee,S,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Sentinel
+um-2023-jaxon-tucker,Jaxon Tucker,DL,Billings,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.7875,-108.4961,,West
+um-2023-jelani-warren,Jelani Warren,CB,Oakland,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,37.8045,-122.2714,,Bishop O'Dowd HS
+um-2023-joe-weida,Joe Weida,TE,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Sentinel
+um-2023-jordan-dever,Jordan Dever,WR,Spokane,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.6572,-117.4235,,Shadle Park HS
+um-2023-joseph-grezmak,Joseph Grezmak,TE,Pilot Mountain,NC,2023,https://gogriz.com/sports/football/roster/2023,UM,36.3851,-80.4671,,East Surry HS
+um-2023-journey-grimsrud,Journey Grimsrud,OL,Huntley,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.8994,-108.3015,honorable mention,Huntley Project
+um-2023-junior-bergen,Junior Bergen,WR,Billings,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.7875,-108.4961,1st team,Senior
+um-2023-kade-boyd,Kade Boyd,S,Billings,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.7875,-108.4961,,Central
+um-2023-kaden-huot,Kaden Huot,QB,Helena,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.5927,-112.0363,,Helena
+um-2023-kale-edwards,Kale Edwards,DE,Coeur d’Alene,ID,2023,https://gogriz.com/sports/football/roster/2023,UM,47.6743,-116.7812,,Coeur d'Alene
+um-2023-kealii-ah-yat,Keali'i Ah Yat,QB,Kaneohe,HI,2023,https://gogriz.com/sports/football/roster/2023,UM,21.4186,-157.8042,,Kamehameha HS
+um-2023-keelan-white,Keelan White,WR,North Vancouver,BC,2023,https://gogriz.com/sports/football/roster/2023,UM,49.3206,-123.0738,,Handsworth Secondary
+um-2023-kellen-detrick,Kellen Detrick,DL,Havre,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,48.5537,-109.6778,,Havre
+um-2023-kris-brown,Kris Brown,QB,Bozeman,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.6794,-111.0440,,Bozeman
+um-2023-kukila-lincoln,Kukila Lincoln,OL,Kamuela,HI,2023,https://gogriz.com/sports/football/roster/2023,UM,20.0217,-155.6686,,Hawaii Prep Academy
+um-2023-lamar-campbell,Lamar Campbell,CB,Lacey,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.0264,-122.8072,,Sumner
+um-2023-levi-janacaro,Levi Janacaro,LB,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,2nd team,Big Sky
+um-2023-liam-brown,Liam Brown,OL,Beaverton,OR,2023,https://gogriz.com/sports/football/roster/2023,UM,45.4872,-122.8038,,Sunset HS
+um-2023-lucas-freitas,Lucas Freitas,OL,Snoqualmie,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.5290,-121.8271,,Mount Si
+um-2023-lucas-prendergast,Lucas Prendergast,WR,Seattle,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.6038,-122.3301,,Kings HS
+um-2023-marcus-evans,Marcus Evans,LB,Helena,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.5927,-112.0363,,Helena
+um-2023-matai-mataafa,Matai Mata'afa,DL,Lahaina,HI,2023,https://gogriz.com/sports/football/roster/2023,UM,20.8739,-156.6777,,Lahainaluna HS
+um-2023-micah-ashton,Micah Ashton,TE,San Diego,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,32.7157,-117.1638,,Del Norte HS
+um-2023-michael-ray,Michael Ray,OL,Yakima,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,46.6016,-120.5108,,Selah HS
+um-2023-nash-fouch,Nash Fouch,S,Woodinville,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.7546,-122.1589,,Woodinville
+um-2023-nick-ostmo,Nick Ostmo,RB,Portland,OR,2023,https://gogriz.com/sports/football/roster/2023,UM,45.5202,-122.6742,,Lincoln HS
+um-2023-nick-williams,Nick Williams,WR,Oceanside,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,33.1959,-117.3795,,Oceanside HS
+um-2023-nico-ramos,Nico Ramos,PK,Miami,FL,2023,https://gogriz.com/sports/football/roster/2023,UM,25.7742,-80.1936,,Ransom Everglades HS
+um-2023-noah-kaschmitter,Noah Kaschmitter,DL,Grangeville,ID,2023,https://gogriz.com/sports/football/roster/2023,UM,45.9266,-116.1223,,Grangeville HS
+um-2023-padraig-lang,Padraig Lang,S,Bozeman,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.6794,-111.0440,,Bozeman
+um-2023-riley-wilson,Riley Wilson,LB,Prosper,TX,2023,https://gogriz.com/sports/football/roster/2023,UM,33.2372,-96.7977,2nd team,Prestonwood Christian
+um-2023-robert-whitehead,Robert Whitehead,CB,El Cajon,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,32.7948,-116.9625,,Steele Canyon HS
+um-2023-ronald-jackson,Ronald Jackson,CB,Detroit,MI,2023,https://gogriz.com/sports/football/roster/2023,UM,42.3316,-83.0466,,Belleville HS
+um-2023-ryan-simpson,Ryan Simpson,WR,Bozeman,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.6794,-111.0440,,Bozeman
+um-2023-ryan-tirrell,Ryan Tirrell,LB,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Loyola Sacred Heart
+um-2023-ryder-meyer,Ryder Meyer,S,Fairfield,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,47.6147,-111.9803,,Fairfield HS
+um-2023-sam-alford,Sam Alford,WR,Park City,UT,2023,https://gogriz.com/sports/football/roster/2023,UM,40.6461,-111.4980,,Park City HS
+um-2023-sam-vidlak,Sam Vidlak,QB,Applegate,OR,2023,https://gogriz.com/sports/football/roster/2023,UM,42.2571,-123.1682,,Hidden Valley HS
+um-2023-sawyer-racanelli,Sawyer Racanelli,WR,Brush Prairie,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,45.7302,-122.5513,,Hockinson HS
+um-2023-sloan-mcpherson,Sloan McPherson,DL,Savage,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,47.4528,-104.3433,,Savage HS
+um-2023-tanner-barbour,Tanner Barbour,S,Pullman,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,46.7296,-117.1799,,Pullman HS
+um-2023-tanner-huff,Tanner Huff,CB,Butte,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.0132,-112.5365,,Butte
+um-2023-tate-templeton,Tate Templeton,OL,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Sentinel
+um-2023-tj-rausch,TJ Rausch,S,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Sentinel
+um-2023-trajon-cotton,TraJon Cotton,S,Sacramento,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,38.5811,-121.4939,,Inderkum HS
+um-2023-travis-benham,Travis Benham,P,Pacifica,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,37.5980,-122.4995,,Archbishop Riordan HS
+um-2023-trevin-gradney,Trevin Gradney,CB,Billings,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,45.7875,-108.4961,1st team,West
+um-2023-tyler-flink,Tyler Flink,LB,Missoula,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.8701,-113.9953,,Big Sky
+um-2023-tyson-rostad,Tyson Rostad,S,Hamilton,MT,2023,https://gogriz.com/sports/football/roster/2023,UM,46.2472,-114.1555,,Hamilton HS
+um-2023-vincent-genatone,Vincent Genatone,LB,North Platte,NE,2023,https://gogriz.com/sports/football/roster/2023,UM,41.1368,-100.7613,,North Platte HS
+um-2023-will-jenkins,Will Jenkins,DL,Everett,WA,2023,https://gogriz.com/sports/football/roster/2023,UM,47.9793,-122.2127,,Glacier Peak HS
+um-2023-wyatt-wegener,Wyatt Wegener,DL,Algona,IA,2023,https://gogriz.com/sports/football/roster/2023,UM,43.0700,-94.2330,,Algona HS
+um-2023-xavier-harris,Xavier Harris,RB,Oxnard,CA,2023,https://gogriz.com/sports/football/roster/2023,UM,34.1976,-119.1804,,Oxnard HS
+msu-2024-adam-jones,Adam Jones,RB,Missoula,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.8701,-113.9953,honorable mention,Sentinel
+msu-2024-aidan-garrigan,Aidan Garrigan,WR,Magnolia,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,30.2096,-95.7508,,Magnolia
+msu-2024-aiden-kaplan,Aiden Kaplan,OL,Montgomery,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,30.3883,-95.6963,,Lake Creek
+msu-2024-aj-tanupo,AJ Tanupo,DT,Tacoma,WA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.2455,-122.4383,,Eastside Catholic
+msu-2024-alec-eckert,Alec Eckert,DT,Lewiston,ID,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.4196,-117.0216,,Lewiston
+msu-2024-andrew-powdrell,Andrew Powdrell,DB,The Woodlands,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,30.1734,-95.5047,2nd team,College Park
+msu-2024-blake-schmidt,Blake Schmidt,DT,San Diego,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,32.7157,-117.1638,,Monte Vista
+msu-2024-blake-stillwell,Blake Stillwell,S,Winter Garden,FL,2024,https://msubobcats.com/sports/football/roster/2024,MSU,28.5657,-81.5857,,West Orange HS
+msu-2024-braden-zimmer,Braden Zimmer,OL,Billings,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.7875,-108.4961,,West
+msu-2024-brendan-hall,Brendan Hall,P/KO,Springtown,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,32.9660,-97.6836,2nd team,Springtown
+msu-2024-brendon-ross,Brendon Ross,DB,Rockwall,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,32.9312,-96.4597,,Rockwall
+msu-2024-brock-steel,Brock Steel,DB,Sheridan,WY,2024,https://msubobcats.com/sports/football/roster/2024,MSU,44.7972,-106.9562,,Sheridan
+msu-2024-brody-grebe,Brody Grebe,DE,Melstone,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.5991,-107.8695,1st team,Melstone/Roundup
+msu-2024-bryce-grebe,Bryce Grebe,LB,Melstone,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.5991,-107.8695,,Melstone
+msu-2024-burke-mastel,Burke Mastel,OL,Red Lodge,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.1859,-109.2471,,Red Lodge
+msu-2024-caden-dowler,Caden Dowler,S/N,Billings,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.7875,-108.4961,,West
+msu-2024-carson-williams,Carson Williams,DB,Houston,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,29.7589,-95.3677,,Westfield
+msu-2024-casey-kautzman,Casey Kautzman,K/P,Butte,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.0132,-112.5365,,Butte
+msu-2024-cedric-jefferson,Cedric Jefferson,OL,Temecula,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,33.4946,-117.1474,,Chaparral
+msu-2024-chance-wilson,Chance Wilson,QB,Owasso,OK,2024,https://msubobcats.com/sports/football/roster/2024,MSU,36.2660,-95.8549,,Rejoice Christian
+msu-2024-cole-bullock,Cole Bullock,LB,Chatsworth,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,34.2572,-118.6017,,Sierra Canyon
+msu-2024-cole-sain,Cole Sain,OG/C,Darby,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.0227,-114.1781,2nd team,St. John Bosco
+msu-2024-cole-taylor,Cole Taylor,LB,Great Falls,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.5049,-111.2919,,CM Russell
+msu-2024-colson-coon,Colson Coon,RB,Sheridan,WY,2024,https://msubobcats.com/sports/football/roster/2024,MSU,44.7972,-106.9562,,Sheridan
+msu-2024-colter-petre,Colter Petre,DB,Helena,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.5927,-112.0363,,Helena
+msu-2024-conner-moore,Conner Moore,OT,Millbury,OH,2024,https://msubobcats.com/sports/football/roster/2024,MSU,41.5660,-83.4249,1st team,Lake
+msu-2024-dalton-noble,Dalton Noble,OL,Clancy,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.4649,-111.9867,,Jefferson County
+msu-2024-dane-steel,Dane Steel,WR,Sheridan,WY,2024,https://msubobcats.com/sports/football/roster/2024,MSU,44.7972,-106.9562,,Sheridan
+msu-2024-danny-uluilakepa,Danny Uluilakepa,LB,Puyallup,WA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.1849,-122.2921,2nd team,Puyallup
+msu-2024-dominic-solano,Dominic Solano,DE,Glendale,AZ,2024,https://msubobcats.com/sports/football/roster/2024,MSU,33.5387,-112.1860,,Cactus
+msu-2024-dru-polidore,Dru Polidore,S,Katy,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,29.7858,-95.8244,,Obra D. Tompkins
+msu-2024-dylan-rollins,Dylan Rollins,OL,Missoula,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.8701,-113.9953,,Sentinel
+msu-2024-elijah-elliott,Elijah Elliott,RB,Portland,OR,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.5202,-122.6742,,Central Catholic
+msu-2024-everett-carr,Everett Carr,OL,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Bozeman
+msu-2024-garrett-walchli,Garrett Walchli,WR,Hermiston,OR,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.8404,-119.2895,,Hermiston
+msu-2024-hudson-wiens,Hudson Wiens,DL,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Bozeman
+msu-2024-hunter-parsons,Hunter Parsons,DE,Sparks,NV,2024,https://msubobcats.com/sports/football/roster/2024,MSU,39.5349,-119.7543,,Spanish Springs
+msu-2024-hunter-provience,Hunter Provience,TE,San Diego,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,32.7157,-117.1638,,Christian
+msu-2024-hunter-sharbono,Hunter Sharbono,DT,Fairview,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.8564,-104.0449,,Fairview
+msu-2024-jabez-woods,Jabez Woods,WR,Spanaway,WA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.0979,-122.4243,,Graham-Kapowsin
+msu-2024-jackson-harmon,Jackson Harmon,CB,Anchorage,AK,2024,https://msubobcats.com/sports/football/roster/2024,MSU,61.2163,-149.8949,,South
+msu-2024-jacob-trimble,Jacob Trimble,WR,North Richland Hills,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,32.8343,-97.2289,,Fort Worth Christian
+msu-2024-jaden-perkins,Jaden Perkins,OL,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Bozeman
+msu-2024-jake-vigen,Jake Vigen,DE,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Gallatin
+msu-2024-jared-white,Jared White,RB,Frisco,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,33.1506,-96.8238,,Wakeland
+msu-2024-jaren-perkins,Jaren Perkins,DT,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Bozeman
+msu-2024-javonte-king,Javonte King,WR,Blackfoot,ID,2024,https://msubobcats.com/sports/football/roster/2024,MSU,43.1900,-112.3484,,Blackfoot
+msu-2024-jhase-mcmillan,Jhase McMillan,DB,Fulshear,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,29.6926,-95.9002,,Obra D. Tompkins
+msu-2024-jj-dolan,JJ Dolan,DB,Missoula,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.8701,-113.9953,,Sentinel
+msu-2024-jon-johnson,Jon Johnson,CB,Gardena,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,33.8816,-118.2936,,St. John Bosco
+msu-2024-jonathan-luhmann,Jonathan Luhmann,OL,Florence,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.6421,-114.1012,,Florence-Carlton
+msu-2024-jordan-reed,Jordan Reed,QB,El Centro,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,32.7920,-115.5631,,Central Union)
+msu-2024-josh-woodberry,Josh Woodberry,LB,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Gallatin
+msu-2024-jt-reed,JT Reed,OG,San Jose,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,37.3362,-121.8906,,Valley Christian
+msu-2024-julius-davis,Julius Davis,RB,Menomonee Falls,WI,2024,https://msubobcats.com/sports/football/roster/2024,MSU,43.1791,-88.1171,,Monomonie Falls
+msu-2024-justus-perkins,Justus Perkins,C,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Bozeman
+msu-2024-kee-christiansen,Kee Christiansen,WR,Dillon,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.2141,-112.6346,,Beaverhead County
+msu-2024-kenneth-eiden-iv,Kenneth Eiden IV,DE,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,honorable mention,Bozeman
+msu-2024-kory-boyd,Kory Boyd,DB,Dallas,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,32.7763,-96.7969,,Wylie East
+msu-2024-logan-fredericksen,Logan Fredericksen,DE,Rigby,ID,2024,https://msubobcats.com/sports/football/roster/2024,MSU,43.6722,-111.9149,,Rigby
+msu-2024-lonyatta-alexander-jr,Lonyatta Alexander Jr.,WR,Auburn,WA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.3075,-122.2302,,Kennedy
+msu-2024-luke-smith,Luke Smith,TE,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Bozeman
+msu-2024-luvens-valcin,Luvens Valcin,TE,Auburn,WA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.3075,-122.2302,,Auburn
+msu-2024-maclain-burckley,Maclain Burckley,WR,Billings,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.7875,-108.4961,,Senior
+msu-2024-marcus-wehr,Marcus Wehr,OT,Billings,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.7875,-108.4961,1st team,Central
+msu-2024-marqui-johnson,Marqui Johnson,WR,Philadelphia,PA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,39.9527,-75.1635,,Saguaro
+msu-2024-mason-dethman,Mason Dethman,LB,Brockton,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,48.1493,-104.9178,,Froid-Medicine Lake
+msu-2024-max-murphy,Max Murphy,FB,Billings,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.7875,-108.4961,,West
+msu-2024-mccade-oreilly,McCade O'Reilly,LB,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,1st team,Bozeman
+msu-2024-miles-jackson,Miles Jackson,CB,Portland,OR,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.5202,-122.6742,,Central Catholic
+msu-2024-myles-sansted,Myles Sansted,K,Alexandria,MN,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.8835,-95.3745,,Alexandria
+msu-2024-neil-daily,Neil Daily,LB,Billings,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.7875,-108.4961,,West
+msu-2024-nicholas-korom,Nicholas Korom,DL,Bismarck,ND,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.8083,-100.7837,,Century
+msu-2024-patrick-duchien,Patrick Duchien,QB,Florence,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.6421,-114.1012,,Florence-Carlton
+msu-2024-paul-brott,Paul Brott,DT,Billings,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.7875,-108.4961,2nd team,West
+msu-2024-rocky-lencioni,Rocky Lencioni,TE,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Bozeman
+msu-2024-rohan-jones,Rohan Jones,FB,Montreal,QC,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.5032,-73.5698,1st team,Collège André-Grasset
+msu-2024-ryan-bowles,Ryan Bowles,LB,Woodinville,WA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.7546,-122.1589,,Woodinville
+msu-2024-ryan-king,Ryan King,WR,Loganville,GA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,33.8390,-83.9007,,Grayson
+msu-2024-ryan-krahe,Ryan Krahe,LB,Great Falls,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.5049,-111.2919,,Great Falls
+msu-2024-ryan-lonergan,Ryan Lonergan,TE,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Bozeman
+msu-2024-ryan-nansel,Ryan Nansel,DB,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Gallatin
+msu-2024-ryder-trujillo,Ryder Trujillo,DL,Orange,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,33.7873,-117.8503,,Los Alamitos
+msu-2024-rylan-ortt,Rylan Ortt,S/N,Missoula,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.8701,-113.9953,1st team,Sentinel
+msu-2024-rylan-schlepp,Rylan Schlepp,TE,Bozeman,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.6794,-111.0440,,Gallatin
+msu-2024-samora-ezekiel,Samora Ezekiel,OL,Fort Worth,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,32.7532,-97.3327,,Paschal
+msu-2024-scottre-humphrey,Scottre Humphrey,RB,Seattle,WA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.6038,-122.3301,1st team,Rainier Beach
+msu-2024-seth-brock,Seth Brock,DE,Eagle,ID,2024,https://msubobcats.com/sports/football/roster/2024,MSU,43.6954,-116.3540,,Eagle
+msu-2024-seth-johnson,Seth Johnson,DB,Frisco,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,33.1506,-96.8238,,Reedy
+msu-2024-simeon-woodard,Simeon Woodard,CB,San Antonio,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,29.4246,-98.4951,,Veterans Memorial
+msu-2024-taco-dowler,Taco Dowler,WR,Billings,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.7875,-108.4961,1st team,West
+msu-2024-takhari-carr,Takhari Carr,DB,Compton,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,33.8949,-118.2266,,Dominguez
+msu-2024-taki-uluilakepa,Taki Uluilakepa,DB,Provo,UT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,40.2337,-111.6587,,Timpview
+msu-2024-talon-marsh,Talon Marsh,DL,Helena,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.5927,-112.0363,,Capital
+msu-2024-tayden-gray,Tayden Gray,DB,Arlington,TX,2024,https://msubobcats.com/sports/football/roster/2024,MSU,32.7356,-97.1071,,Trinity Leadership Academy
+msu-2024-thomas-buchanan,Thomas Buchanan,QB,Red Lodge,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.1859,-109.2471,,Red Lodge
+msu-2024-titan-fleischmann,Titan Fleischmann,OT,Pocatello,ID,2024,https://msubobcats.com/sports/football/roster/2024,MSU,42.8620,-112.4506,2nd team,Century
+msu-2024-tom-carter,Tom Carter,WR,Helena,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.5927,-112.0363,,Capital
+msu-2024-tommy-mellott,Tommy Mellott,QB,Butte,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.0132,-112.5365,1st team,Butte
+msu-2024-tommy-nilson,Tommy Nilson,OL,Missoula,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.8701,-113.9953,,Hellgate
+msu-2024-tommy-sullivan,Tommy Sullivan,LS,Everett,WA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.9793,-122.2127,,Archbishop Murphy
+msu-2024-ty-mccullouch,Ty McCullouch,WR,Moreno Valley,CA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,33.9375,-117.2306,,Rancho Verde
+msu-2024-tyson-pottenger,Tyson Pottenger,S,Coeur d'Alene,ID,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.6743,-116.7812,,Coeur d'Alene
+msu-2024-unterrio-latin-henley,Unterrio Latin-Henley,RB,Tacoma,WA,2024,https://msubobcats.com/sports/football/roster/2024,MSU,47.2455,-122.4383,,Washington
+msu-2024-zac-crews,Zac Crews,DE,Missoula,MT,2024,https://msubobcats.com/sports/football/roster/2024,MSU,46.8701,-113.9953,,Sentinel
+msu-2024-zac-nyland,Zac Nyland,C/OG,Meridian,ID,2024,https://msubobcats.com/sports/football/roster/2024,MSU,43.6086,-116.3923,,Owyhee
+msu-2024-zac-waible,Zac Waible,LB,Lake Oswego,OR,2024,https://msubobcats.com/sports/football/roster/2024,MSU,45.4207,-122.6706,,Lakeridge
+msu-2024-zachary-dodson-greene,Zachary Dodson-Greene,WR,Salem,OR,2024,https://msubobcats.com/sports/football/roster/2024,MSU,44.9392,-123.0331,,West Salem
+msu-2024-zack-black,Zack Black,DT,Meridian,ID,2024,https://msubobcats.com/sports/football/roster/2024,MSU,43.6086,-116.3923,,Rocky Mountain
+um-2024-aaron-fontes,Aaron Fontes,WR,Oxnard,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,34.1976,-119.1804,,Oxnard HS
+um-2024-andres-lehrmann,Andres Lehrmann,DE,Doral,FL,2024,https://gogriz.com/sports/football/roster/2024,UM,25.8195,-80.3553,,Doral Academy
+um-2024-austin-buehler,Austin Buehler,OL,Helena,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.5927,-112.0363,,Capital
+um-2024-beau-dantic,Beau Dantic,RB,Laurel,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.6691,-108.7715,,Laurel
+um-2024-bj-phillips,BJ Phillips,WR,San Antonio,TX,2024,https://gogriz.com/sports/football/roster/2024,UM,29.4246,-98.4951,,Cajon HS
+um-2024-brady-lang,Brady Lang,WR,Bozeman,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.6794,-111.0440,,Bozeman
+um-2024-brandon-casey,Brandon Casey,OL,Sandpoint,ID,2024,https://gogriz.com/sports/football/roster/2024,UM,48.2761,-116.5488,1st team,Sandpoint HS
+um-2024-braunson-henriksen,Braunson Henriksen,OL,Polson,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,47.6905,-114.1638,,Polson
+um-2024-brayton-boyer,Brayton Boyer,KP,Madison,NJ,2024,https://gogriz.com/sports/football/roster/2024,UM,40.7598,-74.4171,,Madison HS
+um-2024-brendan-murphy,Brendan Murphy,DL,Seattle,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,47.6038,-122.3301,,O'Dea
+um-2024-brooks-davis,Brooks Davis,WR,Brentwood,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,37.9318,-121.6960,,Heritage HS
+um-2024-cade-klimczak,Cade Klimczak,OL,Rockford,MI,2024,https://gogriz.com/sports/football/roster/2024,UM,43.1197,-85.5596,,Rockford HS
+um-2024-caleb-otlewski,Caleb Otlewski,LB,Melissa,TX,2024,https://gogriz.com/sports/football/roster/2024,UM,33.2862,-96.5722,,Melissa HS
+um-2024-cameron-gurnsey,Cameron Gurnsey,WR,Butte,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.0132,-112.5365,,Butte
+um-2024-cannon-panfiloff,Cannon Panfiloff,OL,Roy,UT,2024,https://gogriz.com/sports/football/roster/2024,UM,41.1715,-112.0274,,Roy
+um-2024-chase-mcgurran,Chase McGurran,S,Helena,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.5927,-112.0363,,Helena
+um-2024-chrishawn-gordon,Chrishawn Gordon,S,Oceanside,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,33.1959,-117.3795,,Valley Center HS
+um-2024-clay-oven,Clay Oven,LB,Billings,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.7875,-108.4961,,Central
+um-2024-cody-schweikert,Cody Schweikert,ATH,Columbia Falls,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.3697,-114.1916,,Columbia Falls HS
+um-2024-cole-grossman,Cole Grossman,TE,Vancouver,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,45.6307,-122.6745,,Skyview HS
+um-2024-colin-amick,Colin Amick,OT,Sammamish,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,47.6018,-122.0417,,Skyline HS
+um-2024-cooper-barnum,Cooper Barnum,LB,Vancouver,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,45.6307,-122.6745,,Skyview HS
+um-2024-cooper-walton,Cooper Walton,LB,Johnstown,CO,2024,https://gogriz.com/sports/football/roster/2024,UM,40.3350,-104.9093,,Roosevelt HS
+um-2024-cy-stevenson,Cy Stevenson,LB,Libby,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.3884,-115.5559,,Libby HS
+um-2024-dane-parker,Dane Parker,S,Puyallup,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,47.1849,-122.2921,,Puyallup
+um-2024-danny-sirmon,Danny Sirmon,TE,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,,Sentinel
+um-2024-dayton-toney,Dayton Toney,WR,Frisco,TX,2024,https://gogriz.com/sports/football/roster/2024,UM,33.1506,-96.8238,,Prestonwood Christian
+um-2024-declan-mccabe,Declan McCabe,OL,Waco,TX,2024,https://gogriz.com/sports/football/roster/2024,UM,31.5545,-97.1326,,Midway HS
+um-2024-dillon-botner,Dillon Botner,OL,Whitefish,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.4108,-114.3346,,Whitefish HS
+um-2024-drew-deck,Drew Deck,WR,Kalispell,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.2022,-114.3153,,Glacier
+um-2024-drew-klumph,Drew Klumph,WR,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,,Sentinel
+um-2024-dylan-cohen,Dylan Cohen,OL,Seattle,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,47.6038,-122.3301,,O'Dea
+um-2024-dylan-smith,Dylan Smith,DL,Whitehall,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.8708,-112.0975,,Whitehall HS
+um-2024-eli-gillman,Eli Gillman,RB,Dassel,MN,2024,https://gogriz.com/sports/football/roster/2024,UM,45.0816,-94.3069,2nd team,Dassel-Cokato HS
+um-2024-elijah-brady,Elijah Brady,CB,Seattle,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,47.6038,-122.3301,,West Seattle HS
+um-2024-erich-osteen,Erich Osteen,LB,Simi Valley,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,34.2677,-118.7538,,Chaminade Prep
+um-2024-erik-barker,Erik Barker,TE,Keizer,OR,2024,https://gogriz.com/sports/football/roster/2024,UM,44.9969,-123.0266,,McNary HS
+um-2024-evan-shafer,Evan Shafer,TE,Connersville,IN,2024,https://gogriz.com/sports/football/roster/2024,UM,39.6412,-85.1411,,Connersville HS
+um-2024-everett-johnson,Everett Johnson,OL,Turlock,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,37.4947,-120.8466,,Turlock HS
+um-2024-gabe-longin,Gabe Longin,S,Great Falls,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,47.5049,-111.2919,,Great Falls
+um-2024-gage-sliter,Gage Sliter,QB,Kalispell,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.2022,-114.3153,,Glacier
+um-2024-garrett-hustedt,Garrett Hustedt,LB,Omaha,NE,2024,https://gogriz.com/sports/football/roster/2024,UM,41.2587,-95.9384,,Mount Michael Benedictine
+um-2024-garrett-speer,Garrett Speer,DB,Sherwood,OR,2024,https://gogriz.com/sports/football/roster/2024,UM,45.3569,-122.8404,,Jesuit HS
+um-2024-geno-leonard,Geno Leonard,LB,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,,Sentinel
+um-2024-grady-walker,Grady Walker,ATH,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,,Sentinel
+um-2024-grant-glasgow,Grant Glasgow,KP,Lawrence,KS,2024,https://gogriz.com/sports/football/roster/2024,UM,38.9719,-95.2359,,Lawrence HS
+um-2024-grayson-pibal,Grayson Pibal,LS,Clackamas,OR,2024,https://gogriz.com/sports/football/roster/2024,UM,45.4147,-122.5533,,Clackamas HS
+um-2024-hayden-harris,Hayden Harris,DE,Mill Creek,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,47.8577,-122.2211,2nd team,Eastside Catholic
+um-2024-hayden-opitz,Hayden Opitz,LB,Helena,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.5927,-112.0363,,Capital
+um-2024-henry-nuce,Henry Nuce,DL,Kalispell,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.2022,-114.3153,,Glacier
+um-2024-ian-finch,Ian Finch,WR,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,,Hellgate
+um-2024-isaac-keim,Isaac Keim,TE,Kalispell,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.2022,-114.3153,,Glacier
+um-2024-isiah-childs,Isiah Childs,LB,Manhattan,KS,2024,https://gogriz.com/sports/football/roster/2024,UM,39.1836,-96.5717,,Wamego HS
+um-2024-jace-klucewich,Jace Klucewich,S,Frenchtown,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,47.0138,-114.2319,,Sentinel
+um-2024-jake-mason,Jake Mason,DL,Ferndale,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,48.8467,-122.5897,,Ferndale HS
+um-2024-jake-olson,Jake Olson,TE,Butte,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.0132,-112.5365,,Butte
+um-2024-jareb-ramos,Jareb Ramos,DL,Centennial,CO,2024,https://gogriz.com/sports/football/roster/2024,UM,39.5792,-104.8769,,Arapahoe HS
+um-2024-jaxon-lee,Jaxon Lee,S,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,honorable mention,Sentinel
+um-2024-jaxon-tucker,Jaxon Tucker,DL,Billings,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.7875,-108.4961,,West
+um-2024-jo-silver,Jo Silver,KP,Fremont,OH,2024,https://gogriz.com/sports/football/roster/2024,UM,41.3473,-83.1135,,Fremont-Ross HS
+um-2024-joe-weida,Joe Weida,TE,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,,Sentinel
+um-2024-jordan-dever,Jordan Dever,WR,Spokane,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,47.6572,-117.4235,,Shadle Park HS
+um-2024-joseph-grezmak,Joseph Grezmak,TE,Pilot Mountain,NC,2024,https://gogriz.com/sports/football/roster/2024,UM,36.3851,-80.4671,,East Surry HS
+um-2024-journey-grimsrud,Journey Grimsrud,OL,Huntley,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.8994,-108.3015,honorable mention,Huntley Project
+um-2024-junior-bergen,Junior Bergen,WR,Billings,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.7875,-108.4961,1st team,Senior
+um-2024-kade-boyd,Kade Boyd,S,Billings,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.7875,-108.4961,,Central
+um-2024-kade-cutler,Kade Cutler,S,Philipsburg,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.3322,-113.2945,,Flint Creek
+um-2024-kaden-huot,Kaden Huot,QB,Helena,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.5927,-112.0363,,Helena
+um-2024-kash-goicoechea,Kash Goicoechea,S,Kalispell,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.2022,-114.3153,,Glacier
+um-2024-kealii-ah-yat,Keali'i Ah Yat,QB,Kaneohe,HI,2024,https://gogriz.com/sports/football/roster/2024,UM,21.4186,-157.8042,,Kamehameha HS
+um-2024-keelan-white,Keelan White,WR,North Vancouver,BC,2024,https://gogriz.com/sports/football/roster/2024,UM,49.3206,-123.0738,2nd team,Handsworth Secondary
+um-2024-kellen-detrick,Kellen Detrick,DL,Havre,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.5537,-109.6778,,Havre
+um-2024-kenzel-lawler,Kenzel Lawler,CB,Corona,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,33.8753,-117.5664,,Elanor Roosevelt HS
+um-2024-kyon-loud,Kyon Loud,CB,Richmond,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,37.9358,-122.3477,,Junipero Serra HS
+um-2024-lekeldrick-bridges,Lekeldrick Bridges,WR,Cedar Hill,TX,2024,https://gogriz.com/sports/football/roster/2024,UM,32.5888,-96.9554,,Cedar Hill
+um-2024-liam-brown,Liam Brown,OL,Beaverton,OR,2024,https://gogriz.com/sports/football/roster/2024,UM,45.4872,-122.8038,,Sunset HS
+um-2024-logan-fife,Logan Fife,QB,Tracy,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,37.7386,-121.4201,,Tracy HS
+um-2024-lucas-freitas,Lucas Freitas,OL,Snoqualmie,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,47.5290,-121.8271,,Mount Si
+um-2024-luke-flowers,Luke Flowers,QB,Rigby,ID,2024,https://gogriz.com/sports/football/roster/2024,UM,43.6722,-111.9149,,Rigby
+um-2024-malae-fonoti,Malae Fonoti,RB,Laie,HI,2024,https://gogriz.com/sports/football/roster/2024,UM,21.6435,-157.9282,,Kahuku HS
+um-2024-matai-mataafa,Matai Mata'afa,DL,Lahaina,HI,2024,https://gogriz.com/sports/football/roster/2024,UM,20.8739,-156.6777,,Lahainaluna HS
+um-2024-matt-hilden,Matt Hilden,OL,Santa Rosa,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,38.4405,-122.7141,,Cardinal Newman HS
+um-2024-michael-ray,Michael Ray,OL,Yakima,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,46.6016,-120.5108,,Selah HS
+um-2024-monte-gillman,Monte Gillman,ATH,Dassel,MN,2024,https://gogriz.com/sports/football/roster/2024,UM,45.0816,-94.3069,,Dassel-Cokato HS
+um-2024-nick-ostmo,Nick Ostmo,RB,Portland,OR,2024,https://gogriz.com/sports/football/roster/2024,UM,45.5202,-122.6742,,Lincoln HS
+um-2024-noah-kaschmitter,Noah Kaschmitter,DL,Grangeville,ID,2024,https://gogriz.com/sports/football/roster/2024,UM,45.9266,-116.1223,,Grangeville HS
+um-2024-owen-reynolds,Owen Reynolds,S,Red Lodge,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.1859,-109.2471,,Red Lodge
+um-2024-padraig-lang,Padraig Lang,S,Bozeman,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.6794,-111.0440,,Bozeman
+um-2024-patrick-hayden,Patrick Hayden,DT,Deptford,NJ,2024,https://gogriz.com/sports/football/roster/2024,UM,39.8272,-75.1236,,Gateway Regional HS
+um-2024-prince-ford,Prince Ford,CB,Concord,NC,2024,https://gogriz.com/sports/football/roster/2024,UM,35.4094,-80.5800,,Cox Mill HS
+um-2024-rb-wilson-v,RB Wilson V,DL,Henderson,NV,2024,https://gogriz.com/sports/football/roster/2024,UM,36.0301,-114.9815,,Green Valley HS
+um-2024-riley-wilson,Riley Wilson,LB,Prosper,TX,2024,https://gogriz.com/sports/football/roster/2024,UM,33.2372,-96.7977,2nd team,Prestonwood Christian
+um-2024-ronald-jackson,Ronald Jackson,CB,Detroit,MI,2024,https://gogriz.com/sports/football/roster/2024,UM,42.3316,-83.0466,,Belleville HS
+um-2024-ryan-simpson,Ryan Simpson,WR,Bozeman,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.6794,-111.0440,,Bozeman
+um-2024-ryan-tirrell,Ryan Tirrell,LB,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,2nd team,Loyola Sacred Heart
+um-2024-ryder-meyer,Ryder Meyer,S,Fairfield,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,47.6147,-111.9803,,Fairfield HS
+um-2024-sam-alford,Sam Alford,WR,Park City,UT,2024,https://gogriz.com/sports/football/roster/2024,UM,40.6461,-111.4980,,Park City HS
+um-2024-sawyer-racanelli,Sawyer Racanelli,WR,Brush Prairie,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,45.7302,-122.5513,,Hockinson HS
+um-2024-sloan-mcpherson,Sloan McPherson,DL,Savage,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,47.4528,-104.3433,,Savage HS
+um-2024-stevie-rocker-jr,Stevie Rocker Jr.,RB,Tucson,AZ,2024,https://gogriz.com/sports/football/roster/2024,UM,32.2229,-110.9748,,Canyon Del Oro HS
+um-2024-talen-reynolds,Talen Reynolds,RB,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,,Loyola Sacred Heart
+um-2024-tanner-huff,Tanner Huff,CB,Butte,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.0132,-112.5365,,Butte
+um-2024-tate-templeton,Tate Templeton,OL,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,,Sentinel
+um-2024-tj-rausch,TJ Rausch,S,Missoula,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.8701,-113.9953,2nd team,Sentinel
+um-2024-tommy-running-rabbit,Tommy Running Rabbit,ATH,Browning,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,48.5577,-113.0173,,Browning HS
+um-2024-torin-jeske,Torin Jeske,OL,Bozeman,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.6794,-111.0440,,Bozeman
+um-2024-trevin-gradney,Trevin Gradney,CB,Billings,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,45.7875,-108.4961,2nd team,West
+um-2024-trevor-steinbach,Trevor Steinbach,OL,Sammamish,WA,2024,https://gogriz.com/sports/football/roster/2024,UM,47.6018,-122.0417,,Skyline HS
+um-2024-ty-morrison,Ty Morrison,KP,Valencia,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,34.4132,-118.5598,,Valencia
+um-2024-tyson-rostad,Tyson Rostad,S,Hamilton,MT,2024,https://gogriz.com/sports/football/roster/2024,UM,46.2472,-114.1555,,Hamilton HS
+um-2024-tyson-simmons,Tyson Simmons,DE,Chandler,AZ,2024,https://gogriz.com/sports/football/roster/2024,UM,33.2880,-111.8415,,Basha HS
+um-2024-vai-kaho,Vai Kaho,LB,Reno,NV,2024,https://gogriz.com/sports/football/roster/2024,UM,39.5262,-119.8127,,Bishop Manogue HS
+um-2024-xavier-harris,Xavier Harris,RB,Oxnard,CA,2024,https://gogriz.com/sports/football/roster/2024,UM,34.1976,-119.1804,,Oxnard HS
+msu-2025-adam-jones,Adam Jones,RB,Missoula,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.8701,-113.9953,honorable mention,Sentinel
+msu-2025-aiden-kaplan,Aiden Kaplan,OL,Montgomery,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,30.3883,-95.6963,,Lake Creek
+msu-2025-aj-tanupo,AJ Tanupo,DT,Tacoma,WA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.2455,-122.4383,,Eastside Catholic
+msu-2025-alec-eckert,Alec Eckert,DT,Lewiston,ID,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.4196,-117.0216,honorable mention,Lewiston
+msu-2025-ben-winters,Ben Winters,OL,Kalispell,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,48.2022,-114.3153,,Glacier
+msu-2025-blaine-downing,Blaine Downing,DE,Saco,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,48.4566,-107.3438,,Saco/Malta played FB at Malta
+msu-2025-braden-zimmer,Braden Zimmer,OL,Billings,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.7875,-108.4961,,West
+msu-2025-brendon-ross,Brendon Ross,DB,Rockwall,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,32.9312,-96.4597,,Rockwall
+msu-2025-brock-steel,Brock Steel,LB,Sheridan,WY,2025,https://msubobcats.com/sports/football/roster/2025,MSU,44.7972,-106.9562,,Sheridan
+msu-2025-brody-johnson,Brody Johnson,LS,Peoria,AZ,2025,https://msubobcats.com/sports/football/roster/2025,MSU,33.6104,-112.2423,,Liberty
+msu-2025-bryant-meredith,Bryant Meredith,DB,Concord,CA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,37.9769,-122.0336,,De La Salle
+msu-2025-bryce-grebe,Bryce Grebe,LB,Melstone,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.5991,-107.8695,,Melstone
+msu-2025-burke-mastel,Burke Mastel,OL,Red Lodge,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.1859,-109.2471,honorable mention,Red Lodge
+msu-2025-caden-dowler,Caden Dowler,DB,Billings,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.7875,-108.4961,1st team,West
+msu-2025-cale-breslin,Cale Breslin,RB,Las Vegas,NV,2025,https://msubobcats.com/sports/football/roster/2025,MSU,36.1674,-115.1484,,Faith Lutheran
+msu-2025-carson-williams,Carson Williams,DB,Houston,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,29.7589,-95.3677,,Westfield
+msu-2025-carter-cocke,Carter Cocke,TE,Sumner,WA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.2062,-122.2312,,Sumner
+msu-2025-carter-curnow,Carter Curnow,TE,Dillon,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.2141,-112.6346,,Beaverhead County
+msu-2025-cedric-jefferson,Cedric Jefferson,OL,Temecula,CA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,33.4946,-117.1474,honorable mention,Chaparral
+msu-2025-chance-wilson,Chance Wilson,QB,Owasso,OK,2025,https://msubobcats.com/sports/football/roster/2025,MSU,36.2660,-95.8549,,Rejoice Christian
+msu-2025-chris-long,Chris Long,WR,Willingboro,NJ,2025,https://msubobcats.com/sports/football/roster/2025,MSU,40.0289,-74.8808,,Willingboro
+msu-2025-colby-frokjer,Colby Frokjer,P,West Haven,UT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,41.2050,-112.0489,,Roy
+msu-2025-cole-taylor,Cole Taylor,LB,Great Falls,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.5049,-111.2919,2nd team,CM Russell
+msu-2025-colson-coon,Colson Coon,RB,Sheridan,WY,2025,https://msubobcats.com/sports/football/roster/2025,MSU,44.7972,-106.9562,,Sheridan
+msu-2025-colter-petre,Colter Petre,DB,Helena,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.5927,-112.0363,,Helena
+msu-2025-dalton-noble,Dalton Noble,OL,Clancy,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.4649,-111.9867,,Jefferson County
+msu-2025-dane-steel,Dane Steel,WR,Sheridan,WY,2025,https://msubobcats.com/sports/football/roster/2025,MSU,44.7972,-106.9562,,Sheridan
+msu-2025-dominic-solano,Dominic Solano,DE,Glendale,AZ,2025,https://msubobcats.com/sports/football/roster/2025,MSU,33.5387,-112.1860,,Cactus
+msu-2025-dylan-rollins,Dylan Rollins,OL,Missoula,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.8701,-113.9953,,Sentinel
+msu-2025-everett-carr,Everett Carr,OL,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Bozeman
+msu-2025-george-helms,George Helms,RB,Big Sky,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.2590,-111.3087,,Lone Peak/IMG Academy (Florida)
+msu-2025-grant-vigen,Grant Vigen,QB,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Gallatin
+msu-2025-graysen-schneider,Graysen Schneider,DT,Stewartville,MN,2025,https://msubobcats.com/sports/football/roster/2025,MSU,43.8554,-92.4883,,Stewartville
+msu-2025-hayden-gunlock,Hayden Gunlock,DB,Meridian,ID,2025,https://msubobcats.com/sports/football/roster/2025,MSU,43.6086,-116.3923,,Rocky Mountain
+msu-2025-hudson-wiens,Hudson Wiens,DL,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Bozeman
+msu-2025-hunter-parsons,Hunter Parsons,DE,Sparks,NV,2025,https://msubobcats.com/sports/football/roster/2025,MSU,39.5349,-119.7543,honorable mention,Spanish Springs
+msu-2025-hunter-provience,Hunter Provience,TE,San Diego,CA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,32.7157,-117.1638,,Christian
+msu-2025-hunter-sharbono,Hunter Sharbono,DT,Fairview,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.8564,-104.0449,,Fairview
+msu-2025-ife-ohalete,Ife Ohalete,DB,Austin,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,30.2649,-97.7474,,Lake Travis
+msu-2025-jabez-woods,Jabez Woods,WR,Spanaway,WA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.0979,-122.4243,,Graham-Kapowsin
+msu-2025-jackson-harmon,Jackson Harmon,DB,Anchorage,AK,2025,https://msubobcats.com/sports/football/roster/2025,MSU,61.2163,-149.8949,,South
+msu-2025-jacob-trimble,Jacob Trimble,WR,North Richland Hills,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,32.8343,-97.2289,,Fort Worth Christian
+msu-2025-jake-vigen,Jake Vigen,DE,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Gallatin
+msu-2025-jared-white,Jared White,RB,Frisco,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,33.1506,-96.8238,,Wakeland
+msu-2025-jaren-perkins,Jaren Perkins,DT,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Bozeman
+msu-2025-javonte-king,Javonte King,WR,Blackfoot,ID,2025,https://msubobcats.com/sports/football/roster/2025,MSU,43.1900,-112.3484,,Blackfoot
+msu-2025-jhase-mcmillan,Jhase McMillan,DB,Fulshear,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,29.6926,-95.9002,,Obra D. Tompkins
+msu-2025-jj-dolan,JJ Dolan,DB,Missoula,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.8701,-113.9953,,Sentinel
+msu-2025-jonathan-luhmann,Jonathan Luhmann,OL,Florence,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.6421,-114.1012,,Florence-Carlton
+msu-2025-jordan-reed,Jordan Reed,WR,El Centro,CA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,32.7920,-115.5631,,Central Union)
+msu-2025-josaiah-asuega,Josaiah Asuega,DT,Port Orchard,WA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.5316,-122.6384,,South Kitsap
+msu-2025-josh-woodberry,Josh Woodberry,LB,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Gallatin
+msu-2025-jt-reed,JT Reed,OG,San Jose,CA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,37.3362,-121.8906,honorable mention,Valley Christian
+msu-2025-julius-davis,Julius Davis,RB,Menomonee Falls,WI,2025,https://msubobcats.com/sports/football/roster/2025,MSU,43.1791,-88.1171,2nd team,Monomonie Falls
+msu-2025-justin-lamson,Justin Lamson,QB,El Dorado Hills,CA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,38.6561,-121.0743,2nd team,Oak Ridge
+msu-2025-kash-embry,Kash Embry,WR,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Bozeman
+msu-2025-kee-christiansen,Kee Christiansen,WR,Dillon,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.2141,-112.6346,,Beaverhead County
+msu-2025-kenneth-eiden-iv,Kenneth Eiden IV,DE,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,1st team,Bozeman
+msu-2025-kory-boyd,Kory Boyd,DB,Dallas,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,32.7763,-96.7969,,Wylie East
+msu-2025-logan-fredericksen,Logan Fredericksen,DE,Rigby,ID,2025,https://msubobcats.com/sports/football/roster/2025,MSU,43.6722,-111.9149,,Rigby
+msu-2025-luke-oxarart,Luke Oxarart,DB,Montana City,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.5409,-111.9463,,Jefferson County
+msu-2025-luke-smith,Luke Smith,TE,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Bozeman
+msu-2025-luvens-valcin,Luvens Valcin,TE,Auburn,WA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.3075,-122.2302,,Auburn
+msu-2025-major-thornhill,Major Thornhill,DE,Gunter,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,33.4499,-96.7446,,Gunter
+msu-2025-malachi-claunch,Malachi Claunch,RB,Billings,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.7875,-108.4961,,West
+msu-2025-marcus-coleman-ii,Marcus Coleman II,CB,Spring,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,30.0796,-95.4188,,Klein Cain
+msu-2025-mason-dethman,Mason Dethman,DB,Brockton,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,48.1493,-104.9178,,Froid-Medicine Lake
+msu-2025-maxwell-hendrick,Maxwell Hendrick,WR,Tomball,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,30.0972,-95.6161,,Klein Cain
+msu-2025-michael-rubich,Michael Rubich,K,Rock Springs,WY,2025,https://msubobcats.com/sports/football/roster/2025,MSU,41.5861,-109.2195,,Rock Springs
+msu-2025-myles-sansted,Myles Sansted,K,Alexandria,MN,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.8835,-95.3745,,Alexandria
+msu-2025-nate-thornton,Nate Thornton,OL,Poulsbo,WA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.7391,-122.6393,,North Kitsap
+msu-2025-neil-daily,Neil Daily,LB,Billings,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.7875,-108.4961,,West
+msu-2025-nicholas-maloff,Nicholas Maloff,OL,Meridian,ID,2025,https://msubobcats.com/sports/football/roster/2025,MSU,43.6086,-116.3923,,Meridian
+msu-2025-nick-seymour,Nick Seymour,WR,Valencia,CA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,34.4132,-118.5598,,Valencia
+msu-2025-parker-mady,Parker Mady,WR,University Place,WA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.2258,-122.5371,,Curtis
+msu-2025-patrick-duchien,Patrick Duchien,QB,Florence,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.6421,-114.1012,,Florence-Carlton
+msu-2025-paul-brott,Paul Brott,DT,Billings,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.7875,-108.4961,1st team,West
+msu-2025-river-warren,River Warren,QB,Edmond,OK,2025,https://msubobcats.com/sports/football/roster/2025,MSU,35.6571,-97.4649,,Del City
+msu-2025-rocky-lencioni,Rocky Lencioni,TE,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Bozeman
+msu-2025-ryan-bowles,Ryan Bowles,LB,Woodinville,WA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.7546,-122.1589,,Woodinville
+msu-2025-ryan-king,Ryan King,WR,Loganville,GA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,33.8390,-83.9007,,Grayson
+msu-2025-ryan-krahe,Ryan Krahe,LB,Great Falls,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.5049,-111.2919,,Great Falls
+msu-2025-rylan-schlepp,Rylan Schlepp,TE,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Gallatin
+msu-2025-samora-ezekiel,Samora Ezekiel,OL,Fort Worth,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,32.7532,-97.3327,,Paschal
+msu-2025-seth-brock,Seth Brock,DE,Eagle,ID,2025,https://msubobcats.com/sports/football/roster/2025,MSU,43.6954,-116.3540,,Eagle
+msu-2025-seth-johnson,Seth Johnson,DB,Frisco,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,33.1506,-96.8238,,Reedy
+msu-2025-shanko-kornachuk,Shanko Kornachuk,RB,Lake Oswego,OR,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.4207,-122.6706,,Lakeridge
+msu-2025-taco-dowler,Taco Dowler,WR,Billings,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.7875,-108.4961,1st team,West
+msu-2025-takhari-carr,Takhari Carr,DB,Compton,CA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,33.8949,-118.2266,,Dominguez
+msu-2025-taki-uluilakepa,Taki Uluilakepa,DB,Provo,UT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,40.2337,-111.6587,,Timpview
+msu-2025-talon-marsh,Talon Marsh,DL,Helena,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.5927,-112.0363,,Capital
+msu-2025-tayden-gray,Tayden Gray,DB,Arlington,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,32.7356,-97.1071,2nd team,Trinity Leadership Academy
+msu-2025-thomas-buchanan,Thomas Buchanan,TE,Red Lodge,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.1859,-109.2471,,Red Lodge
+msu-2025-tim-thomas-ii,Tim Thomas II,DB,Houston,TX,2025,https://msubobcats.com/sports/football/roster/2025,MSU,29.7589,-95.3677,,College Park
+msu-2025-titan-fleischmann,Titan Fleischmann,OT,Pocatello,ID,2025,https://msubobcats.com/sports/football/roster/2025,MSU,42.8620,-112.4506,1st team,Century
+msu-2025-tom-carter,Tom Carter,WR,Helena,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.5927,-112.0363,,Capital
+msu-2025-tommy-nilson,Tommy Nilson,OL,Missoula,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.8701,-113.9953,,Hellgate
+msu-2025-tommy-springman,Tommy Springman,TE,Bozeman,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.6794,-111.0440,,Gallatin
+msu-2025-vaughn-wirkus,Vaughn Wirkus,OL,Helena,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.5927,-112.0363,,Capital
+msu-2025-vinnie-souza,Vinnie Souza,LB,Billings,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.7875,-108.4961,,Central
+msu-2025-xavier-ahrens,Xavier Ahrens,LB,Tacoma,WA,2025,https://msubobcats.com/sports/football/roster/2025,MSU,47.2455,-122.4383,,Curtis
+msu-2025-zac-crews,Zac Crews,DE,Missoula,MT,2025,https://msubobcats.com/sports/football/roster/2025,MSU,46.8701,-113.9953,,Sentinel
+msu-2025-zac-nyland,Zac Nyland,C/OG,Meridian,ID,2025,https://msubobcats.com/sports/football/roster/2025,MSU,43.6086,-116.3923,,Owyhee
+msu-2025-zac-waible,Zac Waible,LB,Lake Oswego,OR,2025,https://msubobcats.com/sports/football/roster/2025,MSU,45.4207,-122.6706,,Lakeridge
+msu-2025-zack-black,Zack Black,DT,Meridian,ID,2025,https://msubobcats.com/sports/football/roster/2025,MSU,43.6086,-116.3923,,Rocky Mountain
+um-2025-austin-buehler,Austin Buehler,OL,Helena,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.5927,-112.0363,,Capital
+um-2025-blake-bohannon,Blake Bohannon,WR,Woodstock,GA,2025,https://gogriz.com/sports/football/roster/2025,UM,34.1014,-84.5192,,Etowah HS
+um-2025-brady-beaner,Brady Beaner,S,Anacortes,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,48.5168,-122.6126,,Anacortes HS
+um-2025-braydon-bailey,Braydon Bailey,DT,Kona,HI,2025,https://gogriz.com/sports/football/roster/2025,UM,19.6419,-155.9969,,Kahuku HS
+um-2025-bridger-salvevold,Bridger Salvevold,LB,Culbertson,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.1449,-104.5166,,Culbertson HS
+um-2025-bridger-smith,Bridger Smith,WR,Kalispell,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.2022,-114.3153,,Glacier
+um-2025-brock-beaner,Brock Beaner,S,Anacortes,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,48.5168,-122.6126,,Anacortes HS
+um-2025-brooks-davis,Brooks Davis,WR,Brentwood,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,37.9318,-121.6960,honorable mention,Heritage HS
+um-2025-cade-klimczak,Cade Klimczak,OL,Rockford,MI,2025,https://gogriz.com/sports/football/roster/2025,UM,43.1197,-85.5596,,Rockford HS
+um-2025-caleb-moran,Caleb Moran,LB,Milton,GA,2025,https://gogriz.com/sports/football/roster/2025,UM,34.1134,-84.2694,,Milton HS
+um-2025-caleb-otlewski,Caleb Otlewski,LB,Melissa,TX,2025,https://gogriz.com/sports/football/roster/2025,UM,33.2862,-96.5722,honorable mention,Melissa HS
+um-2025-cameron-gurnsey,Cameron Gurnsey,WR,Butte,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.0132,-112.5365,,Butte
+um-2025-cannon-panfiloff,Cannon Panfiloff,OL,Roy,UT,2025,https://gogriz.com/sports/football/roster/2025,UM,41.1715,-112.0274,1st team,Roy
+um-2025-carter-bowen,Carter Bowen,OL,Dawson,MN,2025,https://gogriz.com/sports/football/roster/2025,UM,44.9327,-96.0545,,Dawson-Boyd HS
+um-2025-chase-cook,Chase Cook,RB,Red Lodge,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,45.1859,-109.2471,,Red Lodge
+um-2025-clay-oven,Clay Oven,LB,Billings,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,45.7875,-108.4961,,Central
+um-2025-cody-schweikert,Cody Schweikert,ATH,Columbia Falls,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.3697,-114.1916,,Columbia Falls HS
+um-2025-cole-harpole,Cole Harpole,DL,Gunter,TX,2025,https://gogriz.com/sports/football/roster/2025,UM,33.4499,-96.7446,,Gunter
+um-2025-cole-muilenburg,Cole Muilenburg,DL,Gig Harbor,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.3260,-122.5879,,Peninsula HS
+um-2025-colin-amick,Colin Amick,OL,Sammamish,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.6018,-122.0417,,Skyline HS
+um-2025-colton-lentz,Colton Lentz,LB,Nooksack,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,48.9240,-122.3237,,Nooksack Valley HS
+um-2025-cooper-buffington,Cooper Buffington,DL,Winfield,IA,2025,https://gogriz.com/sports/football/roster/2025,UM,41.1288,-91.4380,,Winfield-Mt. Union
+um-2025-cy-stevenson,Cy Stevenson,LB,Libby,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.3884,-115.5559,,Libby HS
+um-2025-dane-parker,Dane Parker,S,Puyallup,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.1849,-122.2921,,Puyallup
+um-2025-danny-sirmon,Danny Sirmon,TE,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,,Sentinel
+um-2025-deante-gentry,DeAnte Gentry,DB,Fort Worth,TX,2025,https://gogriz.com/sports/football/roster/2025,UM,32.7532,-97.3327,,Lamar HS
+um-2025-derek-moreland,Derek Moreland,DL,Fresno,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,36.7394,-119.7848,,Clovis West HS
+um-2025-diezel-wilkinson,Diezel Wilkinson,S,Spokane,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.6572,-117.4235,,East Valley HS
+um-2025-dillon-botner,Dillon Botner,OL,Whitefish,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.4108,-114.3346,,Whitefish HS
+um-2025-drew-deck,Drew Deck,WR,Kalispell,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.2022,-114.3153,2nd team,Glacier
+um-2025-drew-price,Drew Price,QB,Jacksonville,FL,2025,https://gogriz.com/sports/football/roster/2025,UM,30.3262,-81.6579,,Ponte Vedra HS
+um-2025-dylan-jemtegaard,Dylan Jemtegaard,OL,Yelm,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,46.9414,-122.6064,,Yelm HS
+um-2025-eli-gillman,Eli Gillman,RB,Dassel,MN,2025,https://gogriz.com/sports/football/roster/2025,UM,45.0816,-94.3069,1st team,Dassel-Cokato HS
+um-2025-elijah-brady,Elijah Brady,CB,Seattle,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.6038,-122.3301,,West Seattle HS
+um-2025-elijawah-tolbert,Elijawah Tolbert,LB,Chicago,IL,2025,https://gogriz.com/sports/football/roster/2025,UM,41.8756,-87.6244,,Hillcrest HS
+um-2025-evan-shafer,Evan Shafer,TE,Connersville,IN,2025,https://gogriz.com/sports/football/roster/2025,UM,39.6412,-85.1411,1st team,Connersville HS
+um-2025-everett-johnson,Everett Johnson,OL,Turlock,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,37.4947,-120.8466,,Turlock HS
+um-2025-ezra-meyer,Ezra Meyer,OL,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,,Big Sky
+um-2025-fynn-ridgeway,Fynn Ridgeway,S,Whitefish,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.4108,-114.3346,,Whitefish HS
+um-2025-gage-sliter,Gage Sliter,QB,Kalispell,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.2022,-114.3153,,Glacier
+um-2025-garrett-speer,Garrett Speer,DB,Sherwood,OR,2025,https://gogriz.com/sports/football/roster/2025,UM,45.3569,-122.8404,,Jesuit HS
+um-2025-geno-leonard,Geno Leonard,LB,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,,Sentinel
+um-2025-giovanni-pifferini,Giovanni Pifferini,DL,Placerville,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,38.7296,-120.7985,,El Dorado HS
+um-2025-grady-walker,Grady Walker,LB,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,,Sentinel
+um-2025-grayson-pibal,Grayson Pibal,LS,Clackamas,OR,2025,https://gogriz.com/sports/football/roster/2025,UM,45.4147,-122.5533,2nd team,Clackamas HS
+um-2025-hashim-jones,Hashim Jones,RB,Hartford,CT,2025,https://gogriz.com/sports/football/roster/2025,UM,41.7662,-72.6733,,Capital Prep
+um-2025-hayden-opitz,Hayden Opitz,LB,Helena,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.5927,-112.0363,,Capital
+um-2025-hayden-schwartz,Hayden Schwartz,DL,Jacksonville,FL,2025,https://gogriz.com/sports/football/roster/2025,UM,30.3262,-81.6579,,The Bolles School
+um-2025-hunter-peck,Hunter Peck,DE,Windsor,CO,2025,https://gogriz.com/sports/football/roster/2025,UM,40.4775,-104.9014,1st team,Windsor HS
+um-2025-ian-finch,Ian Finch,WR,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,,Hellgate
+um-2025-isaac-keim,Isaac Keim,DL,Kalispell,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.2022,-114.3153,,Glacier
+um-2025-jake-jensen,Jake Jensen,QB,Pleasant Grove,UT,2025,https://gogriz.com/sports/football/roster/2025,UM,40.3640,-111.7387,,Pleasant Grove HS
+um-2025-jake-mason,Jake Mason,DL,Ferndale,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,48.8467,-122.5897,honorable mention,Ferndale HS
+um-2025-jake-olson,Jake Olson,TE,Butte,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.0132,-112.5365,,Butte
+um-2025-jammel-ward,Jammel Ward,WR,Nacogdoches,TX,2025,https://gogriz.com/sports/football/roster/2025,UM,31.6037,-94.6560,,Royse City HS
+um-2025-jareb-ramos,Jareb Ramos,DL,Centennial,CO,2025,https://gogriz.com/sports/football/roster/2025,UM,39.5792,-104.8769,,Arapahoe HS
+um-2025-jeilani-davis,Jeilani Davis,S,Inglewood,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,33.9562,-118.3531,,Mater Dei HS
+um-2025-jo-silver,Jo Silver,KP,Fremont,OH,2025,https://gogriz.com/sports/football/roster/2025,UM,41.3473,-83.1135,,Fremont-Ross HS
+um-2025-jordan-dever,Jordan Dever,WR,Spokane,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.6572,-117.4235,,Shadle Park HS
+um-2025-jose-balver-mendoza,Jose Balver-Mendoza,OL,Athens,GA,2025,https://gogriz.com/sports/football/roster/2025,UM,33.9598,-83.3764,,Cedar Shoals HS
+um-2025-josh-gale,Josh Gale,TE,Gilbert,AZ,2025,https://gogriz.com/sports/football/roster/2025,UM,33.3065,-111.7394,,Williams Field HS
+um-2025-justus-breston,Justus Breston,CB,Atlanta,GA,2025,https://gogriz.com/sports/football/roster/2025,UM,33.7545,-84.3898,,Campbell HS
+um-2025-kade-boyd,Kade Boyd,S,Billings,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,45.7875,-108.4961,,Central
+um-2025-kade-cutler,Kade Cutler,S,Philipsburg,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.3322,-113.2945,,Flint Creek
+um-2025-kaikoa-kanakaole,Kaikoa Kanakaole,OL,Kapa'a,HI,2025,https://gogriz.com/sports/football/roster/2025,UM,22.0954,-159.3338,,Saint Louis HS
+um-2025-kash-goicoechea,Kash Goicoechea,S,Kalispell,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.2022,-114.3153,,Glacier
+um-2025-kealii-ah-yat,Keali'i Ah Yat,QB,Kaneohe,HI,2025,https://gogriz.com/sports/football/roster/2025,UM,21.4186,-157.8042,1st team,Kamehameha HS
+um-2025-kellen-detrick,Kellen Detrick,DE,Havre,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.5537,-109.6778,,Havre
+um-2025-kenzel-lawler,Kenzel Lawler,CB,Corona,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,33.8753,-117.5664,,Elanor Roosevelt HS
+um-2025-korbin-hendrix,Korbin Hendrix,WR,McKinney,TX,2025,https://gogriz.com/sports/football/roster/2025,UM,33.1976,-96.6154,,McKinney North HS
+um-2025-kyon-loud,Kyon Loud,CB,Richmond,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,37.9358,-122.3477,,Junipero Serra HS
+um-2025-lekeldrick-bridges,Lekeldrick Bridges,WR,Cedar Hill,TX,2025,https://gogriz.com/sports/football/roster/2025,UM,32.5888,-96.9554,,Cedar Hill
+um-2025-liam-brown,Liam Brown,OL,Beaverton,OR,2025,https://gogriz.com/sports/football/roster/2025,UM,45.4872,-122.8038,2nd team,Sunset HS
+um-2025-lincoln-hoefer,Lincoln Hoefer,OL,Everson,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,48.9201,-122.3426,,Meridian HS
+um-2025-logan-knaevelsrud,Logan Knaevelsrud,DL,Snoqualmie,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.5290,-121.8271,,Mount Si
+um-2025-lucas-freitas,Lucas Freitas,OL,Snoqualmie,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.5290,-121.8271,,Mount Si
+um-2025-luke-flowers,Luke Flowers,QB,Rigby,ID,2025,https://gogriz.com/sports/football/roster/2025,UM,43.6722,-111.9149,,Rigby
+um-2025-malae-fonoti,Malae Fonoti,RB,Laie,HI,2025,https://gogriz.com/sports/football/roster/2025,UM,21.6435,-157.9282,,Kahuku HS
+um-2025-matai-mataafa,Matai Mata'afa,DL,Lahaina,HI,2025,https://gogriz.com/sports/football/roster/2025,UM,20.8739,-156.6777,,Lahainaluna HS
+um-2025-matt-hilden,Matt Hilden,OL,Santa Rosa,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,38.4405,-122.7141,,Cardinal Newman HS
+um-2025-micah-harper,Micah Harper,S,Chandler,AZ,2025,https://gogriz.com/sports/football/roster/2025,UM,33.2880,-111.8415,,Basha HS
+um-2025-michael-wortham,Michael Wortham,WR,North Highlands,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,38.6857,-121.3722,1st team,Center HS
+um-2025-monte-gillman,Monte Gillman,WR,Dassel,MN,2025,https://gogriz.com/sports/football/roster/2025,UM,45.0816,-94.3069,,Dassel-Cokato HS
+um-2025-patrick-matan,Patrick Matan,OL,Chevy Chase,MD,2025,https://gogriz.com/sports/football/roster/2025,UM,38.9814,-77.0849,,Gonzaga College HS
+um-2025-peyton-wing,Peyton Wing,LB,Sumner,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.2062,-122.2312,1st team,Sumner
+um-2025-prince-ford,Prince Ford,CB,Concord,NC,2025,https://gogriz.com/sports/football/roster/2025,UM,35.4094,-80.5800,,Cox Mill HS
+um-2025-quinlan-hyatt,Quinlan Hyatt,OL,Spokane,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.6572,-117.4235,,West Valley HS
+um-2025-rashid-mansour,Rashid Mansour,CB,Fresno,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,36.7394,-119.7848,,Clovis North HS
+um-2025-sage-salopek,Sage Salopek,CB,Seattle,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.6038,-122.3301,,O'Dea
+um-2025-sam-merriman,Sam Merriman,LB,Seattle,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.6038,-122.3301,,Bishop Blanchet HS
+um-2025-solomon-tuliaupupu,Solomon Tuliaupupu,LB,Pomona,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,34.0554,-117.7517,2nd team,Mater Dei HS
+um-2025-spencer-tripp,Spencer Tripp,DL,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,,Big Sky
+um-2025-stevie-rocker-jr,Stevie Rocker Jr.,RB,Tucson,AZ,2025,https://gogriz.com/sports/football/roster/2025,UM,32.2229,-110.9748,,Canyon Del Oro HS
+um-2025-styles-goodman,Styles Goodman,LB,Austin,TX,2025,https://gogriz.com/sports/football/roster/2025,UM,30.2649,-97.7474,,Weiss HS
+um-2025-talen-reynolds,Talen Reynolds,RB,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,,Loyola Sacred Heart
+um-2025-tanner-huff,Tanner Huff,S,Butte,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.0132,-112.5365,1st team,Butte
+um-2025-tate-templeton,Tate Templeton,OL,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,,Sentinel
+um-2025-taylor-jones,Taylor Jones,LB,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,,Loyola Sacred Heart
+um-2025-terahiti-wolfe,Terahiti Wolfe,S,Kahalu'u,HI,2025,https://gogriz.com/sports/football/roster/2025,UM,21.4571,-157.8324,,Kahuku HS
+um-2025-titus-rohrer,Titus Rohrer,TE,Bryan,OH,2025,https://gogriz.com/sports/football/roster/2025,UM,41.4748,-84.5525,,Bryan HS
+um-2025-tj-rausch,TJ Rausch,S,Missoula,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,46.8701,-113.9953,2nd team,Sentinel
+um-2025-tommy-running-rabbit,Tommy Running Rabbit,RB,Browning,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,48.5577,-113.0173,,Browning HS
+um-2025-torin-jeske,Torin Jeske,OL,Bozeman,MT,2025,https://gogriz.com/sports/football/roster/2025,UM,45.6794,-111.0440,,Bozeman
+um-2025-trevor-steinbach,Trevor Steinbach,OL,Sammamish,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.6018,-122.0417,,Skyline HS
+um-2025-ty-morrison,Ty Morrison,KP,Valencia,CA,2025,https://gogriz.com/sports/football/roster/2025,UM,34.4132,-118.5598,honorable mention,Valencia
+um-2025-weston-adams,Weston Adams,WR,Shell,WY,2025,https://gogriz.com/sports/football/roster/2025,UM,44.5355,-107.7798,,IMG Academy (Fla.)
+um-2025-zekiel-seumalo,Zekiel Seumalo,DL,Kent,WA,2025,https://gogriz.com/sports/football/roster/2025,UM,47.3827,-122.2270,,Kentwood HS
+msu-2026-adam-guajardo,Adam Guajardo,DE,Missoula,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.8701,-113.9953,,Big Sky
+msu-2026-adam-jones,Adam Jones,RB,Missoula,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.8701,-113.9953,2nd team,Sentinel
+msu-2026-aiden-kaplan,Aiden Kaplan,OL,Montgomery,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,30.3883,-95.6963,,Lake Creek
+msu-2026-aj-tanupo,AJ Tanupo,DT,Tacoma,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.2455,-122.4383,,Eastside Catholic
+msu-2026-alec-wills,Alec Wills,DB,Carson,CA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,33.8322,-118.2518,,Los Alamitos
+msu-2026-ben-winters,Ben Winters,OL,Kalispell,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,48.2022,-114.3153,,Glacier
+msu-2026-blaine-downing,Blaine Downing,DE,Saco,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,48.4566,-107.3438,,Saco/Malta played FB at Malta
+msu-2026-bobby-gutzman,Bobby Gutzman,WR,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Gallatin
+msu-2026-braden-zimmer,Braden Zimmer,OL,Billings,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.7875,-108.4961,1st team,West
+msu-2026-breck-reed,Breck Reed,WR,Sheridan,WY,2026,https://msubobcats.com/sports/football/roster/2026,MSU,44.7972,-106.9562,,Sheridan
+msu-2026-brendon-ross,Brendon Ross,DB,Rockwall,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,32.9312,-96.4597,,Rockwall
+msu-2026-brian-harris,Brian Harris,DB,La Marque,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,29.3686,-94.9713,honorable mention,Hitchcock
+msu-2026-brit-linder,Brit Linder,LB,Helena,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.5927,-112.0363,,Capital
+msu-2026-brock-steel,Brock Steel,LB,Sheridan,WY,2026,https://msubobcats.com/sports/football/roster/2026,MSU,44.7972,-106.9562,,Sheridan
+msu-2026-brody-bulette,Brody Bulette,OL,Polson,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.6905,-114.1638,,Polson
+msu-2026-brody-johnson,Brody Johnson,LS,Peoria,AZ,2026,https://msubobcats.com/sports/football/roster/2026,MSU,33.6104,-112.2423,2nd team,Liberty
+msu-2026-bruin-fleischmann,Bruin Fleischmann,TE,Pocatello,ID,2026,https://msubobcats.com/sports/football/roster/2026,MSU,42.8620,-112.4506,,Century
+msu-2026-bryant-meredith,Bryant Meredith,DB,Concord,CA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,37.9769,-122.0336,honorable mention,De La Salle
+msu-2026-bryce-grebe,Bryce Grebe,LB,Melstone,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.5991,-107.8695,2nd team,Melstone
+msu-2026-burke-mastel,Burke Mastel,OL,Red Lodge,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.1859,-109.2471,2nd team,Red Lodge
+msu-2026-caden-dowler,Caden Dowler,DB,Billings,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.7875,-108.4961,1st team,West
+msu-2026-cale-breslin,Cale Breslin,RB,Las Vegas,NV,2026,https://msubobcats.com/sports/football/roster/2026,MSU,36.1674,-115.1484,,Faith Lutheran
+msu-2026-carter-cocke,Carter Cocke,TE,Sumner,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.2062,-122.2312,,Sumner
+msu-2026-carter-curnow,Carter Curnow,TE,Dillon,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.2141,-112.6346,,Beaverhead County
+msu-2026-carter-dahlke,Carter Dahlke,WR,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,2nd team,Gallatin
+msu-2026-charlie-berkley,Charlie Berkley,DB,San Diego,CA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,32.7157,-117.1638,,St. Augustine
+msu-2026-colby-frokjer,Colby Frokjer,P,West Haven,UT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,41.2050,-112.0489,honorable mention,Roy
+msu-2026-cole-taylor,Cole Taylor,LB,Great Falls,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.5049,-111.2919,1st team,CM Russell
+msu-2026-colson-coon,Colson Coon,RB,Sheridan,WY,2026,https://msubobcats.com/sports/football/roster/2026,MSU,44.7972,-106.9562,,Sheridan
+msu-2026-colter-petre,Colter Petre,DB,Helena,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.5927,-112.0363,,Helena
+msu-2026-dalton-noble,Dalton Noble,OL,Clancy,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.4649,-111.9867,,Jefferson County
+msu-2026-dane-steel,Dane Steel,WR,Sheridan,WY,2026,https://msubobcats.com/sports/football/roster/2026,MSU,44.7972,-106.9562,2nd team,Sheridan
+msu-2026-deshawn-krein,Deshawn Krein,DB,Phoenix,AZ,2026,https://msubobcats.com/sports/football/roster/2026,MSU,33.4484,-112.0741,,Brophy Prep
+msu-2026-dominic-solano,Dominic Solano,DE,Glendale,AZ,2026,https://msubobcats.com/sports/football/roster/2026,MSU,33.5387,-112.1860,,Cactus
+msu-2026-dylan-rollins,Dylan Rollins,OL,Missoula,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.8701,-113.9953,,Sentinel
+msu-2026-ebe-grabow,Ebe Grabow,DB,Big Sky,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.2590,-111.3087,,Lone Peak
+msu-2026-elias-bonner,Elias Bonner,DB,Billings,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.7875,-108.4961,,West
+msu-2026-evan-hughen,Evan Hughen,DB,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Bozeman
+msu-2026-everett-carr,Everett Carr,OL,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Bozeman
+msu-2026-gavin-walden,Gavin Walden,DT,Eden Prairie,MN,2026,https://msubobcats.com/sports/football/roster/2026,MSU,44.8547,-93.4708,,Eden Prairie
+msu-2026-gavin-wilkins,Gavin Wilkins,OL,Anaheim,CA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,33.8348,-117.9117,,Servite
+msu-2026-george-helms,George Helms,RB,Big Sky,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.2590,-111.3087,,Lone Peak/IMG Academy (Florida)
+msu-2026-gianni-edwards,Gianni Edwards,DB,Dallas,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,32.7763,-96.7969,,North Forney
+msu-2026-grant-vigen,Grant Vigen,QB,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Gallatin
+msu-2026-graysen-schneider,Graysen Schneider,DT,Stewartville,MN,2026,https://msubobcats.com/sports/football/roster/2026,MSU,43.8554,-92.4883,,Stewartville
+msu-2026-greyson-stevens,Greyson Stevens,WR,Yakima,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.6016,-120.5108,,East Valley
+msu-2026-hudson-wiens,Hudson Wiens,DL,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Bozeman
+msu-2026-hunter-sharbono,Hunter Sharbono,DT,Fairview,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.8564,-104.0449,,Fairview
+msu-2026-jabez-woods,Jabez Woods,WR,Spanaway,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.0979,-122.4243,,Graham-Kapowsin
+msu-2026-jace-bantz,Jace Bantz,DE,Grass Range,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.0267,-108.8034,,Grass Range-Winnett
+msu-2026-jake-hamilton,Jake Hamilton,QB,Colfax,CA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,39.1008,-120.9533,,Del Oro High School
+msu-2026-jake-vigen,Jake Vigen,DE,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Gallatin
+msu-2026-jared-white,Jared White,RB,Frisco,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,33.1506,-96.8238,,Wakeland
+msu-2026-jaren-perkins,Jaren Perkins,DT,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Bozeman
+msu-2026-jasiah-denmark,Jasiah Denmark,DB,Puyallup,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.1849,-122.2921,,Puyallup
+msu-2026-jj-dolan,JJ Dolan,DB,Missoula,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.8701,-113.9953,,Sentinel
+msu-2026-john-hurst-daniels,John Hurst-Daniels,DT,Texas City,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,29.3960,-94.9175,,Texas City
+msu-2026-jordan-reed,Jordan Reed,WR,El Centro,CA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,32.7920,-115.5631,,Central Union)
+msu-2026-josaiah-asuega,Josaiah Asuega,DT,Port Orchard,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.5316,-122.6384,,South Kitsap
+msu-2026-joseph-janney,Joseph Janney,QB,Klamath Falls,OR,2026,https://msubobcats.com/sports/football/roster/2026,MSU,42.2249,-121.7817,,Henley
+msu-2026-josh-woodberry,Josh Woodberry,LB,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Gallatin
+msu-2026-justin-lamson,Justin Lamson,QB,El Dorado Hills,CA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,38.6561,-121.0743,2nd team,Oak Ridge
+msu-2026-kade-robinson,Kade Robinson,TE,Missoula,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.8701,-113.9953,,Sentinel
+msu-2026-kaden-cole,Kaden Cole,WR,Houston,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,29.7589,-95.3677,,Houston Heights
+msu-2026-kash-embry,Kash Embry,WR,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Bozeman
+msu-2026-kayden-steptoe,Kayden Steptoe,DB,College Station,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,30.6184,-96.3456,,A&M Consolidated
+msu-2026-kj-johnson,KJ Johnson,RB,Houston,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,29.7589,-95.3677,,Jarrell
+msu-2026-kory-boyd,Kory Boyd,DB,Dallas,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,32.7763,-96.7969,,Wylie East
+msu-2026-logan-fredericksen,Logan Fredericksen,DE,Rigby,ID,2026,https://msubobcats.com/sports/football/roster/2026,MSU,43.6722,-111.9149,,Rigby
+msu-2026-luke-oxarart,Luke Oxarart,DB,Montana City,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.5409,-111.9463,,Jefferson County
+msu-2026-luke-smith,Luke Smith,TE,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Bozeman
+msu-2026-luvens-valcin,Luvens Valcin,TE,Auburn,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.3075,-122.2302,,Auburn
+msu-2026-malachi-claunch,Malachi Claunch,RB,Billings,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.7875,-108.4961,,West
+msu-2026-marcus-coleman-ii,Marcus Coleman II,CB,Spring,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,30.0796,-95.4188,,Klein Cain
+msu-2026-mason-dethman,Mason Dethman,DB,Brockton,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,48.1493,-104.9178,,Froid-Medicine Lake
+msu-2026-matthew-perusse,Matthew Perusse,OL,Maple Grove,MN,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.0985,-93.4419,,Maple Grove
+msu-2026-maxwell-hendrick,Maxwell Hendrick,WR,Tomball,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,30.0972,-95.6161,,Klein Cain
+msu-2026-michael-rubich,Michael Rubich,K,Rock Springs,WY,2026,https://msubobcats.com/sports/football/roster/2026,MSU,41.5861,-109.2195,,Rock Springs
+msu-2026-myles-sansted,Myles Sansted,K,Alexandria,MN,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.8835,-95.3745,,Alexandria
+msu-2026-nate-thornton,Nate Thornton,OL,Poulsbo,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.7391,-122.6393,,North Kitsap
+msu-2026-neil-daily,Neil Daily,LB,Billings,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.7875,-108.4961,,West
+msu-2026-nicholas-maloff,Nicholas Maloff,OL,Meridian,ID,2026,https://msubobcats.com/sports/football/roster/2026,MSU,43.6086,-116.3923,,Meridian
+msu-2026-nick-seymour,Nick Seymour,WR,Valencia,CA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,34.4132,-118.5598,,Valencia
+msu-2026-parker-mady,Parker Mady,WR,University Place,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.2258,-122.5371,,Curtis
+msu-2026-patrick-duchien,Patrick Duchien,QB,Florence,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.6421,-114.1012,,Florence-Carlton
+msu-2026-rocky-lencioni,Rocky Lencioni,TE,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,1st team,Bozeman
+msu-2026-ryan-bowles,Ryan Bowles,DE,Woodinville,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.7546,-122.1589,,Woodinville
+msu-2026-ryan-krahe,Ryan Krahe,LB,Great Falls,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.5049,-111.2919,,Great Falls
+msu-2026-rylan-schlepp,Rylan Schlepp,TE,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Gallatin
+msu-2026-samora-ezekiel,Samora Ezekiel,OL,Fort Worth,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,32.7532,-97.3327,,Paschal
+msu-2026-seth-brock,Seth Brock,DE,Eagle,ID,2026,https://msubobcats.com/sports/football/roster/2026,MSU,43.6954,-116.3540,2nd team,Eagle
+msu-2026-shanko-kornachuk,Shanko Kornachuk,RB,Lake Oswego,OR,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.4207,-122.6706,,Lakeridge
+msu-2026-taco-dowler,Taco Dowler,WR,Billings,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.7875,-108.4961,,West
+msu-2026-takhari-carr,Takhari Carr,DB,Compton,CA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,33.8949,-118.2266,2nd team,Dominguez
+msu-2026-taki-uluilakepa,Taki Uluilakepa,DB,Provo,UT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,40.2337,-111.6587,,Timpview
+msu-2026-talon-marsh,Talon Marsh,DL,Helena,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.5927,-112.0363,,Capital
+msu-2026-tayden-gray,Tayden Gray,DB,Arlington,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,32.7356,-97.1071,,Trinity Leadership Academy
+msu-2026-tim-thomas-ii,Tim Thomas II,DB,Houston,TX,2026,https://msubobcats.com/sports/football/roster/2026,MSU,29.7589,-95.3677,,College Park
+msu-2026-titan-fleischmann,Titan Fleischmann,OT,Pocatello,ID,2026,https://msubobcats.com/sports/football/roster/2026,MSU,42.8620,-112.4506,1st team,Century
+msu-2026-tom-carter,Tom Carter,WR,Helena,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.5927,-112.0363,,Capital
+msu-2026-tommy-lewis,Tommy Lewis,OL,Havre,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,48.5537,-109.6778,,Havre
+msu-2026-tommy-nilson,Tommy Nilson,OL,Missoula,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.8701,-113.9953,,Hellgate
+msu-2026-tommy-springman,Tommy Springman,TE,Bozeman,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.6794,-111.0440,,Gallatin
+msu-2026-vinnie-souza,Vinnie Souza,LB,Billings,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.7875,-108.4961,,Central
+msu-2026-xavier-ahrens,Xavier Ahrens,LB,Tacoma,WA,2026,https://msubobcats.com/sports/football/roster/2026,MSU,47.2455,-122.4383,,Curtis
+msu-2026-zac-crews,Zac Crews,DE,Missoula,MT,2026,https://msubobcats.com/sports/football/roster/2026,MSU,46.8701,-113.9953,1st team,Sentinel
+msu-2026-zac-nyland,Zac Nyland,C/OG,Meridian,ID,2026,https://msubobcats.com/sports/football/roster/2026,MSU,43.6086,-116.3923,,Owyhee
+msu-2026-zac-waible,Zac Waible,LB,Lake Oswego,OR,2026,https://msubobcats.com/sports/football/roster/2026,MSU,45.4207,-122.6706,,Lakeridge
+msu-2026-zack-black,Zack Black,DT,Meridian,ID,2026,https://msubobcats.com/sports/football/roster/2026,MSU,43.6086,-116.3923,,Rocky Mountain
+um-2026-adama-fall,Adama Fall,S,Dakar,,2026,https://gogriz.com/sports/football/roster/2026,UM,,,,Simi Valley HS (CA)
+um-2026-ashton-paine,Ashton Paine,DB,Tumwater,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.0081,-122.9104,,Tumwater HS
+um-2026-austin-buehler,Austin Buehler,OL,Helena,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.5927,-112.0363,1st team,Capital
+um-2026-brady-beaner,Brady Beaner,S,Anacortes,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,48.5168,-122.6126,,Anacortes HS
+um-2026-brady-jay,Brady Jay,QB,Moses Lake,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.1301,-119.2781,,Moses Lake HS
+um-2026-braeden-orlandi,Braeden Orlandi,S,Valley Springs,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,38.1916,-120.8289,,Calaveras HS
+um-2026-braydon-bailey,Braydon Bailey,DT,Kona,HI,2026,https://gogriz.com/sports/football/roster/2026,UM,19.6419,-155.9969,,Kahuku HS
+um-2026-bridger-smith,Bridger Smith,WR,Kalispell,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,48.2022,-114.3153,,Glacier
+um-2026-brock-beaner,Brock Beaner,S,Anacortes,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,48.5168,-122.6126,,Anacortes HS
+um-2026-brooks-davis,Brooks Davis,WR,Brentwood,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,37.9318,-121.6960,1st team,Heritage HS
+um-2026-cameron-gurnsey,Cameron Gurnsey,WR,Butte,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.0132,-112.5365,,Butte
+um-2026-campbell-vandiver,Campbell Vandiver,OT,Nashville,TN,2026,https://gogriz.com/sports/football/roster/2026,UM,36.1623,-86.7743,,Lipscomb Academy
+um-2026-carter-bowen,Carter Bowen,OL,Dawson,MN,2026,https://gogriz.com/sports/football/roster/2026,UM,44.9327,-96.0545,,Dawson-Boyd HS
+um-2026-chase-cook,Chase Cook,RB,Red Lodge,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,45.1859,-109.2471,,Red Lodge
+um-2026-chris-johnson-ii,Chris Johnson II,CB,Fort Worth,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,32.7532,-97.3327,,Aledo HS
+um-2026-clay-oven,Clay Oven,LB,Billings,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,45.7875,-108.4961,honorable mention,Central
+um-2026-cody-schweikert,Cody Schweikert,QB,Columbia Falls,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,48.3697,-114.1916,,Columbia Falls HS
+um-2026-cole-harpole,Cole Harpole,DL,Gunter,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,33.4499,-96.7446,,Gunter
+um-2026-colton-lentz,Colton Lentz,LB,Nooksack,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,48.9240,-122.3237,,Nooksack Valley HS
+um-2026-cooper-buffington,Cooper Buffington,DL,Winfield,IA,2026,https://gogriz.com/sports/football/roster/2026,UM,41.1288,-91.4380,,Winfield-Mt. Union
+um-2026-cooper-cyphers,Cooper Cyphers,DL,Fort Worth,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,32.7532,-97.3327,,Aledo HS
+um-2026-cooper-neer,Cooper Neer,LB,Kennewick,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,46.2087,-119.1199,,Kennewick HS
+um-2026-courtney-rogers,Courtney Rogers,RB,Blytheville,AR,2026,https://gogriz.com/sports/football/roster/2026,UM,35.9283,-89.9046,,Blytheville HS
+um-2026-dane-kellner,Dane Kellner,S,Honolulu,HI,2026,https://gogriz.com/sports/football/roster/2026,UM,21.3045,-157.8557,,Punahou HS
+um-2026-dane-parker,Dane Parker,S,Puyallup,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.1849,-122.2921,,Puyallup
+um-2026-danny-sirmon,Danny Sirmon,TE,Missoula,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.8701,-113.9953,,Sentinel
+um-2026-dawson-hammond,Dawson Hammond,ATH,Malta,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,48.3597,-107.8727,,Malta HS
+um-2026-deante-gentry,DeAnte Gentry,CB,Fort Worth,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,32.7532,-97.3327,,Lamar HS
+um-2026-derek-opitz,Derek Opitz,DT,Helena,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.5927,-112.0363,,Capital
+um-2026-devin-dunn,Devin Dunn,DB,Chandler,AZ,2026,https://gogriz.com/sports/football/roster/2026,UM,33.2880,-111.8415,,Chandler HS
+um-2026-drew-price,Drew Price,QB,Jacksonville,FL,2026,https://gogriz.com/sports/football/roster/2026,UM,30.3262,-81.6579,,Ponte Vedra HS
+um-2026-dylan-jemtegaard,Dylan Jemtegaard,OL,Yelm,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,46.9414,-122.6064,,Yelm HS
+um-2026-dylan-paine,Dylan Paine,RB,Tumwater,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.0081,-122.9104,,Tumwater HS
+um-2026-dyllan-drummond,Dyllan Drummond,OL,Tyler,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,32.3513,-95.3011,1st team,Chapel Hill HS
+um-2026-eli-gillman,Eli Gillman,RB,Dassel,MN,2026,https://gogriz.com/sports/football/roster/2026,UM,45.0816,-94.3069,1st team,Dassel-Cokato HS
+um-2026-elijah-brady,Elijah Brady,CB,Seattle,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.6038,-122.3301,,West Seattle HS
+um-2026-elijah-rincon,Elijah Rincon,DE,Hacienda Heights,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,33.9931,-117.9687,,Downey HS
+um-2026-evan-pyron,Evan Pyron,DE,Missoula,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.8701,-113.9953,,Hellgate
+um-2026-everett-odonnell,Everett O'Donnell,P,Melbourne,,2026,https://gogriz.com/sports/football/roster/2026,UM,,,2nd team,Northcote HS
+um-2026-ezra-meyer,Ezra Meyer,OL,Missoula,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.8701,-113.9953,,Big Sky
+um-2026-fynn-ridgeway,Fynn Ridgeway,RB,Whitefish,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,48.4108,-114.3346,,Whitefish HS
+um-2026-gabe-stroud,Gabe Stroud,CB,Tyler,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,32.3513,-95.3011,,Whitehouse HS
+um-2026-gage-sliter,Gage Sliter,QB,Kalispell,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,48.2022,-114.3153,,Glacier
+um-2026-garrett-speer,Garrett Speer,DB,Sherwood,OR,2026,https://gogriz.com/sports/football/roster/2026,UM,45.3569,-122.8404,,Jesuit HS
+um-2026-giovanni-pifferini,Giovanni Pifferini,DL,Placerville,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,38.7296,-120.7985,,El Dorado HS
+um-2026-grady-walker,Grady Walker,TE,Missoula,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.8701,-113.9953,,Sentinel
+um-2026-hashim-jones,Hashim Jones,RB,Hartford,CT,2026,https://gogriz.com/sports/football/roster/2026,UM,41.7662,-72.6733,,Capital Prep
+um-2026-hayden-schwartz,Hayden Schwartz,DL,Jacksonville,FL,2026,https://gogriz.com/sports/football/roster/2026,UM,30.3262,-81.6579,,The Bolles School
+um-2026-hunter-haines,Hunter Haines,S,West Linn,OR,2026,https://gogriz.com/sports/football/roster/2026,UM,45.3657,-122.6123,,West Linn HS
+um-2026-ian-finch,Ian Finch,WR,Missoula,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.8701,-113.9953,1st team,Hellgate
+um-2026-isaac-keim,Isaac Keim,DL,Kalispell,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,48.2022,-114.3153,,Glacier
+um-2026-jace-eastlick,Jace Eastlick,LS,Coeur d'Alene,ID,2026,https://gogriz.com/sports/football/roster/2026,UM,47.6743,-116.7812,1st team,Coeur d'Alene
+um-2026-jack-dambra,Jack D'Ambra,OL,Wildomar,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,33.6110,-117.2581,1st team,Vista Murrieta HS
+um-2026-jake-mason,Jake Mason,DL,Ferndale,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,48.8467,-122.5897,,Ferndale HS
+um-2026-jayden-nicholas,Jayden Nicholas,CB,Concord,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,37.9769,-122.0336,,De La Salle
+um-2026-jo-silver,Jo Silver,KP,Fremont,OH,2026,https://gogriz.com/sports/football/roster/2026,UM,41.3473,-83.1135,,Fremont-Ross HS
+um-2026-jordan-dever,Jordan Dever,WR,Spokane,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.6572,-117.4235,,Shadle Park HS
+um-2026-josiah-west,Josiah West,OL,Prosser,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,46.2068,-119.7692,,Prosser HS
+um-2026-justin-eklund,Justin Eklund,LB,Rocklin,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,38.7907,-121.2358,,Folsom HS
+um-2026-kade-boyd,Kade Boyd,S,Billings,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,45.7875,-108.4961,,Central
+um-2026-kade-cutler,Kade Cutler,S,Philipsburg,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.3322,-113.2945,,Flint Creek
+um-2026-kaikoa-kanakaole,Kaikoa Kanakaole,OL,Kapa'a,HI,2026,https://gogriz.com/sports/football/roster/2026,UM,22.0954,-159.3338,,Saint Louis HS
+um-2026-kash-goicoechea,Kash Goicoechea,S,Kalispell,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,48.2022,-114.3153,,Glacier
+um-2026-kealii-ah-yat,Keali'i Ah Yat,QB,Kaneohe,HI,2026,https://gogriz.com/sports/football/roster/2026,UM,21.4186,-157.8042,1st team,Kamehameha HS
+um-2026-korbin-hendrix,Korbin Hendrix,WR,McKinney,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,33.1976,-96.6154,,McKinney North HS
+um-2026-kougar-kappel,Kougar Kappel,S,Red Lodge,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,45.1859,-109.2471,,Red Lodge
+um-2026-landon-ransom-goelz,Landon Ransom-Goelz,WR,Trophy Club,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,32.9979,-97.1836,,Byron Nelson HS
+um-2026-legend-lyons,Legend Lyons,WR,Covina,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,34.0686,-117.9390,,Charter Oak HS
+um-2026-lekeldrick-bridges,Lekeldrick Bridges,WR,Cedar Hill,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,32.5888,-96.9554,,Cedar Hill
+um-2026-lincoln-hoefer,Lincoln Hoefer,OL,Everson,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,48.9201,-122.3426,,Meridian HS
+um-2026-lincoln-senter,Lincoln Senter,ATH,Great Falls,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,47.5049,-111.2919,,CM Russell
+um-2026-logan-knaevelsrud,Logan Knaevelsrud,DL,Snoqualmie,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.5290,-121.8271,,Mount Si
+um-2026-lucas-freitas,Lucas Freitas,OL,Snoqualmie,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.5290,-121.8271,,Mount Si
+um-2026-luke-flowers,Luke Flowers,QB,Rigby,ID,2026,https://gogriz.com/sports/football/roster/2026,UM,43.6722,-111.9149,,Rigby
+um-2026-mac-olsen,Mac Olsen,DL,Manti,UT,2026,https://gogriz.com/sports/football/roster/2026,UM,39.2683,-111.6369,,Manti HS
+um-2026-malaki-davis,Malaki Davis,TE,Tacoma,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.2455,-122.4383,,Roosevelt HS
+um-2026-manase-tupou,Manase Tupou,DL,Kihei,HI,2026,https://gogriz.com/sports/football/roster/2026,UM,20.7634,-156.4464,,Maui HS
+um-2026-mariano-birdno,Mariano Birdno,TE,Flagstaff,AZ,2026,https://gogriz.com/sports/football/roster/2026,UM,35.1988,-111.6518,,Flagstaff HS
+um-2026-matt-hilden,Matt Hilden,OL,Santa Rosa,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,38.4405,-122.7141,,Cardinal Newman HS
+um-2026-merek-fisher,Merek Fisher,TE,Billings,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,45.7875,-108.4961,,Skyview HS
+um-2026-monte-gillman,Monte Gillman,WR,Dassel,MN,2026,https://gogriz.com/sports/football/roster/2026,UM,45.0816,-94.3069,2nd team,Dassel-Cokato HS
+um-2026-nai-mose,Nai Mose,LB,Euless,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,32.8371,-97.0820,honorable mention,Trinity HS
+um-2026-nohi-casco,Nohi Casco,CB,Lahaina,HI,2026,https://gogriz.com/sports/football/roster/2026,UM,20.8739,-156.6777,,Kamehameha HS
+um-2026-nui-tovey,Nui Tovey,DE,Lake Oswego,OR,2026,https://gogriz.com/sports/football/roster/2026,UM,45.4207,-122.6706,,Lakeridge
+um-2026-owen-liechti,Owen Liechti,OL,Ankeny,IA,2026,https://gogriz.com/sports/football/roster/2026,UM,41.7321,-93.6051,,Ankeny HS
+um-2026-parker-link,Parker Link,ATH,Missoula,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.8701,-113.9953,,Hellgate
+um-2026-peyton-wing,Peyton Wing,LB,Sumner,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.2062,-122.2312,1st team,Sumner
+um-2026-quinlan-hyatt,Quinlan Hyatt,OL,Spokane,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.6572,-117.4235,,West Valley HS
+um-2026-reese-brooks,Reese Brooks,TE,Round Rock,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,30.5086,-97.6788,,Cedar Ridge HS
+um-2026-rodney-weatherspoon,Rodney Weatherspoon,CB,Fort Worth,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,32.7532,-97.3327,,Byron Nelson HS
+um-2026-ryder-barinowski,Ryder Barinowski,K,Whitefish,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,48.4108,-114.3346,,Whitefish HS
+um-2026-sage-salopek,Sage Salopek,CB,Seattle,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.6038,-122.3301,,O'Dea
+um-2026-sam-merriman,Sam Merriman,LB,Seattle,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.6038,-122.3301,,Bishop Blanchet HS
+um-2026-solomon-tuliaupupu,Solomon Tuliaupupu,LB,Pomona,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,34.0554,-117.7517,,Mater Dei HS
+um-2026-spencer-tripp,Spencer Tripp,DL,Missoula,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.8701,-113.9953,,Big Sky
+um-2026-styles-goodman,Styles Goodman,LB,Austin,TX,2026,https://gogriz.com/sports/football/roster/2026,UM,30.2649,-97.7474,,Weiss HS
+um-2026-tanner-huff,Tanner Huff,S,Butte,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.0132,-112.5365,honorable mention,Butte
+um-2026-tanner-williams,Tanner Williams,LB,Orange,CA,2026,https://gogriz.com/sports/football/roster/2026,UM,33.7873,-117.8503,,Mater Dei HS
+um-2026-taylor-jones,Taylor Jones,LB,Missoula,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,46.8701,-113.9953,,Loyola Sacred Heart
+um-2026-titus-rohrer,Titus Rohrer,TE,Bryan,OH,2026,https://gogriz.com/sports/football/roster/2026,UM,41.4748,-84.5525,,Bryan HS
+um-2026-torin-jeske,Torin Jeske,OL,Bozeman,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,45.6794,-111.0440,,Bozeman
+um-2026-trevor-steinbach,Trevor Steinbach,OL,Sammamish,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.6018,-122.0417,,Skyline HS
+um-2026-tyler-king,Tyler King,DL,Happy Valley,OR,2026,https://gogriz.com/sports/football/roster/2026,UM,45.4287,-122.4972,1st team,Clackamas HS
+um-2026-wesley-ehret,Wesley Ehret,WR,Belgrade,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,45.7763,-111.1772,,Belgrade HS
+um-2026-weston-adams,Weston Adams,WR,Shell,WY,2026,https://gogriz.com/sports/football/roster/2026,UM,44.5355,-107.7798,,IMG Academy (Fla.)
+um-2026-william-snell,William Snell,WR,Billings,MT,2026,https://gogriz.com/sports/football/roster/2026,UM,45.7875,-108.4961,,Central
+um-2026-wyatt-redding,Wyatt Redding,KP,Sumner,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.2062,-122.2312,,Sumner
+um-2026-wyatt-sandford,Wyatt Sandford,OL,Coeur d’Alene,ID,2026,https://gogriz.com/sports/football/roster/2026,UM,47.6743,-116.7812,,Coeur d'Alene
+um-2026-zaiden-wallace,Zaiden Wallace,DL,Ewa Beach,HI,2026,https://gogriz.com/sports/football/roster/2026,UM,21.3156,-158.0088,,James Campbell HS
+um-2026-zekiel-seumalo,Zekiel Seumalo,DL,Kent,WA,2026,https://gogriz.com/sports/football/roster/2026,UM,47.3827,-122.2270,,Kentwood HS

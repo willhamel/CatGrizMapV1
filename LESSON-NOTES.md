@@ -12,3 +12,8 @@
 - Lesson 4 (group): a player is `school + name` (the id has the year in it); a town is `hometown + state`.
   Count unique players, not rows: Kade Cutler counts once for MSU and once for UM. Good test cases are in
   `src/data/group.test.ts` here.
+- Lesson 10 (data pipeline) now comes before Lesson 5. V1's `scripts/build_players.py` is the reference: fixes are
+  logged row by row to a changes CSV, validation collects every problem before failing, and the Gazetteer check
+  only reports (big cities and city-counties like Butte-Silver Bow sit 12-33 km from their Census point, so the
+  10 km rule flags them; Honolulu, Kamuela, Kona and Valencia need aliases). On this machine run Python with
+  `py -3.13` or a venv: plain `python` is the Microsoft Store stub.

@@ -210,7 +210,13 @@ written one at a time when Will reaches each (Will chose this).
 - [x] Chunk 2 (2026-12-16): `positions.ts`, `filters.ts`, `group.ts` (+ `test-helpers.ts`); check + 71 tests pass.
   The state filter is a `Set<string | null>` (null = no state), so chunk 4 can build "Outside the US" from it.
   A town with no players from one school has no section in the tap panel.
-- [ ] Chunk 3
+- [x] Chunk 3 (2026-12-16): `scripts/build_players.py` (venv via `py -3.13`; see CLAUDE.md), raw CSV, roster
+  exceptions and the 2026 Gazetteer places file copied into `data/raw/`. 872 rows, 450 players; 265 changes logged
+  (261 high-school names = the plan's 143 school/state pairs, 2 apostrophes, 2 null states). All parse.ts rules,
+  positions, one-player rule, one set of coordinates per town and the 8 roster counts checked. `players-json.test.ts`:
+  zero parse errors; check + 75 tests pass. Geocode report: 238 of 258 towns within 10 km; 10 big cities farther
+  (Census point is the middle of the city's land, not downtown), 6 not Census places, 4 outside the US.
+  **Will to review `data/reports/geocode_check.csv`.**
 - [ ] Chunk 4
 - [ ] Chunk 5
 - [ ] Chunk 6

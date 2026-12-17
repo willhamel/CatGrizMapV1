@@ -13,6 +13,9 @@ files except as `PLAN.md` chunk 9 says.
 
 - `npm run dev`: Vite dev server (no type-check). `npm run check`: `tsc`. `npm test`: Vitest (watch);
   `npx vitest run` for one pass. `npm run build`: check, then build into `dist/`.
+- Data step: `.venv/Scripts/python.exe scripts/build_players.py` (rewrites `public/players.json` and
+  `data/reports/`). Plain `python` on this machine is the Microsoft Store stub, so use the venv's Python; to
+  rebuild the venv: `py -3.13 -m venv .venv`, then `.venv/Scripts/python.exe -m pip install -r requirements.txt`.
 
 ## Conventions
 
