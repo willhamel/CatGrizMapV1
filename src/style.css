@@ -118,3 +118,136 @@ body {
   outline: 3px solid #1a5fb4;
   outline-offset: 2px;
 }
+
+/* Map: the SVG is as wide as its box; one SVG unit is one pixel, so dot sizes and tap areas are real sizes. */
+.map-box
+{
+  width: 100%;
+}
+
+.map
+{
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.state
+{
+  fill: #e6e6e6;
+  stroke: #fff;
+  stroke-width: 1;
+  stroke-linejoin: round;
+}
+
+.state.picked
+{
+  fill: #d2d2d2;
+}
+
+.dot
+{
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* A see-through circle bigger than the dot: it is what a finger hits. */
+.tap-area
+{
+  fill: transparent;
+}
+
+.mark
+{
+  fill-opacity: 0.85;
+  stroke: #fff;
+  stroke-width: 1;
+}
+
+.dot.selected .mark
+{
+  stroke: #1a1a1a;
+  stroke-width: 3;
+}
+
+.legend
+{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.5rem 1.5rem;
+  margin: 0.75rem 0;
+  font-size: 0.9rem;
+}
+
+.legend-schools,
+.legend-sizes
+{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.25rem 1rem;
+}
+
+.legend-school,
+.legend-size
+{
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 0.35rem;
+}
+
+.legend-school
+{
+  align-items: center;
+}
+
+.swatch
+{
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+}
+
+.legend-circle
+{
+  fill: #888;
+  fill-opacity: 0.6;
+  stroke: #555;
+}
+
+.outside
+{
+  margin: 1.5rem 0;
+}
+
+.outside h2
+{
+  font-size: 1.1rem;
+}
+
+.outside ul
+{
+  padding-left: 1.25rem;
+}
+
+.legend-heading
+{
+  flex-basis: 100%;
+}
+
+/* Phones: less page padding, and the map runs edge to edge so the dots get all the room there is. */
+@media (max-width: 640px)
+{
+  #app
+  {
+    padding: 1rem;
+  }
+
+  .map-box
+  {
+    width: auto;
+    margin: 0 -1rem;
+  }
+}

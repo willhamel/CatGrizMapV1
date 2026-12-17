@@ -3,6 +3,7 @@
 import type { AllConferenceTeam, Player, School } from "../data/types";
 import { POSITION_GROUPS } from "../data/positions";
 import type { PositionGroup } from "../data/positions";
+import { isUsState, US_STATE_NAMES } from "../data/states";
 
 export type Option = { value: string, label: string };
 
@@ -23,24 +24,6 @@ export const POSITION_OPTIONS: readonly Option[] = POSITION_GROUPS.map((group) =
 
 // The dropdown value for "Outside the US" (decision 9 is a proposal; Will confirms it after seeing it).
 export const OUTSIDE_US = "__outside";
-
-const US_STATE_NAMES: Readonly<Record<string, string>> =
-{
-    AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado",
-    CT: "Connecticut", DE: "Delaware", DC: "District of Columbia", FL: "Florida", GA: "Georgia", HI: "Hawaii",
-    ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa", KS: "Kansas", KY: "Kentucky", LA: "Louisiana",
-    ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan", MN: "Minnesota", MS: "Mississippi",
-    MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey",
-    NM: "New Mexico", NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma",
-    OR: "Oregon", PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota",
-    TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont", VA: "Virginia", WA: "Washington",
-    WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming",
-};
-
-function isUsState(state: string | null): state is string
-{
-    return state !== null && Object.hasOwn(US_STATE_NAMES, state);
-}
 
 // Every state value in the data that is not a US state: null (Dakar, Melbourne), BC, QC.
 export function outsideUsStates(players: readonly Player[]): Set<string | null>

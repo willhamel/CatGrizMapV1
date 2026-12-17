@@ -17,3 +17,8 @@
   only reports (big cities and city-counties like Butte-Silver Bow sit 12-33 km from their Census point, so the
   10 km rule flags them; Honolulu, Kamuela, Kona and Valencia need aliases). On this machine run Python with
   `py -3.13` or a venv: plain `python` is the Microsoft Store stub.
+- Lessons 7-8 (map, dots): size the dots with area proportional to the count and fix the top of the scale from
+  *all* the data, not the filtered rows, so a size never changes meaning (`src/map/place.ts`, `dotRadius`). Draw
+  with one SVG unit = one pixel (set the `viewBox` from the measured width) so tap areas are real pixel sizes.
+  The geoAlbersUsa box also covers southern Canada, so Canadian towns would draw as dots; V1 decides "on the map"
+  by state. `us-atlas/states-10m.json` includes territories; filter to the 50 states and DC.

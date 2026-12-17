@@ -224,7 +224,16 @@ written one at a time when Will reaches each (Will chose this).
   checkboxes in `<details>`), `ui/controls.ts` (app state = Filters, one `render()`; it shows a player/town count until
   chunk 5 adds the map). "Outside the US" = null, BC and QC; shows 4 mapped players (the 2 with no coordinates are not
   counted). Phone: filters start collapsed. Checked at 375 px; desktop checked in a narrow pane only. Decision 9 ("Outside the US") approved by Will (2026-12-16).
-- [ ] Chunk 5
+- [x] Chunk 5 (2026-12-16): `npm install d3 topojson-client us-atlas` + types. `data/states.ts` (state names, shared with
+  `ui/options.ts`), `map/basemap.ts` (geoAlbersUsa; fits the US or the picked states; redraws on width change),
+  `map/place.ts` (pure: radius, side-by-side offsets, US/not-on-map split, outside list, legend sizes; tested),
+  `map/dots.ts` (data join keyed by town + school; tap circle at least 44 px across on touch; legend),
+  `map/outside-list.ts`. Size scale: area proportional to count, top fixed at the biggest dot in all the data (21);
+  max radius 26 px, or 18 px at 640 px wide or less. Canadian towns have coordinates that land inside the projection,
+  so "not on the map" is decided by state, not by projection: Dakar, Melbourne, Montreal and North Vancouver are
+  listed below the map (4 players). A tap only highlights the town (`selectedTown` in the app state); chunk 6 adds
+  the panel. Phone: page padding drops and the map runs edge to edge. Checked at 375 px and desktop; check + 103 tests
+  + build pass. `.claude/launch.json` added for the dev-server preview.
 - [ ] Chunk 6
 - [ ] Chunk 7
 - [ ] Chunk 8

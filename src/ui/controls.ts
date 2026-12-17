@@ -1,10 +1,14 @@
-// The page's controls, the app state and the one render(). The state is just the current Filters; every
-// control change replaces it and calls render(). Chunk 5 adds the map to render(); for now it shows counts.
+// The page's controls, the app state and the one render(). The state is the current Filters plus the tapped
+// town; every change replaces it and calls render(), which redraws the map, the dots, the legend and the list.
 
 import type { Player } from "../data/types";
 import { defaultFilters, filterSeasons } from "../data/filters";
 import type { Filters } from "../data/filters";
 import { townDots, uniquePlayers } from "../data/group";
+import { createBasemap } from "../map/basemap";
+import { drawDots, maxRadiusFor, renderLegend } from "../map/dots";
+import { renderOutsideList } from "../map/outside-list";
+import { dotRadius, maxDotCount, outsideTowns, placeDots, splitByMap } from "../map/place";
 import { createMultiSelect } from "./multiselect";
 import
 {
@@ -16,11 +20,15 @@ export type App =
 {
     players: readonly Player[];
     filters: Filters;
+    // The town whose dot was last tapped (chunk 6 opens its panel); null until a dot is tapped.
+    selectedTown: string | null;
 };
 
 export function startApp(root: HTMLElement, players: readonly Player[]): void
 {
-    const app: App = { players, filters: defaultFilters(players) };
+    const app: App = { players, filters: defaultFilters(players), selectedTown: null };
+    // The size scale is set once from all the data, never from the filtered rows: a size always means one count.
+    const maxCount = maxDotCount(townDots(players));
 
     // Phone layout: the filters live in a <details> that starts closed on a narrow screen and open on a wide one.
     const panel = document.createElement("details");
@@ -74,21 +82,52 @@ export function startApp(root: HTMLElement, players: readonly Player[]): void
     reset.addEventListener("click", () =>
     {
         // Simplest correct reset: rebuild the whole app from scratch.
+        basemap.destroy();
         root.replaceChildren();
         startApp(root, players);
     });
     fields.append(reset);
 
-    root.append(panel, results);
+    const mapBox = document.createElement("div");
+    mapBox.className = "map-box";
+    const legend = document.createElement("div");
+    legend.className = "legend";
+    const outside = document.createElement("section");
+    outside.className = "outside";
+
+    // The map measures its box, so the box must be on the page before it is created.
+    root.append(panel, results, mapBox, legend, outside);
+    const basemap = createBasemap(mapBox, () => render());
     render();
 
     // The one render(): everything on the page that depends on the filters is redrawn from app.filters.
     function render(): void
     {
         const seasons = filterSeasons(app.players, app.filters);
+        basemap.showStates(app.filters.states);
+
+        const maxRadius = maxRadiusFor(basemap.width());
+        const radiusOf = (count: number): number => dotRadius(count, maxCount, maxRadius);
+        const { onMap, outside: offMap } = splitByMap(seasons, basemap.project);
+        const dots = townDots(onMap);
+        drawDots(basemap.dotLayer, placeDots(dots, basemap.project, radiusOf),
+            {
+                selectedTown: app.selectedTown,
+                onTap: (placed) =>
+                {
+                    app.selectedTown = placed.dot.townKey;
+                    render();
+                },
+            });
+        renderLegend(legend, maxCount, radiusOf);
+        const outsideList = outsideTowns(offMap);
+        renderOutsideList(outside, outsideList);
+
         const matching = uniquePlayers(seasons).length;
-        const towns = new Set(townDots(seasons).map((dot) => dot.townKey)).size;
-        results.textContent = `${matching} players from ${towns} mapped towns.`;
+        const towns = new Set(dots.map((dot) => dot.townKey)).size;
+        const listed = outsideList.reduce((total, town) => total + town.players.length, 0);
+        results.textContent = `${matching} players from ${towns} mapped towns`
+            + (listed > 0 ? `; ${listed} listed below the map.` : ".");
     }
 }
 
