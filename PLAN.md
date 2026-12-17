@@ -206,8 +206,10 @@ written one at a time when Will reaches each (Will chose this).
 ## Progress
 
 - [x] Chunk 0: plan (2026-12-16)
-- [x] Chunk 1 (2026-12-16): commit 1 = Will's files unchanged; AI changes uncommitted (awaiting Will's OK). check + 29 tests pass.
-- [ ] Chunk 2
+- [x] Chunk 1 (2026-12-16): commit 1 = Will's files unchanged; AI changes in commit 2 (f4ecaff). check + 29 tests pass.
+- [x] Chunk 2 (2026-12-16): `positions.ts`, `filters.ts`, `group.ts` (+ `test-helpers.ts`); check + 71 tests pass.
+  The state filter is a `Set<string | null>` (null = no state), so chunk 4 can build "Outside the US" from it.
+  A town with no players from one school has no section in the tap panel.
 - [ ] Chunk 3
 - [ ] Chunk 4
 - [ ] Chunk 5

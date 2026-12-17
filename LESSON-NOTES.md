@@ -6,3 +6,9 @@
   `parseNullableString` from `CatGrizMapV1` as the reference. Tests: see `src/data/parse.test.ts` here.
 - Lesson 2 spec for `parsePlayers` (Task 3) is implemented in V1 with `forEach` and an index; Will's own version
   may differ.
+- Lesson 3 (filters): one season row must match every filter at once; a player shows if any season does
+  (PLAN.md decision 6). Empty set = all. The state set holds `string | null` so players with no state can be picked.
+  Filter by position *group* (`src/data/positions.ts`), keeping the raw code on the player.
+- Lesson 4 (group): a player is `school + name` (the id has the year in it); a town is `hometown + state`.
+  Count unique players, not rows: Kade Cutler counts once for MSU and once for UM. Good test cases are in
+  `src/data/group.test.ts` here.
