@@ -85,6 +85,8 @@ HIGH_SCHOOL_EXCEPTIONS = {
     "Lone Peak/IMG Academy (Florida)": "Lone Peak/IMG Academy",
     "Saco/Malta played FB at Malta": "Saco/Malta",
     "Elanor Roosevelt HS": "Eleanor Roosevelt",
+    # Will, 2026-12-16: Julius Davis went to Menomonee Falls High School (see data/location_exceptions.csv).
+    "Monomonie Falls": "Menomonee Falls",
 }
 
 GEOCODE_LIMIT_KM = 10.0

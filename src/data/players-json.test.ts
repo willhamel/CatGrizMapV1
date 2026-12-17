@@ -27,6 +27,8 @@ describe("public/players.json", () =>
         expect(players.filter((p) => p.highSchool?.endsWith(" HS"))).toEqual([]);
         expect(players.filter((p) => p.hometown.includes("’"))).toEqual([]);
         expect(players.filter((p) => p.state === null).map((p) => p.hometown).sort()).toEqual(["Dakar", "Melbourne"]);
+        const davis = new Set(players.filter((p) => p.name === "Julius Davis").map((p) => p.highSchool));
+        expect(davis).toEqual(new Set(["Menomonee Falls"]));
     });
 
     it("leaves out Marcus Evans in 2024 (not on the official online roster)", () =>

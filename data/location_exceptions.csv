@@ -1,0 +1,4 @@
+school,name,seasons,hometown,state,highSchool,decision,decidedBy,date,note
+MSU,Julius Davis,2023-2025,Menomonee Falls,WI,Menomonee Falls,corrected,Will,2026-12-16,"Roster data spelled the school ""Monomonie Falls""; he went to Menomonee Falls High School. scripts/build_players.py fixes it and logs it to data/reports/changes.csv."
+MSU,Marqui Johnson,2023-2024,Philadelphia,PA,Saguaro,kept as is,Will,2026-12-16,"Saguaro is an Arizona school, far from his Philadelphia hometown. Fine as is for now; Will may adjust later."
+UM,BJ Phillips,2024,San Antonio,TX,Cajon,kept as is,Will,2026-12-16,"Cajon is a California school, far from his San Antonio hometown. Fine as is for now; Will may adjust later."

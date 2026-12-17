@@ -1,6 +1,7 @@
 ﻿id,field,old,new,rule
 msu-2023-blake-stillwell,highSchool,West Orange HS,West Orange,1: high school name (drop trailing HS)
 msu-2023-jordan-reed,highSchool,Central Union),Central Union,1: high school name (exception)
+msu-2023-julius-davis,highSchool,Monomonie Falls,Menomonee Falls,1: high school name (exception)
 um-2023-aaron-fontes,highSchool,Oxnard HS,Oxnard,1: high school name (drop trailing HS)
 um-2023-aj-forbes,highSchool,West HS,West,1: high school name (drop trailing HS)
 um-2023-brandon-casey,highSchool,Sandpoint HS,Sandpoint,1: high school name (drop trailing HS)
@@ -59,6 +60,7 @@ um-2023-wyatt-wegener,highSchool,Algona HS,Algona,1: high school name (drop trai
 um-2023-xavier-harris,highSchool,Oxnard HS,Oxnard,1: high school name (drop trailing HS)
 msu-2024-blake-stillwell,highSchool,West Orange HS,West Orange,1: high school name (drop trailing HS)
 msu-2024-jordan-reed,highSchool,Central Union),Central Union,1: high school name (exception)
+msu-2024-julius-davis,highSchool,Monomonie Falls,Menomonee Falls,1: high school name (exception)
 um-2024-aaron-fontes,highSchool,Oxnard HS,Oxnard,1: high school name (drop trailing HS)
 um-2024-bj-phillips,highSchool,Cajon HS,Cajon,1: high school name (drop trailing HS)
 um-2024-brandon-casey,highSchool,Sandpoint HS,Sandpoint,1: high school name (drop trailing HS)
@@ -120,6 +122,7 @@ um-2024-xavier-harris,highSchool,Oxnard HS,Oxnard,1: high school name (drop trai
 msu-2025-blaine-downing,highSchool,Saco/Malta played FB at Malta,Saco/Malta,1: high school name (exception)
 msu-2025-george-helms,highSchool,Lone Peak/IMG Academy (Florida),Lone Peak/IMG Academy,1: high school name (exception)
 msu-2025-jordan-reed,highSchool,Central Union),Central Union,1: high school name (exception)
+msu-2025-julius-davis,highSchool,Monomonie Falls,Menomonee Falls,1: high school name (exception)
 um-2025-blake-bohannon,highSchool,Etowah HS,Etowah,1: high school name (drop trailing HS)
 um-2025-brady-beaner,highSchool,Anacortes HS,Anacortes,1: high school name (drop trailing HS)
 um-2025-braydon-bailey,highSchool,Kahuku HS,Kahuku,1: high school name (drop trailing HS)

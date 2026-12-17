@@ -67,7 +67,8 @@ Apply in the Python step, keep the raw CSV unchanged, and log every change to `d
 1. High school names: drop a trailing `" HS"` (143 names change). Exceptions:
    `Del Oro High School` -> `Del Oro`; `Central Union)` -> `Central Union`; `Simi Valley HS (CA)` -> `Simi Valley`;
    `IMG Academy (Fla.)` -> `IMG Academy`; `Lone Peak/IMG Academy (Florida)` -> `Lone Peak/IMG Academy`;
-   `Saco/Malta played FB at Malta` -> `Saco/Malta`; `Elanor Roosevelt HS` -> `Eleanor Roosevelt`.
+   `Saco/Malta played FB at Malta` -> `Saco/Malta`; `Elanor Roosevelt HS` -> `Eleanor Roosevelt`;
+   `Monomonie Falls` -> `Menomonee Falls` (Julius Davis; Will, after chunk 3).
    Keep `Melstone/Roundup`. Re-read the Sheet's "Your name" column in case Will has overridden any names since.
 2. Hometown `Coeur d’Alene` (curly apostrophe, 2 rows) -> `Coeur d'Alene`.
 3. Blank `state` -> `null` (Adama Fall, Dakar; Everett O'Donnell, Melbourne; both UM 2026).
@@ -216,7 +217,9 @@ written one at a time when Will reaches each (Will chose this).
   positions, one-player rule, one set of coordinates per town and the 8 roster counts checked. `players-json.test.ts`:
   zero parse errors; check + 75 tests pass. Geocode report: 238 of 258 towns within 10 km; 10 big cities farther
   (Census point is the middle of the city's land, not downtown), 6 not Census places, 4 outside the US.
-  **Will to review `data/reports/geocode_check.csv`.**
+  Will reviewed `data/reports/geocode_check.csv` (2026-12-16): all 16 flagged US towns look right; no changes.
+  High schools far from the hometown are noted in `data/location_exceptions.csv`: Julius Davis's school corrected to
+  Menomonee Falls (now 268 changes); Marqui Johnson (Saguaro) and BJ Phillips (Cajon) kept as is for now.
 - [ ] Chunk 4
 - [ ] Chunk 5
 - [ ] Chunk 6
