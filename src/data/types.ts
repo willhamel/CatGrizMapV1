@@ -15,7 +15,8 @@ export type Player =
     name: string;
     position: string;
     hometown: string;
-    state: string;
+    highSchool: string | null;
+    state: string | null;
     year: number;
     sourceUrl: string;
     school: School;

@@ -10,6 +10,7 @@ const valid = {
   year: 2024,
   position: "LB",
   hometown: "Billings",
+  highSchool: "Skyview",
   state: "MT",
   lat: 45.78,
   lon: -108.5,
@@ -48,6 +49,15 @@ describe("parsePlayer: good rows", () => {
 
   it("accepts null coordinates", () => {
     expect(parsePlayer({ ...valid, lat: null, lon: null }).ok).toBe(true);
+  });
+
+  it("accepts a null state and a null highSchool", () => {
+    const result = parsePlayer({ ...valid, state: null, highSchool: null });
+    expect(result.ok).toBe(true);
+    if (result.ok) {
+      expect(result.value.state).toBeNull();
+      expect(result.value.highSchool).toBeNull();
+    }
   });
 
   it("drops properties that aren't part of Player", () => {
@@ -105,6 +115,14 @@ describe("parsePlayer: bad rows", () => {
     expect(errorFor({ ...valid, allConference: null })).toContain("allConference");
   });
 
+  it("rejects a missing or non-string highSchool or state", () => {
+    const { highSchool: _h, ...noHighSchool } = valid;
+    expect(errorFor(noHighSchool)).toContain("highSchool");
+    expect(errorFor({ ...valid, state: 5 })).toContain("state");
+    const { state: _s, ...noState } = valid;
+    expect(errorFor(noState)).toContain("state");
+  });
+
   it("rejects a missing sourceUrl", () => {
     const { sourceUrl: _unused, ...noSource } = valid;
     expect(errorFor(noSource)).toContain("sourceUrl");
@@ -131,6 +149,13 @@ describe("parsePlayers", () => {
     expect(errors[0]).toContain("year");
     expect(errors[1]).toMatch(/^row 3:/);
     expect(errors[1]).toContain("school");
+  });
+
+  it("reports a non-object row with its index", () => {
+    const { players, errors } = parsePlayers([valid, null]);
+    expect(players).toHaveLength(1);
+    expect(errors).toHaveLength(1);
+    expect(errors[0]).toMatch(/^row 1:/);
   });
 
   it("handles an empty array", () => {

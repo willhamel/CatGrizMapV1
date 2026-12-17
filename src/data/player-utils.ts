@@ -24,6 +24,10 @@ export function schoolName(school: School): string
 
 export function playerLabel(player: Player): string
 {
+    if (player.state === null)
+    {
+        return `${player.name} (${player.position}) from ${player.hometown}`;
+    }
     return `${player.name} (${player.position}) from ${player.hometown}, ${player.state}`;
 }
 

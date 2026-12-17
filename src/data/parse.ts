@@ -4,7 +4,7 @@ export type ParseResult<T> =
     | { ok: true, value: T}
     | { ok: false, error: string };
 
-const stringFields: string[] = ["id", "name", "position", "hometown", "state", "sourceUrl"];
+const stringFields: string[] = ["id", "name", "position", "hometown", "sourceUrl"];
 
 export function parsePlayer(row: unknown): ParseResult<Player>
 {
@@ -22,6 +22,18 @@ export function parsePlayer(row: unknown): ParseResult<Player>
             return { ok: false, error: result.error};
         }
         stringValues[stringField] = result.value;
+    }
+
+    const highSchool = parseNullableString(row, "highSchool");
+    if (!highSchool.ok)
+    {
+        return { ok: false, error: highSchool.error};
+    }
+
+    const state = parseNullableString(row, "state");
+    if (!state.ok)
+    {
+        return { ok: false, error: state.error};
     }
 
     if (!("school" in row))
@@ -69,7 +81,8 @@ export function parsePlayer(row: unknown): ParseResult<Player>
         name: stringValues["name"],
         position: stringValues["position"],
         hometown: stringValues["hometown"],
-        state: stringValues["state"],
+        highSchool: highSchool.value,
+        state: state.value,
         sourceUrl: stringValues["sourceUrl"],
         school: school,
         year: year,
@@ -105,6 +118,49 @@ export function parseString(row: Record<string, unknown>, fieldName: string): Pa
     }
 
     return { ok: true, value: value};
+}
+
+// Like parseString, but the field must be present and may be null (e.g. no state for Dakar).
+function parseNullableString(row: Record<string, unknown>, fieldName: string): ParseResult<string | null>
+{
+    if (!(fieldName in row))
+    {
+        return { ok: false, error: `Row has no ${fieldName} value.`};
+    }
+
+    const value = row[fieldName];
+
+    if (typeof value !== "string" && value !== null)
+    {
+        return { ok: false, error: `Row's ${fieldName} is not a valid string or null.`};
+    }
+
+    return { ok: true, value: value};
+}
+
+export function parsePlayers(raw: unknown): { players: Player[], errors: string[] }
+{
+    if (!Array.isArray(raw))
+    {
+        return { players: [], errors: ["Input must be an array of rows."] };
+    }
+
+    const players: Player[] = [];
+    const errors: string[] = [];
+    raw.forEach((row: unknown, index: number) =>
+    {
+        const result = parsePlayer(row);
+        if (result.ok)
+        {
+            players.push(result.value);
+        }
+        else
+        {
+            errors.push(`row ${index}: ${result.error}`);
+        }
+    });
+
+    return { players, errors };
 }
 
 function isDictionary(value: unknown): value is Record<string, unknown>

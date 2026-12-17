@@ -1,0 +1,217 @@
+# CatGrizMapV1 plan
+
+An AI-built version of the Cat-Griz hometown map, made so Will has a working link for the Silver Bulletin
+application (due **5 p.m. ET, Friday 2026-12-18**). Will keeps learning TypeScript by hand in the lessons repo,
+`C:\Users\willh\repos\CatGrizFootballPlayersMap`. The posting asks applicants to disclose AI use, so this repo
+says plainly which parts AI wrote and which Will wrote.
+
+This plan was written on 2026-12-16 at the end of a long planning session. Every decision below is Will's
+unless it says "proposal".
+
+## How to use this plan
+
+- **One chunk per fresh session**, in the order below, on the model and effort in the chunk table.
+- **Start of a chunk:** read this file and the Progress section at the bottom, then break the chunk into steps.
+- **End of a chunk:** `npm run check` and `npm test` pass; update Progress; add a line to `LESSON-NOTES.md`
+  for anything the lessons should change; ask Will before committing.
+- **Never** push, make a repo public, enable Pages or download a file without Will's OK in chat.
+- **Never** edit the lessons repo's `src/` (Will writes that) or its `learn/` files (that's chunk 9).
+- **Save usage:** no subagents; read pages as text; take screenshots only for the phone-layout checks.
+- Will uses he/him.
+
+## Conventions (copy into this repo's CLAUDE.md in chunk 1)
+
+- TypeScript strict, no framework, D3, Vite, Vitest; Python (pandas) for the data step.
+- `verbatimModuleSyntax` is on: type-only imports use `import type`.
+- **Allman braces** in all code: the opening `{` goes on its own line.
+- Tests sit next to the code they test as `*.test.ts`.
+- Data accuracy comes before features. Every player keeps a `sourceUrl`.
+- Phone-friendly from the start. Check every UI chunk at 375 px wide and at desktop width.
+- Will writes the words on the page (title, intro, notes) and the README's AI-use note. Leave clearly marked
+  placeholders (`TODO(Will): ...`) for those; Claude only checks their facts.
+
+## Inputs
+
+| What | Where |
+|---|---|
+| Starter config and Will's code | Lessons repo: `package.json`, `tsconfig.json`, `vite.config.ts`, `index.html`, `public/favicon.svg`, `src/style.css`, `src/data/types.ts`, `src/data/player-utils.ts`, `src/data/parse.ts` and their tests |
+| Lesson order | Lessons repo: `learn/ROADMAP.md` |
+| Player data (872 rows, 2023-2026) | `C:\Users\willh\repos\CatGrizFootballPlayersData\players_2023_2026_high_schools_final.csv` |
+| Award sources and roster counts | `C:\Users\willh\repos\CatGrizFootballPlayersData\player_workbook_plan_2023_2026.md` |
+| Players left out on purpose | `...\CatGrizFootballPlayersData\outputs\01a280b5-c3fc-7b71-a32e-297d89703176\roster_exceptions_2023_2026.csv` (Marcus Evans, UM 2024) |
+| Data fixes Will approved | Sheet "Cat-Griz player data: problems to decide", https://claude.ai/artifact/UQ5n6EojaG7MjV8MNY9Taj (summarized below) |
+
+The data folder is not a git repo: copy the CSV into this repo as `data/raw/players_2023_2026.csv`.
+
+## The data
+
+### Player record (`public/players.json`)
+
+One record per player per season. Fields as in the lessons' `Player` type, with two changes:
+- `highSchool: string | null` (new; CSV header `high school`)
+- `state: string | null` (was `string`; null for Dakar and Melbourne)
+
+`lat`/`lon` are `number | null`; `allConference` is optional (`"1st team" | "2nd team" | "honorable mention"`).
+Coordinates came from OpenStreetMap Nominatim.
+
+### One player across seasons
+
+The same `name` at the same `school` is one player (the `id` contains the year, so it can't link seasons).
+In this data a player's hometown, state and high school never change between seasons; the data step must
+check that and fail loudly if it ever doesn't. Kade Cutler (MSU 2023, then UM 2024-26) counts once for each
+school.
+
+### Fixes the data step applies (all approved by Will)
+
+Apply in the Python step, keep the raw CSV unchanged, and log every change to `data/reports/changes.csv`.
+1. High school names: drop a trailing `" HS"` (143 names change). Exceptions:
+   `Del Oro High School` -> `Del Oro`; `Central Union)` -> `Central Union`; `Simi Valley HS (CA)` -> `Simi Valley`;
+   `IMG Academy (Fla.)` -> `IMG Academy`; `Lone Peak/IMG Academy (Florida)` -> `Lone Peak/IMG Academy`;
+   `Saco/Malta played FB at Malta` -> `Saco/Malta`; `Elanor Roosevelt HS` -> `Eleanor Roosevelt`.
+   Keep `Melstone/Roundup`. Re-read the Sheet's "Your name" column in case Will has overridden any names since.
+2. Hometown `Coeur d’Alene` (curly apostrophe, 2 rows) -> `Coeur d'Alene`.
+3. Blank `state` -> `null` (Adama Fall, Dakar; Everett O'Donnell, Melbourne; both UM 2026).
+4. Keep Marcus Evans out: the official online roster decides who's on the map.
+5. Cross-check every town against the Census Gazetteer places file and write towns more than 10 km apart to
+   `data/reports/geocode_check.csv` **for Will to review**. Don't change coordinates on your own.
+
+### Position groups (filter by group; keep the raw code in the data)
+
+| Group | Codes |
+|---|---|
+| QB | QB |
+| RB | RB, FB |
+| WR | WR |
+| TE | TE, TE/FB |
+| OL | OL, OT, OG, C/OG, C, OG/C, OT/OG |
+| DL | DL, DE, DT |
+| LB | LB |
+| DB | DB, S, CB, S/N |
+| Specialists | K, KP, LS, P, K/P, P/K, PK, P/KO |
+| Athlete | ATH |
+
+The data step fails on any code not in this table.
+
+## How the map works (Will's decisions)
+
+1. **Map:** a US map (D3, us-atlas, `geoAlbersUsa`) in a clean news-graphic style.
+2. **Dots:** one dot per town per school, in school colors (maroon for Montana, blue for Montana State).
+   When both schools have players from a town, nudge the dots apart (Griz left, Cats right).
+3. **Dot size** grows with the number of players (each player counted once). The size scale is set once from all
+   the data, with a maximum radius and a small legend, so a size always means the same count.
+4. **Tap, never hover.** Each dot's tap area is bigger than the dot itself.
+5. **Dropdown filters**, each allowing several choices, defaulting to all: school, position group, state,
+   all-conference level. Year is a from-to range (two dropdowns). No hometown or high-school dropdowns.
+6. **Filtering logic:** filter the season rows, then count each player once. A player shows if any of their
+   seasons in the chosen years matches every other filter.
+7. **State filter:** picking states zooms the map to fit them all and hides players from other states. States are
+   picked only by dropdown, never by tapping the map.
+8. **Tap panel:** at the bottom of the screen on phones, beside the map on wider screens. Tapping either school's
+   dot shows the whole town in a Griz section and a Cats section. Inside each section, players are grouped by
+   high school, and each group lists only names, alphabetically by **first** name. It respects the filters.
+9. **Outside the US:** players with no coordinates (Dakar, Melbourne) or outside the US map (North Vancouver BC,
+   Montreal QC) are listed below the map. Proposal (check with Will in chunk 4): the state dropdown lists US
+   states plus "Outside the US".
+10. **Sources section** on the page: the 8 roster pages, the 4 Big Sky all-conference releases (URLs in the
+    workbook plan), "Coordinates © OpenStreetMap contributors", and the Census Gazetteer check.
+11. Size by players only: no games played or started in V1.
+
+## Build order and chunks
+
+V1 follows the lessons' order, with two changes Will approved: the Python data step moves to just before
+"Load the data", and phone work moves earlier (layout in Lesson 6, taps in Lessons 7-8).
+
+| # | Chunk (lesson) | Model | Effort |
+|---|---|---|---|
+| 0 | This plan | Opus 5.5 | done |
+| 1 | Setup + types + parsing (0-2) | Sonnet 5.5 | medium |
+| 2 | Filters + grouping (3-4) | Opus 5.5 | high |
+| 3 | Python data step (was 10) | Opus 5.5 | high |
+| 4 | Load + controls (5-6) | Sonnet 5.5 | medium |
+| 5 | Map + dots (7-8) | Sonnet 5.5 | high |
+| 6 | Tap panel + readability (9) | Sonnet 5.5 | medium |
+| 7 | Ship (11) | Sonnet 5.5 | medium |
+| 8 | Accuracy audit | Opus 5.5 | high |
+| 9 | Lesson updates, after Friday | Opus 5.5 | high |
+
+Opus where a mistake would be silent (a wrong count or a misapplied fix looks fine); Sonnet where a mistake
+shows up on the page or in a failing test. Don't use low effort. Fable 5.2 only if Opus gets stuck.
+
+### Chunk 1: setup + types + parsing (Sonnet 5.5, medium)
+- Create `C:\Users\willh\repos\CatGrizMapV1` as a git repo (don't create the GitHub repo yet), copy the starter
+  config, and write a non-tutor `CLAUDE.md` with the conventions above.
+- **First commit:** Will's lesson files copied unchanged (types, player-utils, parse and their tests), with a
+  message saying they're Will's hand-written code. The README will link to this commit.
+- Then the AI changes: `highSchool: string | null`, `state: string | null` (and `playerLabel` without a state),
+  finish `parsePlayers` (Lesson 2 Task 3 spec: `{ players, errors }`, errors start `row <index>:`), tests.
+- Done when: check and tests pass; `parse.ts` still has no `any` or `as`.
+
+### Chunk 2: filters + grouping (Opus 5.5, high)
+- `src/data/positions.ts`: the position-group lookup (`Record`).
+- `src/data/filters.ts`: a `Filters` type (sets for school, position group, state, honor level, plus year from/to;
+  empty set means all) and a pure function that applies decision 6.
+- `src/data/group.ts`: count unique players per town per school for the dots; build the tap panel's data
+  (schools, then high schools, then names sorted by first name).
+- Tests: counting once across seasons, Kade Cutler, any-season matching, several choices per filter, empty sets,
+  sorting, a town with several high schools (Billings).
+
+### Chunk 3: Python data step (Opus 5.5, high)
+- Python 3.13 is installed but not on this app's PATH: fix that first (see the lessons repo's first session).
+- `scripts/build_players.py` with a venv and `requirements.txt` (pandas). Reads `data/raw/`, applies the fixes,
+  validates every rule from `parse.ts` plus the position table and the one-player invariant, writes
+  `public/players.json`, `data/reports/changes.csv` and `data/reports/geocode_check.csv`.
+- The Census Gazetteer download needs Will's OK (say the file name, source and size first).
+- Done when: the script runs with no errors, `parsePlayers` reads the JSON with zero errors (add a test), and
+  Will has seen the geocode report.
+
+### Chunk 4: load + controls (Sonnet 5.5, medium)
+- `src/data/load.ts`: fetch `players.json`, run `parsePlayers`, show a readable error if loading fails.
+- `src/ui/controls.ts`: multi-choice dropdowns that work by touch and keyboard, the year range, app state and
+  one `render()`. Phone layout: filters collapse above a full-width map.
+
+### Chunk 5: map + dots (Sonnet 5.5, high)
+- `npm install d3 topojson-client us-atlas` plus types. `src/map/basemap.ts` (fit to the US or to the picked
+  states) and `src/map/dots.ts` (data join, fixed `scaleSqrt`, maximum radius, offsets, larger tap areas,
+  legend). The outside-the-US list. Check at 375 px and desktop.
+
+### Chunk 6: tap panel + readability (Sonnet 5.5, medium)
+- `src/map/panel.ts`: decision 8. Close button and Escape; dots reachable by keyboard; readable contrast.
+
+### Chunk 7: ship (Sonnet 5.5, medium)
+- GitHub Actions: check, test, build, deploy to GitHub Pages. With Will's OK: create the public GitHub repo,
+  push, enable Pages.
+- The Sources section, and a README outline with `TODO(Will)` placeholders: what it is, which parts Will wrote
+  (link the first commit) and which AI wrote, how AI was used, data sources, and what it adds compared with the
+  Sports Pipeline Atlas (both teams on one map, all-conference filter, state zoom, sourced data).
+
+### Chunk 8: accuracy audit (Opus 5.5, high, fresh session)
+- Recount from the raw CSV plus the fixes and compare with `players.json` and what the page shows for a few
+  filter settings. Spot-check about 10 players against the official rosters and the all-conference picks against
+  the Big Sky releases. Sanity check: NBC Montana counted 49 Montanans on the 2026 Bobcats and 30 on the Griz.
+- Report the findings; fix only with Will's OK.
+
+### Chunk 9: lesson updates, after Friday (Opus 5.5, high)
+In the lessons repo, apply `LESSON-NOTES.md`: reorder `learn/ROADMAP.md` (data step before Load; phone layout in
+Lesson 6; taps in 7-8; Lesson 9 becomes the tap panel), add `highSchool` and nullable `state` to Lesson 1's data
+section, and add Lesson 2 **Task 4** (Will adds `highSchool` to his own code) with tests Claude writes. Update
+`learn/PROGRESS.md` and `learn/AI-LOG.md`. Don't touch Will's `src/` code. Full Lesson 3-11 files are still
+written one at a time when Will reaches each (Will chose this).
+
+## Will's own to-dos
+
+- Write the page's title, intro and notes, and the README's AI-use note.
+- Make the lessons repo public and link it in the application.
+- Send the application by 5 p.m. ET Friday.
+
+## Progress
+
+- [x] Chunk 0: plan (2026-12-16)
+- [x] Chunk 1 (2026-12-16): commit 1 = Will's files unchanged; AI changes uncommitted (awaiting Will's OK). check + 29 tests pass.
+- [ ] Chunk 2
+- [ ] Chunk 3
+- [ ] Chunk 4
+- [ ] Chunk 5
+- [ ] Chunk 6
+- [ ] Chunk 7
+- [ ] Chunk 8
+- [ ] Chunk 9

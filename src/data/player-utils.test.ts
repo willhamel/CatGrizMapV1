@@ -26,6 +26,7 @@ const sam: Player = {
   year: 2024,
   position: "LB",
   hometown: "Billings",
+  highSchool: "Skyview",
   state: "MT",
   lat: 45.78,
   lon: -108.5,
@@ -41,6 +42,7 @@ const alex: Player = {
   year: 2023,
   position: "WR",
   hometown: "Calgary",
+  highSchool: null,
   state: "AB",
   lat: null,
   lon: null,
@@ -64,6 +66,12 @@ describe("playerLabel", () => {
 
   it("works for a player from outside the US", () => {
     expect(playerLabel(alex)).toBe("Alex Sample (WR) from Calgary, AB");
+  });
+});
+
+describe("playerLabel without a state", () => {
+  it("leaves the state out", () => {
+    expect(playerLabel({ ...alex, hometown: "Dakar", state: null })).toBe("Alex Sample (WR) from Dakar");
   });
 });
 
