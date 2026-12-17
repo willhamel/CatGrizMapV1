@@ -22,3 +22,8 @@
   with one SVG unit = one pixel (set the `viewBox` from the measured width) so tap areas are real pixel sizes.
   The geoAlbersUsa box also covers southern Canada, so Canadian towns would draw as dots; V1 decides "on the map"
   by state. `us-atlas/states-10m.json` includes territories; filter to the 50 states and DC.
+- Lesson 9 (tap panel): keep the wording in pure functions (`townTitle`, `sectionHeading`, `highSchoolHeading` in
+  `src/map/panel.ts`) so tests need no DOM. A dot is a `<g role="button" tabindex="0">` with an Enter/Space handler.
+  Give the panel a fixed column on wide screens (a hint when empty) so the map never changes size when it opens; on
+  narrow screens use a fixed bottom sheet. Move focus into the panel on open and back to the dot on close, and have
+  Escape ignore keys meant for an open dropdown.

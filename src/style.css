@@ -6,7 +6,7 @@ body {
 }
 
 #app {
-  max-width: 960px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 1.5rem;
 }
@@ -237,7 +237,139 @@ body {
   flex-basis: 100%;
 }
 
-/* Phones: less page padding, and the map runs edge to edge so the dots get all the room there is. */
+/* Tap panel. Wide screens: a column beside the map that is always there (a hint when nothing is tapped), so the
+   map never changes size when a panel opens. Narrow screens: a sheet at the bottom, shown only while a town is open. */
+.map-area
+{
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 17rem;
+  gap: 1rem;
+  align-items: start;
+}
+
+.town-panel
+{
+  position: sticky;
+  top: 1rem;
+  box-sizing: border-box;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  padding: 0.75rem 1rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.panel-hint
+{
+  margin: 0;
+  color: #444;
+}
+
+.town-panel:not(.empty) .panel-hint,
+.town-panel.empty .panel-header,
+.town-panel.empty .panel-body
+{
+  display: none;
+}
+
+.panel-header
+{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.panel-title
+{
+  margin: 0.25rem 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.panel-close
+{
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin: -0.5rem -0.75rem 0 0;
+  border: 0;
+  background: transparent;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.panel-section
+{
+  margin-top: 0.75rem;
+}
+
+.panel-section h3
+{
+  margin: 0 0 0.25rem;
+  font-size: 1rem;
+}
+
+.panel-section h4
+{
+  margin: 0.5rem 0 0.15rem;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.panel-section ul
+{
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+/* A visible ring for keyboard focus on a dot (the tap circle is bigger than the dot, so the ring clears it). */
+.dot:focus
+{
+  outline: none;
+}
+
+.dot:focus-visible .tap-area
+{
+  stroke: #1a5fb4;
+  stroke-width: 3;
+}
+
+/* Tablets and phones: less page padding, the map runs edge to edge, the panel is a bottom sheet. */
+@media (max-width: 860px)
+{
+  .map-area
+  {
+    display: block;
+  }
+
+  .town-panel
+  {
+    position: fixed;
+    z-index: 20;
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    max-height: 45vh;
+    border-width: 1px 0 0;
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  .town-panel.empty
+  {
+    display: none;
+  }
+
+  /* Room under the page so the list below the map can scroll clear of the sheet. */
+  #app.panel-open
+  {
+    padding-bottom: 50vh;
+  }
+}
+
 @media (max-width: 640px)
 {
   #app

@@ -20,6 +20,12 @@ export const SCHOOL_NAMES: Readonly<Record<School, string>> =
     MSU: "Cats",
 };
 
+export const SCHOOL_LONG_NAMES: Readonly<Record<School, string>> =
+{
+    UM: "Montana (Griz)",
+    MSU: "Montana State (Cats)",
+};
+
 // Tap areas: at least 44 px across for a finger, a smaller floor for a mouse.
 const FINGER_TAP_RADIUS = 22;
 const MOUSE_TAP_RADIUS = 12;
@@ -66,9 +72,21 @@ export function drawDots(layer: SVGGElement, placed: readonly PlacedDot[], optio
     groups
         .attr("transform", (d) => `translate(${d.x},${d.y})`)
         .attr("data-school", (d) => d.dot.school)
+        // A dot is a button for the keyboard: Tab reaches it, Enter or Space taps it.
+        .attr("role", "button")
+        .attr("tabindex", 0)
         .attr("aria-label", dotLabel)
+        .attr("aria-pressed", (d) => String(d.dot.townKey === options.selectedTown))
         .classed("selected", (d) => d.dot.townKey === options.selectedTown)
         .on("click", (_event, d) => options.onTap(d))
+        .on("keydown", (event: KeyboardEvent, d) =>
+        {
+            if (event.key === "Enter" || event.key === " ")
+            {
+                event.preventDefault();
+                options.onTap(d);
+            }
+        })
         .order();
 
     groups.select<SVGCircleElement>("circle.tap-area").attr("r", (d) => Math.max(d.r + 6, minTap));
@@ -93,7 +111,7 @@ export function renderLegend(container: HTMLElement, maxCount: number, radiusOf:
         const swatch = document.createElement("span");
         swatch.className = "swatch";
         swatch.style.background = SCHOOL_COLORS[school];
-        item.append(swatch, school === "UM" ? "Montana (Griz)" : "Montana State (Cats)");
+        item.append(swatch, SCHOOL_LONG_NAMES[school]);
         schools.append(item);
     }
 

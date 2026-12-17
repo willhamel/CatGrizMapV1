@@ -234,7 +234,17 @@ written one at a time when Will reaches each (Will chose this).
   listed below the map (4 players). A tap only highlights the town (`selectedTown` in the app state); chunk 6 adds
   the panel. Phone: page padding drops and the map runs edge to edge. Checked at 375 px and desktop; check + 103 tests
   + build pass. `.claude/launch.json` added for the dev-server preview.
-- [ ] Chunk 6
+- [x] Chunk 6 (2026-12-16): `map/panel.ts` (wording in small pure functions, tested in `panel.test.ts`; elements built by
+  `createPanel`). Either school's dot opens the whole town: Griz section, Cats section, high schools A to Z, names by first
+  name, a missing high school shown as "High school not listed". It follows the filters and closes by itself if no player of
+  the town matches any more. Close button and Escape (Escape inside an open filter dropdown only closes the dropdown); focus
+  moves to the panel's heading on a tap and back to the town's dot on close. Dots are `role="button"` with `tabindex="0"`;
+  Enter and Space tap; a blue ring shows keyboard focus. Layout: wide screens (over 860 px) get a fixed 17 rem column beside
+  the map that always shows a hint when nothing is tapped, so the map never resizes; at 860 px or less it is a bottom sheet
+  (max 45% of the screen, scrolls) shown only while a town is open. Page max width went from 960 to 1200 px so the map stays
+  wide beside the panel. Text contrast checked: Griz maroon 10.2:1, Cats blue 6.1:1, grey text 9.7:1 or more. Checked at
+  375 px and 1024 px; check + 109 tests + build pass. Crowded areas (Billings and its neighbours) have overlapping dots, so a
+  tap can open a neighbouring town; the panel title always says which town opened.
 - [ ] Chunk 7
 - [ ] Chunk 8
 - [ ] Chunk 9

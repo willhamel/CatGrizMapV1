@@ -4,10 +4,11 @@
 import type { Player } from "../data/types";
 import { defaultFilters, filterSeasons } from "../data/filters";
 import type { Filters } from "../data/filters";
-import { townDots, uniquePlayers } from "../data/group";
+import { townDots, townPanel, uniquePlayers } from "../data/group";
 import { createBasemap } from "../map/basemap";
 import { drawDots, maxRadiusFor, renderLegend } from "../map/dots";
 import { renderOutsideList } from "../map/outside-list";
+import { createPanel } from "../map/panel";
 import { dotRadius, maxDotCount, outsideTowns, placeDots, splitByMap } from "../map/place";
 import { createMultiSelect } from "./multiselect";
 import
@@ -20,7 +21,7 @@ export type App =
 {
     players: readonly Player[];
     filters: Filters;
-    // The town whose dot was last tapped (chunk 6 opens its panel); null until a dot is tapped.
+    // The town whose dot was last tapped; its panel is open while this is set. Null until a dot is tapped.
     selectedTown: string | null;
 };
 
@@ -83,6 +84,7 @@ export function startApp(root: HTMLElement, players: readonly Player[]): void
     {
         // Simplest correct reset: rebuild the whole app from scratch.
         basemap.destroy();
+        tapPanel.destroy();
         root.replaceChildren();
         startApp(root, players);
     });
@@ -95,8 +97,21 @@ export function startApp(root: HTMLElement, players: readonly Player[]): void
     const outside = document.createElement("section");
     outside.className = "outside";
 
+    // Closing (the button or Escape) clears the tapped town and puts keyboard focus back on its dot.
+    const tapPanel = createPanel(() =>
+    {
+        const dot = basemap.dotLayer.querySelector<SVGGElement>("g.dot.selected");
+        app.selectedTown = null;
+        render();
+        dot?.focus();
+    });
+    // The panel sits beside the map on wide screens and becomes a sheet at the bottom on phones.
+    const mapArea = document.createElement("div");
+    mapArea.className = "map-area";
+    mapArea.append(mapBox, tapPanel.element);
+
     // The map measures its box, so the box must be on the page before it is created.
-    root.append(panel, results, mapBox, legend, outside);
+    root.append(panel, results, mapArea, legend, outside);
     const basemap = createBasemap(mapBox, () => render());
     render();
 
@@ -105,6 +120,15 @@ export function startApp(root: HTMLElement, players: readonly Player[]): void
     {
         const seasons = filterSeasons(app.players, app.filters);
         basemap.showStates(app.filters.states);
+
+        // The panel follows the filters. If none of the tapped town's players match any more, it closes.
+        const panelData = app.selectedTown === null ? null : townPanel(seasons, app.selectedTown);
+        if (panelData === null)
+        {
+            app.selectedTown = null;
+        }
+        tapPanel.show(panelData);
+        root.classList.toggle("panel-open", panelData !== null);
 
         const maxRadius = maxRadiusFor(basemap.width());
         const radiusOf = (count: number): number => dotRadius(count, maxCount, maxRadius);
@@ -117,6 +141,7 @@ export function startApp(root: HTMLElement, players: readonly Player[]): void
                 {
                     app.selectedTown = placed.dot.townKey;
                     render();
+                    tapPanel.focus();
                 },
             });
         renderLegend(legend, maxCount, radiusOf);
