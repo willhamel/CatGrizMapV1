@@ -220,7 +220,10 @@ written one at a time when Will reaches each (Will chose this).
   Will reviewed `data/reports/geocode_check.csv` (2026-12-16): all 16 flagged US towns look right; no changes.
   High schools far from the hometown are noted in `data/location_exceptions.csv`: Julius Davis's school corrected to
   Menomonee Falls (now 268 changes); Marqui Johnson (Saguaro) and BJ Phillips (Cajon) kept as is for now.
-- [ ] Chunk 4
+- [x] Chunk 4 (2026-12-16): `load.ts` (fails the whole load on any bad row), `ui/options.ts`, `ui/multiselect.ts` (native
+  checkboxes in `<details>`), `ui/controls.ts` (app state = Filters, one `render()`; it shows a player/town count until
+  chunk 5 adds the map). "Outside the US" = null, BC and QC; shows 4 mapped players (the 2 with no coordinates are not
+  counted). Phone: filters start collapsed. Checked at 375 px; desktop checked in a narrow pane only. Decision 9 ("Outside the US") approved by Will (2026-12-16).
 - [ ] Chunk 5
 - [ ] Chunk 6
 - [ ] Chunk 7

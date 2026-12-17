@@ -10,3 +10,111 @@ body {
   margin: 0 auto;
   padding: 1.5rem;
 }
+
+.error
+{
+  padding: 0.75rem 1rem;
+  border: 1px solid #b00020;
+  border-radius: 6px;
+  color: #b00020;
+  background: #fff5f5;
+}
+
+/* Filters: collapsed above the map on phones, a row of dropdowns on wide screens. */
+.filters
+{
+  margin: 1rem 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.filters > summary
+{
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filter-fields
+{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.75rem;
+  padding: 0 1rem 1rem;
+}
+
+.field
+{
+  position: relative;
+}
+
+.multi > summary,
+.year select,
+.reset
+{
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #888;
+  border-radius: 6px;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.multi > summary
+{
+  display: flex;
+  align-items: center;
+}
+
+.multi-list
+{
+  position: absolute;
+  z-index: 10;
+  left: 0;
+  right: 0;
+  max-height: 16rem;
+  overflow-y: auto;
+  margin-top: 2px;
+  border: 1px solid #888;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.multi-option
+{
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  cursor: pointer;
+}
+
+.multi-option input
+{
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.year
+{
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.results
+{
+  margin: 1rem 0;
+}
+
+:focus-visible
+{
+  outline: 3px solid #1a5fb4;
+  outline-offset: 2px;
+}
