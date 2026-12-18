@@ -190,8 +190,8 @@ shows up on the page or in a failing test. Don't use low effort. Fable 5.2 only 
 
 ### Chunk 7b: dot size, "All" choices, town dropdown (Opus 5.5, high)
 Will's ideas after seeing chunk 7 (2026-12-17). Opus because the town filter changes the counts. Do it before
-chunk 8, so the audit covers the new filter. Chunk 7's push and Pages still wait on Will's OK; if the site is live,
-pushing 7b also needs his OK.
+chunk 8, so the audit covers the new filter. The site is live, and every push to main redeploys it, so pushing
+7b needs Will's OK.
 1. **Dots grow more slowly** (decision 3). Montana is crowded: 240 of 295 dots are 1-player towns, and the
    biggest are Bozeman Cats (21) and Missoula Griz (20) at 26 px. Proposal: a smallest radius plus a gentler
    curve in `dotRadius` (`src/map/place.ts`), such as 5 px for 1 player up to 16 px for 21 on desktop, and
@@ -274,13 +274,14 @@ written one at a time when Will reaches each (Will chose this).
   wide beside the panel. Text contrast checked: Griz maroon 10.2:1, Cats blue 6.1:1, grey text 9.7:1 or more. Checked at
   375 px and 1024 px; check + 109 tests + build pass. Crowded areas (Billings and its neighbours) have overlapping dots, so a
   tap can open a neighbouring town; the panel title always says which town opened.
-- [~] Chunk 7 (2026-12-16): built, **not shipped yet**. `.github/workflows/deploy.yml` (npm ci, check, `vitest run`, build,
+- [x] Chunk 7 (2026-12-16; shipped 2026-12-17): live at https://willhamel.github.io/CatGrizMapV1/ from the public repo
+  https://github.com/willhamel/CatGrizMapV1 (created, pushed and Pages turned on with Will's OK; first deploy run passed;
+  live page loads 450 players, 291 dots, no console errors). Will kept his Gmail address in the commits. `.github/workflows/deploy.yml` (npm ci, check, `vitest run`, build,
   then deploy to Pages on pushes to main only), `base: "./"` in `vite.config.ts` so the build works under any Pages
   address, `ui/sources.ts` (8 roster pages, 4 Big Sky releases, OpenStreetMap, Census Gazetteer; `sources.test.ts` checks
   the roster list against every `sourceUrl` in players.json; all 4 Big Sky links answered 200), `README.md` outline with
   `TODO(Will)` placeholders (the first-commit link is 6b508ee). Checked at 375 px (no sideways scroll); check + 112 tests
-  + build pass. **Waiting on Will's OK:** create the public repo `willhamel/CatGrizMapV1`, push, enable Pages
-  (Settings, Pages, Source: GitHub Actions). README links assume that repo name.
+  + build pass. README links assume the repo name `willhamel/CatGrizMapV1`.
 - [ ] Chunk 7b (added 2026-12-17)
 - [ ] Chunk 8
 - [ ] Chunk 9
