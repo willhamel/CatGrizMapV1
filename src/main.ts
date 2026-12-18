@@ -7,10 +7,12 @@ const app = document.querySelector<HTMLDivElement>("#app");
 
 if (app)
 {
-    // TODO(Will): write the page title and intro.
     app.innerHTML = `
         <h1>Cat-Griz Hometown Map</h1>
-        <p>TODO(Will): intro.</p>
+        <p>Welcome to the Cat-Griz Hometown Map!</p>
+        <p>This map plots the hometown of each player for the Montana and Montana State football teams.</p>
+        <p>The goal is to have this data go back to 1963, the founding year of the Big Sky Conference.</p>
+        <p>You can filter by school, state, hometown, position, year, and all-conference honors.</p>
         <div id="main"><p>Loading players…</p></div>
     `;
     const main = app.querySelector<HTMLDivElement>("#main");
