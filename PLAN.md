@@ -99,10 +99,12 @@ The data step fails on any code not in this table.
 2. **Dots:** one dot per town per school, in school colors (maroon for Montana, blue for Montana State).
    When both schools have players from a town, nudge the dots apart (Griz left, Cats right).
 3. **Dot size** grows with the number of players (each player counted once). The size scale is set once from all
-   the data, with a maximum radius and a small legend, so a size always means the same count.
+   the data, with a maximum radius and a small legend, so a size always means the same count. Changed 2026-12-17:
+   dots grow more slowly, so crowded Montana is easier to tap (chunk 7b).
 4. **Tap, never hover.** Each dot's tap area is bigger than the dot itself.
 5. **Dropdown filters**, each allowing several choices, defaulting to all: school, position group, state,
-   all-conference level. Year is a from-to range (two dropdowns). No hometown or high-school dropdowns.
+   all-conference level. Year is a from-to range (two dropdowns). No high-school dropdown. Changed 2026-12-17:
+   a town dropdown, narrowed by the state filter, and an "All" choice at the top of each dropdown (chunk 7b).
 6. **Filtering logic:** filter the season rows, then count each player once. A player shows if any of their
    seasons in the chosen years matches every other filter.
 7. **State filter:** picking states zooms the map to fit them all and hides players from other states. States are
@@ -132,6 +134,7 @@ V1 follows the lessons' order, with two changes Will approved: the Python data s
 | 5 | Map + dots (7-8) | Sonnet 5.5 | high |
 | 6 | Tap panel + readability (9) | Sonnet 5.5 | medium |
 | 7 | Ship (11) | Sonnet 5.5 | medium |
+| 7b | Dot size, "All" choices, town dropdown (added 2026-12-17) | Opus 5.5 | high |
 | 8 | Accuracy audit | Opus 5.5 | high |
 | 9 | Lesson updates, after Friday | Opus 5.5 | high |
 
@@ -184,6 +187,32 @@ shows up on the page or in a failing test. Don't use low effort. Fable 5.2 only 
 - The Sources section, and a README outline with `TODO(Will)` placeholders: what it is, which parts Will wrote
   (link the first commit) and which AI wrote, how AI was used, data sources, and what it adds compared with the
   Sports Pipeline Atlas (both teams on one map, all-conference filter, state zoom, sourced data).
+
+### Chunk 7b: dot size, "All" choices, town dropdown (Opus 5.5, high)
+Will's ideas after seeing chunk 7 (2026-12-17). Opus because the town filter changes the counts. Do it before
+chunk 8, so the audit covers the new filter. Chunk 7's push and Pages still wait on Will's OK; if the site is live,
+pushing 7b also needs his OK.
+1. **Dots grow more slowly** (decision 3). Montana is crowded: 240 of 295 dots are 1-player towns, and the
+   biggest are Bozeman Cats (21) and Missoula Griz (20) at 26 px. Proposal: a smallest radius plus a gentler
+   curve in `dotRadius` (`src/map/place.ts`), such as 5 px for 1 player up to 16 px for 21 on desktop, and
+   smaller on phones. The legend uses the same function, so it stays right. Will picks the numbers by looking at
+   the map; update `place.test.ts`.
+2. **"All" at the top of each dropdown** (`src/ui/multiselect.ts`). Ticking "All" clears that dropdown's choices
+   only; it shows as ticked whenever nothing else is, and unticks when a choice is picked. Will named Position,
+   State and All-conference; ask whether School gets it too (it's the same code). Works by touch and keyboard.
+3. **Town dropdown** (decision 5, changed). One choice per town (`townKey`: hometown + state), allowing several,
+   defaulting to all. Order: by state, the same order as the state dropdown (by name, so Alaska first), then
+   towns A to Z, with a heading per state; outside-the-US towns last. When states are picked, it lists only
+   their towns, and picked towns whose state is no longer picked are dropped from the filter, so no hidden filter
+   stays on. Add `towns` to `Filters` (`src/data/filters.ts`) and the option list to `src/ui/options.ts`, with
+   tests: town matching, ordering, the state narrowing, dropping stale choices, and "Reset filters". Picking a
+   town filters only; it doesn't zoom or open the tap panel.
+- Not in 7b: Will's idea of zooming the map by hand (states get bigger, dots keep their size). Possible after
+  chunk 8 if time allows. Risks: one-finger drag can trap phone users on the map, the mouse wheel takes over page
+  scrolling, taps must still work, and pinch needs a check on Will's own phone. Cheaper version: +/− and Reset
+  buttons with mouse drag only.
+- Done when: check and tests pass; checked at 375 px and desktop; `LESSON-NOTES.md` has a line for each change
+  (dot size in Lesson 7, "All" in Lesson 6, town filter in Lessons 3, 4 and 6).
 
 ### Chunk 8: accuracy audit (Opus 5.5, high, fresh session)
 - Recount from the raw CSV plus the fixes and compare with `players.json` and what the page shows for a few
@@ -252,5 +281,6 @@ written one at a time when Will reaches each (Will chose this).
   `TODO(Will)` placeholders (the first-commit link is 6b508ee). Checked at 375 px (no sideways scroll); check + 112 tests
   + build pass. **Waiting on Will's OK:** create the public repo `willhamel/CatGrizMapV1`, push, enable Pages
   (Settings, Pages, Source: GitHub Actions). README links assume that repo name.
+- [ ] Chunk 7b (added 2026-12-17)
 - [ ] Chunk 8
 - [ ] Chunk 9
