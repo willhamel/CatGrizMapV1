@@ -31,3 +31,15 @@
   `import.meta.env.BASE_URL` in the `fetch` path for `players.json` and don't start paths with `/`. The Actions
   workflow has a build job (check, tests, build, upload) and a deploy job that skips pull requests. A test can
   check the Sources list against the data (`src/ui/sources.test.ts`).
+- Lesson 3 (filters), added in V1 chunk 7b: a `towns` set in `Filters`, keyed by `townKey` (hometown + state, so
+  Helena MT and Helena AL stay apart). Test that it combines with the other filters (`src/data/filters.test.ts`).
+- Lesson 4 (group), chunk 7b: the town filter reuses `townKey` from `group.ts`, so the filter and the dots can never
+  disagree about what a town is.
+- Lesson 6 (controls), chunk 7b: an "All" row at the top of each dropdown, ticked whenever nothing else is; ticking
+  it clears that dropdown, and unticking it with nothing else picked is refused (nothing picked already means all).
+  The town dropdown lists only the picked states' towns under a heading per state (sticky while the list scrolls),
+  and a state change drops picked towns from states no longer picked (`keepOffered` in `src/ui/options.ts`), so no
+  hidden filter stays on. Put the state and town changes in one `update` so the page renders once.
+- Lesson 7 (dots), chunk 7b: a smallest radius plus a square-root curve (`dotRadius(count, maxCount, { min, max })`
+  in `src/map/place.ts`: 5 to 16 px on desktop, 4 to 11 px on phones) instead of area proportional to the count:
+  240 of 295 dots are 1-player towns, and big dots buried crowded Montana. The legend uses the same function.

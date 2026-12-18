@@ -7,6 +7,7 @@
 import type { AllConferenceTeam, Player, School } from "./types";
 import { positionGroup } from "./positions";
 import type { PositionGroup } from "./positions";
+import { townKey } from "./group";
 
 // An empty set means "no filter": everything passes. Years are inclusive.
 export type Filters =
@@ -16,6 +17,9 @@ export type Filters =
     // US state codes as in the data. null stands for "no state" (Dakar, Melbourne), so the
     // "Outside the US" choice (decision 9, still a proposal) can be built from it in chunk 4.
     states: ReadonlySet<string | null>;
+    // Town keys (group.ts townKey: hometown + state). The town dropdown keeps this in step with states: it
+    // only offers towns in the picked states and drops picked towns whose state is no longer picked.
+    towns: ReadonlySet<string>;
     honors: ReadonlySet<AllConferenceTeam>;
     yearFrom: number;
     yearTo: number;
@@ -29,6 +33,7 @@ export function defaultFilters(players: readonly Player[]): Filters
         schools: new Set(),
         positionGroups: new Set(),
         states: new Set(),
+        towns: new Set(),
         honors: new Set(),
         yearFrom: Math.min(...years),
         yearTo: Math.max(...years),
@@ -55,6 +60,10 @@ export function seasonMatches(season: Player, filters: Filters): boolean
         }
     }
     if (filters.states.size > 0 && !filters.states.has(season.state))
+    {
+        return false;
+    }
+    if (filters.towns.size > 0 && !filters.towns.has(townKey(season)))
     {
         return false;
     }

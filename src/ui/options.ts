@@ -4,8 +4,10 @@ import type { AllConferenceTeam, Player, School } from "../data/types";
 import { POSITION_GROUPS } from "../data/positions";
 import type { PositionGroup } from "../data/positions";
 import { isUsState, US_STATE_NAMES } from "../data/states";
+import { townKey } from "../data/group";
 
-export type Option = { value: string, label: string };
+// group: the heading an option sits under in its dropdown (the town dropdown's state names).
+export type Option = { value: string, label: string, group?: string };
 
 export const SCHOOL_OPTIONS: readonly Option[] =
 [
@@ -55,9 +57,52 @@ export function stateOptions(players: readonly Player[]): Option[]
         .sort((a, b) => a.label.localeCompare(b.label, "en"));
     if (outsideUsStates(players).size > 0)
     {
-        options.push({ value: OUTSIDE_US, label: "Outside the US" });
+        options.push({ value: OUTSIDE_US, label: OUTSIDE_US_LABEL });
     }
     return options;
+}
+
+export const OUTSIDE_US_LABEL = "Outside the US";
+
+// The town dropdown (chunk 7b): one choice per town (townKey), under a heading per state. States come in the
+// same order as the state dropdown (by name), towns A to Z within each, and towns outside the US last. When
+// states are picked (Filters.states, not empty), only their towns are listed.
+export function townOptions(players: readonly Player[], states: ReadonlySet<string | null>): Option[]
+{
+    const usTowns: { stateName: string, option: Option }[] = [];
+    const outsideTowns: Option[] = [];
+    const seen = new Set<string>();
+    for (const player of players)
+    {
+        const key = townKey(player);
+        if (seen.has(key) || (states.size > 0 && !states.has(player.state)))
+        {
+            continue;
+        }
+        seen.add(key);
+        if (isUsState(player.state))
+        {
+            const stateName = US_STATE_NAMES[player.state] ?? player.state;
+            usTowns.push({ stateName, option: { value: key, label: player.hometown, group: stateName } });
+        }
+        else
+        {
+            // Outside the US the heading doesn't say where, so the label carries the province (BC, QC) if any.
+            const label = player.state === null ? player.hometown : `${player.hometown}, ${player.state}`;
+            outsideTowns.push({ value: key, label, group: OUTSIDE_US_LABEL });
+        }
+    }
+    usTowns.sort((a, b) => a.stateName.localeCompare(b.stateName, "en") || a.option.label.localeCompare(b.option.label, "en"));
+    outsideTowns.sort((a, b) => a.label.localeCompare(b.label, "en"));
+    return [...usTowns.map((town) => town.option), ...outsideTowns];
+}
+
+// The picked towns that are still offered: picked towns whose state is no longer picked are dropped, so no
+// hidden filter stays on.
+export function keepOffered(choices: ReadonlySet<string>, options: readonly Option[]): Set<string>
+{
+    const offered = new Set(options.map((option) => option.value));
+    return new Set([...choices].filter((choice) => offered.has(choice)));
 }
 
 // Dropdown choices to the values Filters.states holds. "Outside the US" stands for null, BC and QC.

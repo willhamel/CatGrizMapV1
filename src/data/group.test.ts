@@ -9,6 +9,7 @@ const allYears: Filters =
     schools: new Set(),
     positionGroups: new Set(),
     states: new Set(),
+    towns: new Set(),
     honors: new Set(),
     yearFrom: 2023,
     yearTo: 2026,

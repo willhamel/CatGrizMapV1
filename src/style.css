@@ -419,3 +419,21 @@ body {
 {
   color: #0b4a9e;
 }
+
+/* The town dropdown's state headings stay at the top of the list while it scrolls. */
+.multi-heading
+{
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0.35rem 0.75rem;
+  border-top: 1px solid #ddd;
+  background: #eee;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.multi-all
+{
+  border-bottom: 1px solid #ddd;
+}

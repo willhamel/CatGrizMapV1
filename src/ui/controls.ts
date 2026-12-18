@@ -6,7 +6,7 @@ import { defaultFilters, filterSeasons } from "../data/filters";
 import type { Filters } from "../data/filters";
 import { townDots, townPanel, uniquePlayers } from "../data/group";
 import { createBasemap } from "../map/basemap";
-import { drawDots, maxRadiusFor, renderLegend } from "../map/dots";
+import { dotSizeFor, drawDots, renderLegend } from "../map/dots";
 import { renderOutsideList } from "../map/outside-list";
 import { createPanel } from "../map/panel";
 import { dotRadius, maxDotCount, outsideTowns, placeDots, splitByMap } from "../map/place";
@@ -14,7 +14,7 @@ import { createMultiSelect } from "./multiselect";
 import
 {
     choicesToHonors, choicesToPositionGroups, choicesToSchools, choicesToStates, fixYearRange,
-    HONOR_OPTIONS, POSITION_OPTIONS, SCHOOL_OPTIONS, stateOptions, yearsIn,
+    HONOR_OPTIONS, POSITION_OPTIONS, SCHOOL_OPTIONS, stateOptions, townOptions, yearsIn,
 } from "./options";
 
 export type App =
@@ -51,13 +51,21 @@ export function startApp(root: HTMLElement, players: readonly Player[]): void
         render();
     }
 
+    // The town dropdown lists only the picked states' towns. A state change swaps its list, which drops picked
+    // towns from states no longer picked, and both go into the filters in one update (one render).
+    const townSelect = createMultiSelect("Town", "All", townOptions(players, app.filters.states),
+        (choices) => update({ towns: choices }));
     fields.append(
         createMultiSelect("School", "All", SCHOOL_OPTIONS,
             (choices) => update({ schools: choicesToSchools(choices) })).element,
         createMultiSelect("Position", "All", POSITION_OPTIONS,
             (choices) => update({ positionGroups: choicesToPositionGroups(choices) })).element,
-        createMultiSelect("State", "All", stateOptions(players),
-            (choices) => update({ states: choicesToStates(choices, players) })).element,
+        createMultiSelect("State", "All", stateOptions(players), (choices) =>
+        {
+            const states = choicesToStates(choices, players);
+            update({ states, towns: townSelect.setOptions(townOptions(players, states)) });
+        }).element,
+        townSelect.element,
         createMultiSelect("All-conference", "All", HONOR_OPTIONS,
             (choices) => update({ honors: choicesToHonors(choices) })).element,
     );
@@ -130,8 +138,8 @@ export function startApp(root: HTMLElement, players: readonly Player[]): void
         tapPanel.show(panelData);
         root.classList.toggle("panel-open", panelData !== null);
 
-        const maxRadius = maxRadiusFor(basemap.width());
-        const radiusOf = (count: number): number => dotRadius(count, maxCount, maxRadius);
+        const size = dotSizeFor(basemap.width());
+        const radiusOf = (count: number): number => dotRadius(count, maxCount, size);
         const { onMap, outside: offMap } = splitByMap(seasons, basemap.project);
         const dots = townDots(onMap);
         drawDots(basemap.dotLayer, placeDots(dots, basemap.project, radiusOf),
@@ -151,7 +159,7 @@ export function startApp(root: HTMLElement, players: readonly Player[]): void
         const matching = uniquePlayers(seasons).length;
         const towns = new Set(dots.map((dot) => dot.townKey)).size;
         const listed = outsideList.reduce((total, town) => total + town.players.length, 0);
-        results.textContent = `${matching} players from ${towns} mapped towns`
+        results.textContent = `${matching} ${matching === 1 ? "player" : "players"} from ${towns} mapped ${towns === 1 ? "town" : "towns"}`
             + (listed > 0 ? `; ${listed} listed below the map.` : ".");
     }
 }

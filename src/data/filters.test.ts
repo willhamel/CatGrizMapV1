@@ -8,6 +8,7 @@ const noFilters: Filters =
     schools: new Set(),
     positionGroups: new Set(),
     states: new Set(),
+    towns: new Set(),
     honors: new Set(),
     yearFrom: 2023,
     yearTo: 2026,
@@ -39,6 +40,13 @@ describe("defaultFilters", () =>
         expect(filters.yearFrom).toBe(2023);
         expect(filters.yearTo).toBe(2026);
         expect(filterSeasons(rows, filters)).toEqual(rows);
+    });
+
+    it("starts with every set empty, so Reset filters clears the town choices too", () =>
+    {
+        const filters = defaultFilters(rows);
+        expect([filters.schools, filters.positionGroups, filters.states, filters.towns, filters.honors].map((set) => set.size))
+            .toEqual([0, 0, 0, 0, 0]);
     });
 });
 
@@ -165,5 +173,38 @@ describe("seasonMatches", () =>
         const odd = season({ position: "XX" });
         expect(seasonMatches(odd, noFilters)).toBe(true);
         expect(seasonMatches(odd, withFilters({ positionGroups: new Set(["LB"]) }))).toBe(false);
+    });
+});
+
+describe("filterSeasons: towns (chunk 7b)", () =>
+{
+    const townRows = [
+        season({ name: "Billings Griz", school: "UM", hometown: "Billings", state: "MT" }),
+        season({ name: "Billings Cat", school: "MSU", hometown: "Billings", state: "MT" }),
+        season({ name: "Helena Griz", school: "UM", hometown: "Helena", state: "MT" }),
+        // Same town name, different state: a different town.
+        season({ name: "Helena Alabaman", school: "MSU", hometown: "Helena", state: "AL" }),
+        season({ name: "Dakar Player", school: "UM", hometown: "Dakar", state: null, lat: null, lon: null }),
+    ];
+    const names = (filters: Filters): string[] => filterSeasons(townRows, filters).map((row) => row.name);
+
+    it("keeps both schools' players from a picked town", () =>
+    {
+        expect(names(withFilters({ towns: new Set(["Billings|MT"]) }))).toEqual(["Billings Griz", "Billings Cat"]);
+    });
+
+    it("tells towns with the same name apart by state", () =>
+    {
+        expect(names(withFilters({ towns: new Set(["Helena|MT"]) }))).toEqual(["Helena Griz"]);
+    });
+
+    it("takes several towns, including one with no state", () =>
+    {
+        expect(names(withFilters({ towns: new Set(["Helena|AL", "Dakar|"]) }))).toEqual(["Helena Alabaman", "Dakar Player"]);
+    });
+
+    it("combines with the other filters", () =>
+    {
+        expect(names(withFilters({ towns: new Set(["Billings|MT"]), schools: new Set(["MSU"]) }))).toEqual(["Billings Cat"]);
     });
 });

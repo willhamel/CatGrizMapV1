@@ -49,11 +49,21 @@ export function splitByMap(seasons: readonly Player[], project: Project): { onMa
     return { onMap, outside };
 }
 
-// The size scale (decision 3). Area is proportional to the count: radius = maxRadius * sqrt(count / maxCount).
-// maxCount is the biggest dot in the whole data set, so a given radius always means the same count.
-export function dotRadius(count: number, maxCount: number, maxRadius: number): number
+// The smallest and biggest dot radius, in pixels.
+export type DotSize = { min: number, max: number };
+
+// The size scale (decision 3, changed in chunk 7b). A 1-player town gets size.min and the biggest dot in the
+// whole data set (maxCount) gets size.max; in between the radius grows with the square root of the count, so
+// the dots grow slowly and crowded Montana stays tappable. maxCount comes from all the data, so a given radius
+// always means the same count.
+export function dotRadius(count: number, maxCount: number, size: DotSize): number
 {
-    return maxRadius * Math.sqrt(count / maxCount);
+    if (maxCount <= 1)
+    {
+        return size.max;
+    }
+    const share = Math.min(1, Math.max(0, (count - 1) / (maxCount - 1)));
+    return size.min + (size.max - size.min) * Math.sqrt(share);
 }
 
 // The biggest dot over all the data (every school, every year): the fixed top of the size scale.

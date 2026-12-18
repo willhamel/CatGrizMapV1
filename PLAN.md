@@ -282,6 +282,13 @@ written one at a time when Will reaches each (Will chose this).
   the roster list against every `sourceUrl` in players.json; all 4 Big Sky links answered 200), `README.md` outline with
   `TODO(Will)` placeholders (the first-commit link is 6b508ee). Checked at 375 px (no sideways scroll); check + 112 tests
   + build pass. README links assume the repo name `willhamel/CatGrizMapV1`.
-- [ ] Chunk 7b (added 2026-12-17)
+- [x] Chunk 7b (2026-12-17, not pushed yet): dots run from 5 px (1 player) to 16 px (21) on desktop and 4 to 11 px on
+  phones, square-root curve between (`dotRadius` takes `{ min, max }`; `dotSizeFor` in `map/dots.ts`). Every dropdown,
+  School included, has an "All" row (ticked when nothing else is; can't be unticked on its own). Town dropdown:
+  `Filters.towns` (townKeys), `townOptions` and `keepOffered` in `ui/options.ts`; 258 towns, states by name (Alaska
+  first), towns A to Z, sticky state headings, outside the US last (labels carry BC/QC). A state change swaps the
+  town list and drops stale towns in the same update. The result line now says "1 player" / "1 mapped town".
+  Checked at 375 px (no sideways scroll) and 1280 px; check + 127 tests + build pass. Will still to look at the
+  dot sizes and say if School should keep its "All" row.
 - [ ] Chunk 8
 - [ ] Chunk 9

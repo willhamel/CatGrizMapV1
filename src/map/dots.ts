@@ -6,7 +6,7 @@ import { select } from "d3";
 import { SCHOOL_ORDER } from "../data/group";
 import type { School } from "../data/types";
 import { legendCounts } from "./place";
-import type { PlacedDot } from "./place";
+import type { DotSize, PlacedDot } from "./place";
 
 export const SCHOOL_COLORS: Readonly<Record<School, string>> =
 {
@@ -30,10 +30,10 @@ export const SCHOOL_LONG_NAMES: Readonly<Record<School, string>> =
 const FINGER_TAP_RADIUS = 22;
 const MOUSE_TAP_RADIUS = 12;
 
-// The biggest dot's radius. A phone gets a smaller one so the dots don't swallow the map.
-export function maxRadiusFor(mapWidth: number): number
+// The smallest and biggest dot radius (chunk 7b). A phone gets smaller dots so they don't swallow the map.
+export function dotSizeFor(mapWidth: number): DotSize
 {
-    return mapWidth <= 640 ? 18 : 26;
+    return mapWidth <= 640 ? { min: 4, max: 11 } : { min: 5, max: 16 };
 }
 
 function dotKey(placed: PlacedDot): string

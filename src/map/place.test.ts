@@ -42,11 +42,31 @@ describe("isOnMap / splitByMap", () =>
 
 describe("dotRadius / maxDotCount", () =>
 {
-    it("makes area proportional to count and the biggest dot the maximum radius", () =>
+    const size = { min: 5, max: 16 };
+
+    it("gives a 1-player town the smallest radius and the biggest dot the largest", () =>
     {
-        expect(dotRadius(21, 21, 24)).toBe(24);
-        expect(dotRadius(1, 4, 20)).toBeCloseTo(10);
-        expect(dotRadius(4, 4, 20) ** 2).toBeCloseTo(4 * dotRadius(1, 4, 20) ** 2);
+        expect(dotRadius(1, 21, size)).toBe(5);
+        expect(dotRadius(21, 21, size)).toBe(16);
+    });
+
+    it("grows with the square root of the count in between", () =>
+    {
+        // 6 players is a quarter of the way from 1 to 21, so half the way from 5 px to 16 px.
+        expect(dotRadius(6, 21, size)).toBeCloseTo(10.5);
+        expect(dotRadius(2, 21, size)).toBeGreaterThan(5);
+        expect(dotRadius(2, 21, size)).toBeLessThan(dotRadius(3, 21, size));
+    });
+
+    it("stays within the range, even for a count past the top", () =>
+    {
+        expect(dotRadius(40, 21, size)).toBe(16);
+        expect(dotRadius(0, 21, size)).toBe(5);
+    });
+
+    it("uses the largest radius when every town has one player", () =>
+    {
+        expect(dotRadius(1, 1, size)).toBe(16);
     });
 
     it("finds the biggest dot, and is never below 1", () =>

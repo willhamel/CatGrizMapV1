@@ -5,6 +5,8 @@ import { describe, expect, it } from "vitest";
 import raw from "../../public/players.json";
 import { parsePlayers } from "./parse";
 import { positionGroup } from "./positions";
+import { townKey } from "./group";
+import { townOptions } from "../ui/options";
 
 describe("public/players.json", () =>
 {
@@ -35,5 +37,13 @@ describe("public/players.json", () =>
     {
         const evans = players.filter((p) => p.name === "Marcus Evans").map((p) => `${p.school} ${p.year}`);
         expect(evans).toEqual(["UM 2023"]);
+    });
+
+    it("offers every town once in the town dropdown, with the 4 outside the US last", () =>
+    {
+        const options = townOptions(players, new Set());
+        expect(options).toHaveLength(new Set(players.map(townKey)).size);
+        expect(options.slice(-4).every((option) => option.group === "Outside the US")).toBe(true);
+        expect(options[0]?.group).toBe("Alaska");
     });
 });
