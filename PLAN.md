@@ -218,6 +218,10 @@ chunk 8, so the audit covers the new filter. The site is live, and every push to
 - Recount from the raw CSV plus the fixes and compare with `players.json` and what the page shows for a few
   filter settings. Spot-check about 10 players against the official rosters and the all-conference picks against
   the Big Sky releases. Sanity check: NBC Montana counted 49 Montanans on the 2026 Bobcats and 30 on the Griz.
+- Include the town filter (added in 7b) in the filter settings: one town with both schools (Billings, MT), a state
+  plus some of its towns, a town outside the US (Dakar), and Concord, CA against Concord, NC (the only town name in
+  two states) to check they stay apart. Also check that unpicking a state drops its picked
+  towns from the filter and that "Reset filters" clears them.
 - Report the findings; fix only with Will's OK.
 
 ### Chunk 9: lesson updates, after Friday (Opus 5.5, high)
@@ -282,13 +286,18 @@ written one at a time when Will reaches each (Will chose this).
   the roster list against every `sourceUrl` in players.json; all 4 Big Sky links answered 200), `README.md` outline with
   `TODO(Will)` placeholders (the first-commit link is 6b508ee). Checked at 375 px (no sideways scroll); check + 112 tests
   + build pass. README links assume the repo name `willhamel/CatGrizMapV1`.
-- [x] Chunk 7b (2026-12-17, not pushed yet): dots run from 5 px (1 player) to 16 px (21) on desktop and 4 to 11 px on
+- [x] Chunk 7b (2026-12-17; pushed and live 2026-12-17, commit 9f81b6a): dots run from 5 px (1 player) to 16 px (21) on desktop and 4 to 11 px on
   phones, square-root curve between (`dotRadius` takes `{ min, max }`; `dotSizeFor` in `map/dots.ts`). Every dropdown,
   School included, has an "All" row (ticked when nothing else is; can't be unticked on its own). Town dropdown:
   `Filters.towns` (townKeys), `townOptions` and `keepOffered` in `ui/options.ts`; 258 towns, states by name (Alaska
   first), towns A to Z, sticky state headings, outside the US last (labels carry BC/QC). A state change swaps the
   town list and drops stale towns in the same update. The result line now says "1 player" / "1 mapped town".
-  Checked at 375 px (no sideways scroll) and 1280 px; check + 127 tests + build pass. Will still to look at the
-  dot sizes and say if School should keep its "All" row.
-- [ ] Chunk 8
+  Checked at 375 px (no sideways scroll) and 1280 px; check + 127 tests + build pass; deploy run passed.
+  Open (not blocking chunk 8): Will to look at the dot sizes on the live site and say if School keeps its "All" row.
+- [x] Chunk 8 (2026-12-17): audit done, **no errors found**; report in `data/reports/audit.md`. `scripts/audit_players.py`
+  (plain csv, fixes retyped from this plan) matches every field of all 872 rows in players.json; 2026 Montanans 49 Cats
+  and 30 Griz, as NBC Montana said. 16 filter settings (town filter included) show the same result line on the page as the
+  recount; Concord CA and NC stay apart; unpicking a state drops its towns; Reset clears towns. 5 live roster pages match
+  the data's counts; 16 players spot-checked, all match. Every Griz and Cats pick in the 4 Big Sky releases matches.
+  Unpicking the last state (back to "All") keeps picked towns (visible in the Town summary): Will chose to keep it as is.
 - [ ] Chunk 9

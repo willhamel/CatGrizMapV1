@@ -43,3 +43,6 @@
 - Lesson 7 (dots), chunk 7b: a smallest radius plus a square-root curve (`dotRadius(count, maxCount, { min, max })`
   in `src/map/place.ts`: 5 to 16 px on desktop, 4 to 11 px on phones) instead of area proportional to the count:
   240 of 295 dots are 1-player towns, and big dots buried crowded Montana. The legend uses the same function.
+- Lesson 10 (data step), V1 chunk 8: a second, independent recount (`scripts/audit_players.py`: plain `csv`, the fixes
+  typed again from the plan) caught nothing in V1 but is cheap. Compare every field, then work out the page's result
+  line for a few filter settings and check the page shows the same.
