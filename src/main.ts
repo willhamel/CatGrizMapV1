@@ -1,6 +1,7 @@
 import "./style.css";
 import { loadPlayers } from "./data/load";
 import { startApp } from "./ui/controls";
+import { createSources } from "./ui/sources";
 
 const app = document.querySelector<HTMLDivElement>("#app");
 
@@ -16,6 +17,7 @@ if (app)
     if (main)
     {
         showPlayers(main);
+        app.append(createSources());
     }
 }
 

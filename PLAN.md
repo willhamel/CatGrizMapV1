@@ -245,6 +245,12 @@ written one at a time when Will reaches each (Will chose this).
   wide beside the panel. Text contrast checked: Griz maroon 10.2:1, Cats blue 6.1:1, grey text 9.7:1 or more. Checked at
   375 px and 1024 px; check + 109 tests + build pass. Crowded areas (Billings and its neighbours) have overlapping dots, so a
   tap can open a neighbouring town; the panel title always says which town opened.
-- [ ] Chunk 7
+- [~] Chunk 7 (2026-12-16): built, **not shipped yet**. `.github/workflows/deploy.yml` (npm ci, check, `vitest run`, build,
+  then deploy to Pages on pushes to main only), `base: "./"` in `vite.config.ts` so the build works under any Pages
+  address, `ui/sources.ts` (8 roster pages, 4 Big Sky releases, OpenStreetMap, Census Gazetteer; `sources.test.ts` checks
+  the roster list against every `sourceUrl` in players.json; all 4 Big Sky links answered 200), `README.md` outline with
+  `TODO(Will)` placeholders (the first-commit link is 6b508ee). Checked at 375 px (no sideways scroll); check + 112 tests
+  + build pass. **Waiting on Will's OK:** create the public repo `willhamel/CatGrizMapV1`, push, enable Pages
+  (Settings, Pages, Source: GitHub Actions). README links assume that repo name.
 - [ ] Chunk 8
 - [ ] Chunk 9

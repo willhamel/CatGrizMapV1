@@ -383,3 +383,39 @@ body {
     margin: 0 -1rem;
   }
 }
+
+/* Sources section, below the map. */
+.sources
+{
+  margin: 2rem 0 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.sources h2
+{
+  font-size: 1.25rem;
+}
+
+.sources h3
+{
+  margin: 1rem 0 0.25rem;
+  font-size: 1rem;
+}
+
+.sources ul
+{
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.sources li
+{
+  padding: 0.25rem 0;
+}
+
+.sources a
+{
+  color: #0b4a9e;
+}

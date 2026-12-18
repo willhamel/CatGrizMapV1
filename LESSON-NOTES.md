@@ -27,3 +27,7 @@
   Give the panel a fixed column on wide screens (a hint when empty) so the map never changes size when it opens; on
   narrow screens use a fixed bottom sheet. Move focus into the panel on open and back to the dot on close, and have
   Escape ignore keys meant for an open dropdown.
+- Lesson 11 (ship): set `base: "./"` in `vite.config.ts` so the built site works under a Pages sub-address; keep
+  `import.meta.env.BASE_URL` in the `fetch` path for `players.json` and don't start paths with `/`. The Actions
+  workflow has a build job (check, tests, build, upload) and a deploy job that skips pull requests. A test can
+  check the Sources list against the data (`src/ui/sources.test.ts`).
