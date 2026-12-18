@@ -1,4 +1,8 @@
-# Notes for the lessons repo (applied in chunk 9)
+# Notes for the lessons repo
+
+Applied in chunk 9 (2026-12-17): the Lesson 1 and 2 items went into those lesson files, and the rest went into
+`learn/ROADMAP.md` ("Notes for writing Lessons 3 to 11"). Later notes go into the lessons repo
+the same way. New notes go at the end.
 
 - Lesson 1 data section: add `highSchool: string | null` and make `state` `string | null` (null for Dakar and
   Melbourne). `playerLabel` leaves the state out when it is null.

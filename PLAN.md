@@ -300,4 +300,14 @@ written one at a time when Will reaches each (Will chose this).
   recount; Concord CA and NC stay apart; unpicking a state drops its towns; Reset clears towns. 5 live roster pages match
   the data's counts; 16 players spot-checked, all match. Every Griz and Cats pick in the 4 Big Sky releases matches.
   Unpicking the last state (back to "All") keeps picked towns (visible in the Town summary): Will chose to keep it as is.
-- [ ] Chunk 9
+- [x] Chunk 9 (2026-12-17, before Friday at Will's request): lessons repo `learn/` updated, `src/` untouched.
+  `ROADMAP.md` keeps the lesson numbers but lists them in the new order (0-4, 10, 5-9, 11), Lesson 9 is now the tap
+  panel, and a "Notes for writing Lessons 3 to 11" section holds the rest of `LESSON-NOTES.md`. Lesson 1's data
+  section has `highSchool` and the nullable `state`. Lesson 2 Task 4: Will adds both to `types.ts`, `playerLabel`
+  and `parse.ts`; its tests wait in `learn/lessons/02-dont-trust-the-data/task-4/` as full replacements for his
+  `parse.test.ts` and `player-utils.test.ts` (Allman braces, `result.value` to match his `ParseResult<T>`). Checked in
+  a scratch copy: 33 of 33 pass against V1's code; against Will's code plus V1's `parsePlayers`, `tsc` fails and the
+  7 new tests fail. A comment in the lesson points Claude at V1's `parseNullableString` as the hint reference.
+  The old Task 4 ("run the tests") became the last bullet of Task 3. `PROGRESS.md` and `AI-LOG.md` updated. The
+  lessons repo changes are left uncommitted for Will (it already had his uncommitted `CLAUDE.md` and `AI-LOG.md`
+  edits).
